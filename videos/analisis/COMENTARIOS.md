@@ -38,3 +38,6 @@ Pendientes (no encajan aún con el motor): Pitbull Cruz, correr al revés, calor
 ## YouTube monetización (captura 28 nov, datos al 23 nov)
 - Nivel de entrada (fan funding): 3 cargas ✅ · 0 horas de reproducción calificadas (meta 3,000) · 31k vistas Shorts calificadas en 90 días (meta 3M).
 - → Las horas solo cuentan de videos LARGOS; los largos salieron 26 nov en adelante. Seguir con 2–3 largos por semana.
+
+## Comentarios "Somos 400" YT (captura 28 nov) → van en ¡SOMOS 600! (e230)
+Samuel · Jonathan (@taco_vroficial, @MariaisaliaCalderonLopez) · Julián (@Chiwinxx) · Steven (@tocino-15) · Judah (@IrisCarvajal-t4s) · Isaac (@kendercastro3640) · Sebastián (@SebastianMedina-d6f6f) · Martín (@Lasaventurasconcharlatan) · Andrés (@AndresFachero123) · Iker Rashid (@tralaxyblox, "que tu hijo sea mejor que el Dibu")

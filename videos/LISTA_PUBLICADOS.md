@@ -235,3 +235,6 @@ Cuentas: **Instagram @como.deportes** + **YouTube "¿Cómo deportes?"**. Cada vi
 ## 27–28 nov
 - 27 nov: el recordatorio de cuota se interrumpió (reinicio) → no salió nada en YT ese día.
 - YT 28 nov (cuota): ¡SOMOS 500! (28 nov 17:00Z; canal 508 subs) · Club $1 P5 (28 nov 19:00Z) · Mi hijo futbolista P3 (29 nov 01:30Z; IG 28 nov 20:30Z, postId a421a06c-3d93-4fb3-8ffd-93e766a0b3bb) · Ronaldinho (29 nov 15:00Z). Queda 1 cupo para Estadio P3 (e172, renderizando).
+- ¡SOMOS 500!: YouTube no dejó cambiarlo (mantuvo su hora) → sale 28 nov 17:00Z con la versión original. Los nombres de los comentarios de Somos 400 van en ¡SOMOS 600! (e230, renderizando; publicar al llegar a 600).
+- Mi estadio vacío P3 (e172): YT 29 nov 19:00Z · IG 29 nov 16:00Z (postId f9e8f1a4-9173-4d21-9dc8-e9927e82303a). Cuota YT 28 nov: 5/5.
+- NFL P3 (e182): renderizando → subir mañana (IG + YT con cuota del 29).
