@@ -240,3 +240,4 @@ Cuentas: **Instagram @como.deportes** + **YouTube "¿Cómo deportes?"**. Cada vi
 - NFL P3 (e182): renderizando → subir mañana (IG + YT con cuota del 29).
 - ¡SOMOS 500!: el usuario lo puso Público a mano, 28 nov 13:03 CDMX (https://www.youtube.com/watch?v=3dXe-uaUDBc). Lección: NO usar replaceScheduled en YT programados (los deja privados).
 - NFL P3 (e182): borrador postId ca119fe3-9fc0-44f0-9638-3f838473678f · YT pub 0ad81b4f (29 nov 23:00Z, recordatorio del 29). IG RECHAZADO 28 nov 19:20Z: Instagram desconectado en vidIQ (hay que reconectar) → agregar IG cuando vuelva.
+- Mi hijo P4 (e231, se llama David): borrador YT postId ef5299c7-f642-451c-bf75-dadc5e27d3fe pub a318dc72-fad6-4bfc-abe1-1eb866181842 (29 nov 19:30Z) → lo publica el recordatorio del 29. IG pendiente de reconexión.
