@@ -63,3 +63,9 @@ Nuevos: Miguel "la araña negra" portero (@HugoabdonMiranda) · Jorge Campos por
 - Caja: YT P1 204 + P2 38 + P3 68 + IG P1 6 + P2 8 + P3 7 = $331 (likes de P4 aún sin captura → se suman en P6).
 - +12: Miguel "araña negra", Jorge Campos, Buffon, Ángel (AnaRivas), Juan arquero, nometroles (defensa), Messi 3.0, Messi 4.0, Cristiano, Ronaldinho, Peter Crouch, Xxaitonox.
 - "¿6 porteros nuevos?" · Gol de penal de Messi 3.0 · Votación de nombre: "Peruanismo FC" (María) u otro → Parte 6.
+
+## Capturas YT Parte 4 (28 nov): 21 vistas · 3 likes · 4 comentarios (¡muy bajo!)
+- @BatAlainazo (Alain): "Metí un gol jijiji" · propone nombre "Los Premium de Perú"
+- @mariatorre3972: "Peruanismo FC"
+→ Votación del nombre en P6: PERUANISMO FC vs LOS PREMIUM DE PERÚ.
+REGLA NUEVA (usuario 28 nov): LÍMITE DE JUGADORES. Plantilla máxima = 50 (11 titulares + banca). Ya hay 42 → quedan 8 lugares; cuando se llene, los nuevos entran solo si ganan una "prueba" (los que más likes tengan en su comentario).

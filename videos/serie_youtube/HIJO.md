@@ -21,3 +21,7 @@ Público: 25–34 años 42 % · 35–44 años 37 % (papás y mamás).
 Votos PORTERO nuevos (para la Parte 4): @AlbertoUnrau, @BryanCondori-j1d, @ThiagoSantos-r1d, @AngelMarcosCausilla, @ManueldeJesusÁlvarezLopez ("arquero"), @JosefaPalacios-z4j ("arquero portero por favor").
 Otros: @mercyavalos4283 extremo izquierdo / contención · @DiselinaPrestan "Mc" · @Incoseps.a.s extremo derecho · @IzelaMendozq defensa.
 → Parte 4 (la revancha): agradecer a Alberto, Bryan, Thiago, Ángel, Manuel y Josefa; horas = likes YT P1 243 + P2/P3 YT + IG.
+
+## Captura YT Parte 2 (28 nov): 1,776 vistas · 58 likes · 11 comentarios · +12 subs · público 25–44 (99 %)
+Votación del NOMBRE: DAVID 7 (@mercyavalos4283, @bolillitoytp, @AlbertoUnrau, @tralaxyblox, @gokusinedits9k, @MariaisaliaCalderonLopez, @BenjamínMorales-e4e) · Pepejuan 1 (@Abelarditoarmenta) · Jonathan 1 → SE LLAMA DAVID.
+## Parte 4 (e231, hecha 28 nov): 414 h (YT P1 243 + P2 58 + IG P1 110 + P2 3) · 508 fans · se llama David · ataja un penal · vota: ¿qué número usa David?

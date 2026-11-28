@@ -16,3 +16,7 @@ Primera torre de luces. Canto oficial "¡SÍ PODEMOS!" (jadenmorales-p4j, daniel
 
 ## Parte 3 (e172, hecha 26 nov): 493 fans · $151 (YT P1 142 + IG P1 9) · 8 cantos
 - Segunda torre de luces. Primer partido en casa, gol 1-0. Faltan 507 para 1,000. Pide cantos nuevos → Parte 4: el primer clásico.
+
+## Capturas YT Parte 2 (28 nov) → cantos para la Parte 4
+"¡SÍ PODEMOS!": @Leysonw ("no me olvides"), @rubymarcelavelasquezguzman9653, @elcrackdetamaulipas, @Abelarditoarmenta, @AlejandroCañete-r6n ("Siiii podeeemos", "Dale yo me uno")
+@alejandroruizleija2424: "estuve desde tus comienzos" → fan fundador · @rodrigomanjarrez9426: quiere ser jugador "CR7" · @MiguelCondori-l2n: "Tú"
