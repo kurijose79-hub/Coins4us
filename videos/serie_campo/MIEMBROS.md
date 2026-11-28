@@ -32,3 +32,9 @@ Contador: P2 = 6/1000 · $69 · día 2 — P3 = 17/1000 · $78 · día 3 (Campo 
 - Nuevos: @j_c.g.g (VIP, carrito con su nombre), @RebeRazo-sg8ce, @matiasluis142 (propuso "Golf Lagunitas" → votación).
 - Dinero: $78 + 15 likes nuevos en P1 YT (32→47) + 2 likes IG P3 = $95.
 - CORREGIDO P4 con datos YT: Campo P3 = 862 vistas, 18 likes, +26 subs → 43 miembros, $113 ($78 +15 P1 +2 IG +18 P3), faltan 957.
+
+## Captura YT Parte 4 (28 nov): 928 vistas · 18 likes · 12 comentarios · +12 subs (MX 29 %, AR 13 %, CO 7 %)
+- @lorenahernandez9937 "yo estuve desde el principio" · @jadenmorales-p4j "Y yo" → placa de FUNDADORES (el usuario les respondió "ahora te ponemos")
+- @ProMa-xd777: propone nombre "Golf Community" y agradece su placa
+- @DavidRamirez-fr6je: "Hola nuevo sub" → miembro
+## Parte 5 (x38, hecha 28 nov): 55/1000 (43 + 12) · $131 ($113 + 18) · día 5/30 · votación Golf Lagunitas vs Golf Community
