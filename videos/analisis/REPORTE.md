@@ -10,6 +10,7 @@
 | 23 Nov 22h | 23 Nov 23h | 445→459 | **336** |
 | 23 Nov 23h | 26 Nov 17h | 459→493 | **12** |
 | 26 Nov 17h | 27 Nov 08h | 493→508 | **24** |
+| 27 Nov 08h | 28 Nov 20h | 508→518 | **7** |
 
 ## 2. Instagram por formato (últimos reels)
 

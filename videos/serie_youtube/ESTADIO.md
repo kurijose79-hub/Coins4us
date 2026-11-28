@@ -20,3 +20,6 @@ Primera torre de luces. Canto oficial "¡SÍ PODEMOS!" (jadenmorales-p4j, daniel
 ## Capturas YT Parte 2 (28 nov) → cantos para la Parte 4
 "¡SÍ PODEMOS!": @Leysonw ("no me olvides"), @rubymarcelavelasquezguzman9653, @elcrackdetamaulipas, @Abelarditoarmenta, @AlejandroCañete-r6n ("Siiii podeeemos", "Dale yo me uno")
 @alejandroruizleija2424: "estuve desde tus comienzos" → fan fundador · @rodrigomanjarrez9426: quiere ser jugador "CR7" · @MiguelCondori-l2n: "Tú"
+
+## Parte 4 (e173, hecha 28 nov): 518 fans · $151 · 15 cantos · ≤30 s, abre con la grada cantando
+Clásico: "¡Sí podemos!" (Leyson, Ruby, Crack de Tamaulipas, Abelardito, Alejandro Cañete) · Alejandro Ruiz fan fundador · Rodrigo juega con el 10 "CR7" y anota.

@@ -242,3 +242,4 @@ Cuentas: **Instagram @como.deportes** + **YouTube "¿Cómo deportes?"**. Cada vi
 - NFL P3 (e182): borrador postId ca119fe3-9fc0-44f0-9638-3f838473678f · YT pub 0ad81b4f (29 nov 23:00Z, recordatorio del 29). IG RECHAZADO 28 nov 19:20Z: Instagram desconectado en vidIQ (hay que reconectar) → agregar IG cuando vuelva.
 - Mi hijo P4 (e231, se llama David): borrador YT postId ef5299c7-f642-451c-bf75-dadc5e27d3fe pub a318dc72-fad6-4bfc-abe1-1eb866181842 (29 nov 19:30Z) → lo publica el recordatorio del 29. IG pendiente de reconexión.
 - Campo P5 (x38, parte5.mp4): borrador YT postId c958813c-4f03-47df-b765-f9c3c52fb82c pub 623c9ca4-80d4-400f-ac3f-51ae935602f0 (30 nov 01:30Z) → recordatorio del 29. IG pendiente de reconexión.
+- Turno 28 nov 20:06Z: canal 518 subs / 85,684 vistas (ritmo 7 subs/día desde el 27 → bajo). IG sigue desconectado (canPublish false). Estadio P4 (e173) renderizando.
