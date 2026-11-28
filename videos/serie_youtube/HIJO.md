@@ -15,3 +15,9 @@ Votación de posición (comentarios YT):
 ## Parte 3 (e192, hecha 26 nov): 355 horas · 493 fans (subs canal) · 25 votos
 - Horas: YT P1 242 + IG P1 110 + IG P2 3 = 355 · faltan 645 para 1,000.
 - Primer partido de portero: atajada y gol en contra 0-1. Gracias a votos portero: Jaden, Luz, Julio, Lorena, Alex. Nombre aún sin decidir: ¿Felipe o David?
+
+## Captura YT Parte 1 (28 nov): 5,815 vistas · 243 likes · 34 comentarios · +32 suscriptores — ¡el Short con más vistas del canal!
+Público: 25–34 años 42 % · 35–44 años 37 % (papás y mamás).
+Votos PORTERO nuevos (para la Parte 4): @AlbertoUnrau, @BryanCondori-j1d, @ThiagoSantos-r1d, @AngelMarcosCausilla, @ManueldeJesusÁlvarezLopez ("arquero"), @JosefaPalacios-z4j ("arquero portero por favor").
+Otros: @mercyavalos4283 extremo izquierdo / contención · @DiselinaPrestan "Mc" · @Incoseps.a.s extremo derecho · @IzelaMendozq defensa.
+→ Parte 4 (la revancha): agradecer a Alberto, Bryan, Thiago, Ángel, Manuel y Josefa; horas = likes YT P1 243 + P2/P3 YT + IG.

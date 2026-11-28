@@ -145,3 +145,7 @@ Acciones (hechas hoy):
 - Siguiente: Campo P5, Hijo P3, Estadio P3 y NFL P3 → **necesitan las capturas de comentarios**: sin ellas no hay nombres nuevos y las series pierden su gancho.
 
 Instagram (219 seguidores, +16 en 3 días): edits de fútbol siguen fuertes (Zidane 1,651 · Roddick 1,451 · Ronaldinho 1,385); tenis 2D corto flojo (150–300). NFL P2 en IG: **16 comentarios** (lo más comentado de la semana) → la serie NFL es la que más engancha ahora.
+
+## 12. El mejor Short del canal: Mi hijo futbolista P1 (28 nov)
+5,815 vistas · 243 likes · 34 comentarios · **+32 suscriptores**. Público 25–44 años (79 %).
+→ Las series donde el público DECIDE algo de una persona (posición, nombre) son las que más convierten. Mantener "Mi hijo futbolista" como serie principal (una parte cada 2 días) y en cada parte una decisión clara (Felipe o David).
