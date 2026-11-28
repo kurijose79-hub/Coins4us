@@ -231,3 +231,7 @@ Cuentas: **Instagram @como.deportes** + **YouTube "¿Cómo deportes?"**. Cada vi
 - IG lote 2: Messi Copa (9 dic), Rivaldo (10), Owen (11), Torres (12) programados.
 - Club $1 Parte 5 (e154): IG 26 nov 14:30 CDMX · YT borrador postId 8ebd8654-a09b-4080-9b33-bb2ae1b155ef pub 36c1825f-43f7-48ee-90fa-49a608fa1085 (27 nov 18:00Z, recordatorio trig_01CYrvzVjeKvL46J95Stg2j1)
 - ¡SOMOS 500! (e199): subido, borrador YT postId 6dda37a9-1ca7-4cf7-b423-7837e67fd26f pub 851cc733-b501-4140-8be2-2e6beaae17d1 → se publica cuando el canal llegue a 500 (493 el 26 nov).
+
+## 27–28 nov
+- 27 nov: el recordatorio de cuota se interrumpió (reinicio) → no salió nada en YT ese día.
+- YT 28 nov (cuota): ¡SOMOS 500! (28 nov 17:00Z; canal 508 subs) · Club $1 P5 (28 nov 19:00Z) · Mi hijo futbolista P3 (29 nov 01:30Z; IG 28 nov 20:30Z, postId a421a06c-3d93-4fb3-8ffd-93e766a0b3bb) · Ronaldinho (29 nov 15:00Z). Queda 1 cupo para Estadio P3 (e172, renderizando).
