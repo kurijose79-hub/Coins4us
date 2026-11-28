@@ -239,3 +239,4 @@ Cuentas: **Instagram @como.deportes** + **YouTube "¿Cómo deportes?"**. Cada vi
 - Mi estadio vacío P3 (e172): YT 29 nov 19:00Z · IG 29 nov 16:00Z (postId f9e8f1a4-9173-4d21-9dc8-e9927e82303a). Cuota YT 28 nov: 5/5.
 - NFL P3 (e182): renderizando → subir mañana (IG + YT con cuota del 29).
 - ¡SOMOS 500!: el usuario lo puso Público a mano, 28 nov 13:03 CDMX (https://www.youtube.com/watch?v=3dXe-uaUDBc). Lección: NO usar replaceScheduled en YT programados (los deja privados).
+- NFL P3 (e182): borrador postId ca119fe3-9fc0-44f0-9638-3f838473678f · YT pub 0ad81b4f (29 nov 23:00Z, recordatorio del 29). IG RECHAZADO 28 nov 19:20Z: Instagram desconectado en vidIQ (hay que reconectar) → agregar IG cuando vuelva.
