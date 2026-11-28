@@ -94,3 +94,13 @@ El usuario quiere que TODO se suba directo, sin pedirle aprobación nunca (permi
 - Estrategia: 2–3 videos largos por semana (8–17 min, horizontal 1920x1080) hechos con compilaciones de nuestro material 3D: TOP 40 fútbol, historias del deporte, series completas (Club/Campo/Hijo/Estadio/NFL cuando tengan 5+ partes), especiales por país (México, Argentina), por deporte.
 - Cada Short nuevo: en la descripción "Video completo en el canal" y el usuario pone "Video relacionado" al largo en YouTube Studio.
 - Salida: videos/largos/.
+
+## REGLAS NUEVAS (28 nov, del reporte videos/analisis/REPORTE.md)
+1. **Series: el primer segundo es la ACCIÓN o la pregunta**, nunca el recap de números ("la parte 3 trajo…"). Los números van en el medio/final.
+2. **Series ≤ 30 s** (las de 36–43 s tuvieron 11–17 % visto en IG).
+3. **Una decisión por parte** (nombre, posición, número): Hijo P1 (+32 subs) funcionó porque el público decidía.
+4. **Club $1 en pausa en YouTube** (P4: 21 vistas). Solo seguirlo si vuelve a tener comentarios; prioridad: Hijo > NFL > Campo > Estadio.
+5. **No repetir temas** ya publicados (Graf repetido: 152 vistas).
+6. **Tenis 2D y golf 2D**: no hacer más (mediana 250 vistas).
+7. **YouTube programado: nunca replaceScheduled** (lo deja privado).
+8. Correr `python3 videos/analisis/analizar.py` en cada turno; agregar datos a ig_reels.tsv / yt_shorts.tsv / subs_canal.tsv.
