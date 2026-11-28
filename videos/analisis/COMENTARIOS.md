@@ -34,3 +34,7 @@ Pendientes (no encajan aún con el motor): Pitbull Cruz, correr al revés, calor
 - IG seguidores nuevos: tato502, ciudad_de_la_furia27 (fans para NFL/Estadio).
 - IG comentarios: bernardita737 "Carlitos Alcaraz el año que viene 🇪🇸🇨🇱" (tenis) · catalina05fuentes "the best, el mejor de la historia" · gabocastillorodriguez "Nole jajaja" (Nadal–Federer/Djokovic).
 - Likes recientes: 7_adrixn_7, leits122_priv, ivanbechara_official, e.david_sanchez19, tiago_218, benjamin84562, sami_35292, lizarazojhon, hernandez._.6767, alvarezrubenisaac7, valentinomorenod16, jmurillas3, pepebonillarodriguez, santiagodbh.
+
+## YouTube monetización (captura 28 nov, datos al 23 nov)
+- Nivel de entrada (fan funding): 3 cargas ✅ · 0 horas de reproducción calificadas (meta 3,000) · 31k vistas Shorts calificadas en 90 días (meta 3M).
+- → Las horas solo cuentan de videos LARGOS; los largos salieron 26 nov en adelante. Seguir con 2–3 largos por semana.
