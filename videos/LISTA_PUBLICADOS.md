@@ -238,3 +238,4 @@ Cuentas: **Instagram @como.deportes** + **YouTube "¿Cómo deportes?"**. Cada vi
 - ¡SOMOS 500!: YouTube no dejó cambiarlo (mantuvo su hora) → sale 28 nov 17:00Z con la versión original. Los nombres de los comentarios de Somos 400 van en ¡SOMOS 600! (e230, renderizando; publicar al llegar a 600).
 - Mi estadio vacío P3 (e172): YT 29 nov 19:00Z · IG 29 nov 16:00Z (postId f9e8f1a4-9173-4d21-9dc8-e9927e82303a). Cuota YT 28 nov: 5/5.
 - NFL P3 (e182): renderizando → subir mañana (IG + YT con cuota del 29).
+- ¡SOMOS 500!: el usuario lo puso Público a mano, 28 nov 13:03 CDMX (https://www.youtube.com/watch?v=3dXe-uaUDBc). Lección: NO usar replaceScheduled en YT programados (los deja privados).
