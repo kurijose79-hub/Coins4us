@@ -243,3 +243,4 @@ Cuentas: **Instagram @como.deportes** + **YouTube "¿Cómo deportes?"**. Cada vi
 - Mi hijo P4 (e231, se llama David): borrador YT postId ef5299c7-f642-451c-bf75-dadc5e27d3fe pub a318dc72-fad6-4bfc-abe1-1eb866181842 (29 nov 19:30Z) → lo publica el recordatorio del 29. IG pendiente de reconexión.
 - Campo P5 (x38, parte5.mp4): borrador YT postId c958813c-4f03-47df-b765-f9c3c52fb82c pub 623c9ca4-80d4-400f-ac3f-51ae935602f0 (30 nov 01:30Z) → recordatorio del 29. IG pendiente de reconexión.
 - Turno 28 nov 20:06Z: canal 518 subs / 85,684 vistas (ritmo 7 subs/día desde el 27 → bajo). IG sigue desconectado (canPublish false). Estadio P4 (e173) renderizando.
+- Turno 29 nov 00:06Z: 529 subs (+11 en 4 h tras Club P5/Hijo P3). IG sigue desconectado. Estadio P4 relanzado (reinicio).
