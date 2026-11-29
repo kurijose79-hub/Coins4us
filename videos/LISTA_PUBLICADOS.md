@@ -244,3 +244,5 @@ Cuentas: **Instagram @como.deportes** + **YouTube "¿Cómo deportes?"**. Cada vi
 - Campo P5 (x38, parte5.mp4): borrador YT postId c958813c-4f03-47df-b765-f9c3c52fb82c pub 623c9ca4-80d4-400f-ac3f-51ae935602f0 (30 nov 01:30Z) → recordatorio del 29. IG pendiente de reconexión.
 - Turno 28 nov 20:06Z: canal 518 subs / 85,684 vistas (ritmo 7 subs/día desde el 27 → bajo). IG sigue desconectado (canPublish false). Estadio P4 (e173) renderizando.
 - Turno 29 nov 00:06Z: 529 subs (+11 en 4 h tras Club P5/Hijo P3). IG sigue desconectado. Estadio P4 relanzado (reinicio).
+- Turno 29 nov 04:06Z: 534 subs. IG sigue desconectado. Estadio P4 (e173, 26 s) hecho EN PRIMER PLANO (el contenedor se reinicia entre turnos y mata los renders en segundo plano → renderizar siempre en primer plano dentro del turno).
+- Estadio P4: borrador YT postId 9f9cdfeb-d09c-49c7-8e86-c88f42b620b6 pub 193556aa-2489-4cdb-ad76-5c824e9a316c (30 nov 19:00Z) → publicar con la cuota del 30.
