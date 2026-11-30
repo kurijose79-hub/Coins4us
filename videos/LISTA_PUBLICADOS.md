@@ -250,3 +250,4 @@ Cuentas: **Instagram @como.deportes** + **YouTube "¿Cómo deportes?"**. Cada vi
 - 29 nov: Mi hijo P4 publicado en YT (programado 29 nov 19:30Z). NFL P3 (ca119fe3), Campo P5 (c958813c), Estadio P4 (9f9cdfeb) y Messi 91 SIGUEN EN BORRADOR: desde el 29 nov las acciones de vidIQ que escriben (draft_update/publish) piden aprobación del usuario y, sin nadie que apruebe, no corren. Publicar cuando el usuario esté presente.
 - Turno 30 nov 00:06Z: 541 subs · 89,893 vistas.
 - VIDEO LARGO 4 "TOP 30 fútbol y NFL en 3D" (videos/largos/top30_futbol_nfl_3d.mp4, 6:17): borrador YT postId a604f525-f0fd-4ba9-bd4a-da5d21301afc pub e4833fcd-2a56-49a9-bb48-15673d6fa884 (2 dic 01:00Z). Publicar cuando haya aprobación.
+- Edit nueva CR7 chilena Juventus (e222): borrador YT postId f3239659-b890-4dd5-961e-ed08610fa706 pub 3a113eff-a7e6-419b-9ab4-f75ccc95a797 (1 dic 19:00Z) · IG cuando se reconecte. Canal 545 subs (30 nov 16Z).
