@@ -260,3 +260,4 @@ Cuentas: **Instagram @como.deportes** + **YouTube "¿Cómo deportes?"**. Cada vi
 - 3 dic: INSTAGRAM RECONECTADO. 32 reels fallaron (28 nov–3 dic) por la desconexión. Lo programado del 3 dic en adelante sigue activo.
 - IG series reprogramadas 10:00 CDMX (16:00Z): Hijo P3 (3 dic) · NFL P3 (4) · Hijo P4 (5) · Campo P5 (6) · Estadio P3 (7) · Estadio P4 (8).
 - Pendiente IG: edits fallidas fuertes (Casillas 0dfcf6a0, Götze ede15042, Agüero ac6a95f3, Messi-Boateng a5f6f78c, Zlatan 0b3398ff, Bale b60a244b, Lampard e94aa383, Carlos Alberto d67b8466) + nuevas CR7 f3239659, Rooney 5fab7fff, Zidane-Henry bb5d5958 → reprogramar después del 8 dic en hueco 16:00Z o reemplazando golf/tenis 2D flojos.
+- SERIE NUEVA "Mi papá de 60 años vuelve a jugar" P1 (e232): postId 4e36684d-be85-4c6b-bcb7-388a7e69e9e0 · IG programado 4 dic 19:00Z (pub 12eada4a) · YT pub e6e2fc9c (4 dic 16:00Z) → publicar con la cuota del 4 dic (después de 08:00Z).
