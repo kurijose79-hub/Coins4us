@@ -263,3 +263,4 @@ Cuentas: **Instagram @como.deportes** + **YouTube "¿Cómo deportes?"**. Cada vi
 - SERIE NUEVA "Mi papá de 60 años vuelve a jugar" P1 (e232): postId 4e36684d-be85-4c6b-bcb7-388a7e69e9e0 · IG programado 4 dic 19:00Z (pub 12eada4a) · YT pub e6e2fc9c (4 dic 16:00Z) → publicar con la cuota del 4 dic (después de 08:00Z).
 - SERIE NUEVA "Mi hija quiere ser portera" P1 (e233): postId 11f450e3-2eca-43a2-ba6f-879a3882d15f · IG programado 5 dic 19:00Z (pub 03062d5e) · YT pub 352dd673 (4 dic 22:00Z) → cuota del 4 dic.
 - Recordatorio 4 dic 08:15Z (trig_01W9gCcY6TmKq9ap9gJn6m6L): publicar YT papá P1, portera P1, Zidane–Henry, Rooney, Messi 91.
+- SERIE NUEVA "El penal del abuelo (80 años)" P1 (e234): borrador postId 29e1a940-4164-4c16-8f9f-e12f18192e2a · YT pub 1295a15a (5 dic 16:00Z, cuota del 5) · IG pub 99fb11e9 (6 dic 20:00Z) → falta publicar (aprobación).
