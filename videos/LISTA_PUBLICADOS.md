@@ -257,3 +257,6 @@ Cuentas: **Instagram @como.deportes** + **YouTube "¿Cómo deportes?"**. Cada vi
 - NFL P3 (3 dic 19:00Z) · CR7 chilena (3 dic 16:00Z) · Campo P5 (3 dic 22:00Z) · Estadio P4 (4 dic 01:30Z) · Largo 4 Top 30 (4 dic 02:00Z)
 - Pendientes YT: Rooney (5fab7fff, pub ed64f1b3) · Messi 91 (ab4daa2b, pub ea4181ba) · Odell, Karius, Lampard, Bale, Carlos Alberto, México lote 2, edits lote 2.
 - Edit Zidane–Henry 2006 (e224): borrador YT postId bb5d5958-1a76-4817-8f45-9bbbfbe53122 pub 883bb09e-19d0-4077-931a-1e2b128895be (4 dic 19:00Z). Cola YT del 4 dic: Rooney, Messi 91, Zidane–Henry + 2 edits.
+- 3 dic: INSTAGRAM RECONECTADO. 32 reels fallaron (28 nov–3 dic) por la desconexión. Lo programado del 3 dic en adelante sigue activo.
+- IG series reprogramadas 10:00 CDMX (16:00Z): Hijo P3 (3 dic) · NFL P3 (4) · Hijo P4 (5) · Campo P5 (6) · Estadio P3 (7) · Estadio P4 (8).
+- Pendiente IG: edits fallidas fuertes (Casillas 0dfcf6a0, Götze ede15042, Agüero ac6a95f3, Messi-Boateng a5f6f78c, Zlatan 0b3398ff, Bale b60a244b, Lampard e94aa383, Carlos Alberto d67b8466) + nuevas CR7 f3239659, Rooney 5fab7fff, Zidane-Henry bb5d5958 → reprogramar después del 8 dic en hueco 16:00Z o reemplazando golf/tenis 2D flojos.
