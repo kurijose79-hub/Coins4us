@@ -264,3 +264,5 @@ Cuentas: **Instagram @como.deportes** + **YouTube "¿Cómo deportes?"**. Cada vi
 - SERIE NUEVA "Mi hija quiere ser portera" P1 (e233): postId 11f450e3-2eca-43a2-ba6f-879a3882d15f · IG programado 5 dic 19:00Z (pub 03062d5e) · YT pub 352dd673 (4 dic 22:00Z) → cuota del 4 dic.
 - Recordatorio 4 dic 08:15Z (trig_01W9gCcY6TmKq9ap9gJn6m6L): publicar YT papá P1, portera P1, Zidane–Henry, Rooney, Messi 91.
 - SERIE NUEVA "El penal del abuelo (80 años)" P1 (e234): borrador postId 29e1a940-4164-4c16-8f9f-e12f18192e2a · YT pub 1295a15a (5 dic 16:00Z, cuota del 5) · IG pub 99fb11e9 (6 dic 20:00Z) → falta publicar (aprobación).
+- SERIE NUEVA "Mi gemelo juega en el rival" P1 (e235): borrador postId ad3d6772-aee2-4dd9-b75b-4cdc7b6778ef · YT pub 39336a97 (5 dic 22:00Z) · IG pub e18248e1 (7 dic 20:00Z) → falta publicar (aprobación).
+- Turno 3 dic 20:05Z: 546 subs / 98,236 vistas. Publicar pide aprobación del usuario → abuelo (IG) y gemelo quedan en borrador hasta que apruebe.
