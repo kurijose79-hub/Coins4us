@@ -115,3 +115,22 @@ Plan:
 5. 2–3 videos largos por semana (horas de reproducción para monetizar).
 6. IG: 5 reels/día espaciados 3 h, series a las 10:00 y edits fuertes a las 13:00 y 20:30 CDMX.
 7. Avisar al usuario (PushNotification) en cuanto algo bloquee publicaciones.
+
+## ESTRATEGIA PARTES 1 (3 dic, aprobada por el usuario)
+"No hay que terminar muchas series para que haya más Partes 1."
+- Las Partes 1 traen los suscriptores (Hijo P1 5.8k vistas/+32 subs, Club P1 4.8k, Estadio P1 2.8k); las partes siguientes caen.
+- Cada día: ≥2 Partes 1 nuevas en YouTube. Solo se continúa una serie si su Parte 1 pasa ≥2,000 vistas o ≥+10 subs.
+- Formato Parte 1 (≤25 s): gancho-pregunta gigante en el 1.er segundo → problema → "cada like = …" → "ustedes deciden en comentarios …" → meta 1,000 → "Parte 2: …".
+- Ideas en cola (tachar al usarlas):
+  - [x] e232 Mi papá de 60 años vuelve a jugar
+  - [x] e233 Mi hija quiere ser portera
+  - [ ] e234 Mi abuelo de 80 quiere tirar un penal en un estadio
+  - [ ] e235 Mi hermano gemelo juega en el equipo rival
+  - [ ] Mi novia nunca ha visto un partido de fútbol
+  - [ ] El niño más bajito quiere ser delantero
+  - [ ] Mi hijo quiere ser quarterback (NFL)
+  - [ ] El portero que nunca ha atajado un penal
+  - [ ] Mi mamá quiere ser árbitro
+  - [ ] El equipo de mi colonia vs un equipo profesional
+  - [ ] Mi hijo zurdo quiere ser el nuevo Messi
+  - [ ] El jugador de 1 brazo quiere jugar en primera
