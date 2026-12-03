@@ -261,3 +261,5 @@ Cuentas: **Instagram @como.deportes** + **YouTube "¿Cómo deportes?"**. Cada vi
 - IG series reprogramadas 10:00 CDMX (16:00Z): Hijo P3 (3 dic) · NFL P3 (4) · Hijo P4 (5) · Campo P5 (6) · Estadio P3 (7) · Estadio P4 (8).
 - Pendiente IG: edits fallidas fuertes (Casillas 0dfcf6a0, Götze ede15042, Agüero ac6a95f3, Messi-Boateng a5f6f78c, Zlatan 0b3398ff, Bale b60a244b, Lampard e94aa383, Carlos Alberto d67b8466) + nuevas CR7 f3239659, Rooney 5fab7fff, Zidane-Henry bb5d5958 → reprogramar después del 8 dic en hueco 16:00Z o reemplazando golf/tenis 2D flojos.
 - SERIE NUEVA "Mi papá de 60 años vuelve a jugar" P1 (e232): postId 4e36684d-be85-4c6b-bcb7-388a7e69e9e0 · IG programado 4 dic 19:00Z (pub 12eada4a) · YT pub e6e2fc9c (4 dic 16:00Z) → publicar con la cuota del 4 dic (después de 08:00Z).
+- SERIE NUEVA "Mi hija quiere ser portera" P1 (e233): postId 11f450e3-2eca-43a2-ba6f-879a3882d15f · IG programado 5 dic 19:00Z (pub 03062d5e) · YT pub 352dd673 (4 dic 22:00Z) → cuota del 4 dic.
+- Recordatorio 4 dic 08:15Z (trig_01W9gCcY6TmKq9ap9gJn6m6L): publicar YT papá P1, portera P1, Zidane–Henry, Rooney, Messi 91.
