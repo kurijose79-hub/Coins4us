@@ -104,3 +104,14 @@ El usuario quiere que TODO se suba directo, sin pedirle aprobación nunca (permi
 6. **Tenis 2D y golf 2D**: no hacer más (mediana 250 vistas).
 7. **YouTube programado: nunca replaceScheduled** (lo deja privado).
 8. Correr `python3 videos/analisis/analizar.py` en cada turno; agregar datos a ig_reels.tsv / yt_shorts.tsv / subs_canal.tsv.
+
+## META (3 dic): 10,000 seguidores en total (YouTube + Instagram) para enero
+Hoy: YT 546 + IG ~220 ≈ 766 → faltan ~9,200 en ~30 días ≈ 300/día (récord actual: +146/día en YT el 22 nov).
+Plan:
+1. 5 Shorts/día en YT (límite de vidIQ) → 3 deben ser SERIES (Hijo, NFL, Campo/Estadio/Club) y 2 edits; nunca días sin serie.
+2. Cada video termina con "comenta tu nombre y apareces" y cada parte nombra a los que comentaron (es lo que más convierte).
+3. Mi hijo futbolista = serie principal (+32 subs en P1): una parte cada día.
+4. Celebraciones solo en hitos (600, 700, 1,000…) con los nombres de quienes comentaron.
+5. 2–3 videos largos por semana (horas de reproducción para monetizar).
+6. IG: 5 reels/día espaciados 3 h, series a las 10:00 y edits fuertes a las 13:00 y 20:30 CDMX.
+7. Avisar al usuario (PushNotification) en cuanto algo bloquee publicaciones.
