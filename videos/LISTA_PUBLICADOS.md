@@ -252,3 +252,7 @@ Cuentas: **Instagram @como.deportes** + **YouTube "¿Cómo deportes?"**. Cada vi
 - VIDEO LARGO 4 "TOP 30 fútbol y NFL en 3D" (videos/largos/top30_futbol_nfl_3d.mp4, 6:17): borrador YT postId a604f525-f0fd-4ba9-bd4a-da5d21301afc pub e4833fcd-2a56-49a9-bb48-15673d6fa884 (2 dic 01:00Z). Publicar cuando haya aprobación.
 - Edit nueva CR7 chilena Juventus (e222): borrador YT postId f3239659-b890-4dd5-961e-ed08610fa706 pub 3a113eff-a7e6-419b-9ab4-f75ccc95a797 (1 dic 19:00Z) · IG cuando se reconecte. Canal 545 subs (30 nov 16Z).
 - Edit Rooney chilena derbi (e223): borrador YT postId 5fab7fff-eb6a-4a7b-bf77-fb50b615b5e7 pub ed64f1b3-fda8-4e92-9bfb-2b7ba14789c4 (2 dic 19:00Z). Canal 545 subs / 93,440 vistas (30 nov 20Z).
+
+## 3 dic (usuario presente → aprobaciones OK) — cuota YT 5/5
+- NFL P3 (3 dic 19:00Z) · CR7 chilena (3 dic 16:00Z) · Campo P5 (3 dic 22:00Z) · Estadio P4 (4 dic 01:30Z) · Largo 4 Top 30 (4 dic 02:00Z)
+- Pendientes YT: Rooney (5fab7fff, pub ed64f1b3) · Messi 91 (ab4daa2b, pub ea4181ba) · Odell, Karius, Lampard, Bale, Carlos Alberto, México lote 2, edits lote 2.
