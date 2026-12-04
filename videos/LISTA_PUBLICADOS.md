@@ -269,4 +269,4 @@ Cuentas: **Instagram @como.deportes** + **YouTube "¿Cómo deportes?"**. Cada vi
 - SERIE NUEVA "Mi novia nunca ha visto un partido" P1 (e236): borrador postId 93d5402a-d6d7-4689-b4ff-5bd520548b3a · YT pub 86ee0c3e (6 dic 16:00Z) · IG pub c3e1a566 (8 dic 20:00Z) → falta publicar (aprobación).
 
 ## COLA (4 dic) — Partes 1 sueltas listas, sin subir (vidIQ pide aprobación y no hubo quien aprobara)
-- e237 El niño más bajito · e238 El portero sin penales · e239 Mi mamá árbitro · e240 Mi colonia vs profesionales · e241 El nuevo Messi (videos/serie_youtube/)
+- e237 El niño más bajito · e238 El portero sin penales · e239 Mi mamá árbitro · e240 Mi colonia vs profesionales · e241 El nuevo Messi · e242 Jugador de un brazo · e243 El árbitro comprado (videos/serie_youtube/)
