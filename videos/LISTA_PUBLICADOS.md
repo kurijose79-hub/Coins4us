@@ -267,3 +267,6 @@ Cuentas: **Instagram @como.deportes** + **YouTube "¿Cómo deportes?"**. Cada vi
 - SERIE NUEVA "Mi gemelo juega en el rival" P1 (e235): borrador postId ad3d6772-aee2-4dd9-b75b-4cdc7b6778ef · YT pub 39336a97 (5 dic 22:00Z) · IG pub e18248e1 (7 dic 20:00Z) → falta publicar (aprobación).
 - Turno 3 dic 20:05Z: 546 subs / 98,236 vistas. Publicar pide aprobación del usuario → abuelo (IG) y gemelo quedan en borrador hasta que apruebe.
 - SERIE NUEVA "Mi novia nunca ha visto un partido" P1 (e236): borrador postId 93d5402a-d6d7-4689-b4ff-5bd520548b3a · YT pub 86ee0c3e (6 dic 16:00Z) · IG pub c3e1a566 (8 dic 20:00Z) → falta publicar (aprobación).
+
+## COLA (4 dic) — Partes 1 sueltas listas, sin subir (vidIQ pide aprobación y no hubo quien aprobara)
+- e237 El niño más bajito · e238 El portero sin penales · e239 Mi mamá árbitro · e240 Mi colonia vs profesionales · e241 El nuevo Messi (videos/serie_youtube/)
