@@ -124,9 +124,9 @@ Plan:
 - Ideas en cola (tachar al usarlas):
   - [x] e232 Mi papá de 60 años vuelve a jugar
   - [x] e233 Mi hija quiere ser portera
-  - [ ] e234 Mi abuelo de 80 quiere tirar un penal en un estadio
-  - [ ] e235 Mi hermano gemelo juega en el equipo rival
-  - [ ] Mi novia nunca ha visto un partido de fútbol
+  - [x] e234 Mi abuelo de 80 quiere tirar un penal en un estadio
+  - [x] e235 Mi hermano gemelo juega en el equipo rival
+  - [x] e236 Mi novia nunca ha visto un partido de fútbol
   - [ ] El niño más bajito quiere ser delantero
   - [ ] Mi hijo quiere ser quarterback (NFL)
   - [ ] El portero que nunca ha atajado un penal
