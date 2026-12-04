@@ -279,3 +279,7 @@ Cuentas: **Instagram @como.deportes** + **YouTube "¿Cómo deportes?"**. Cada vi
 - 6 dic: novia 93d5402a/86ee0c3e (16:00Z) · e242 brazo 7e2b01a5/0e41dea9 (18:00Z) · e243 árbitro comprado b85e259b/7d272a59 (20:00Z) · e244 abuela 106f50f6/39290e97 (22:00Z) · e245 capitán e5a7650a/f5f8f9a5 (7 dic 00:30Z)
 - 7 dic: e246–e249 (subidos a vidIQ: 24f718eb, 81dde464, 43c6737b, 7df3589f; falta borrador) + Rooney 5fab7fff/ed64f1b3 · Messi 91 ab4daa2b/ea4181ba
 - 4 dic 16–21Z (fábrica): renderizados e250–e259 (videos/serie_youtube/). Ideas nuevas e260–e269 agregadas. PENDIENTE subir e246–e259 (14 videos): la subida a vidIQ quedó esperando aprobación y se canceló sin respuesta.
+- 4 dic 21–23Z: e246–e249 borradores YT+IG; IG programado 9 dic 15:30Z (fca30340), 9 dic 20:30Z (fc3964f3), 9 dic 23:30Z (86d9ec70), 10 dic 15:30Z (8f55f6e4).
+  COLA YT 7 dic: e246 fca30340/9aac9d3d (16:00Z) · e247 fc3964f3/5dbb7f25 (18:00Z) · e248 86d9ec70/329ddb6a (20:00Z) · e249 8f55f6e4/929eda39 (22:00Z).
+- e250–e254 subidos a storage (uploadIds 33c2e289, a9998f81, fb272673, 63758fc7, 0a96372b): falta confirmar ready + borrador. e255–e261 renderizados, sin subir.
+- Usuario (4 dic 22Z): "puras en su mayoría Partes 1", intensificar.
