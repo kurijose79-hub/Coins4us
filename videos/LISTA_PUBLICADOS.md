@@ -270,3 +270,11 @@ Cuentas: **Instagram @como.deportes** + **YouTube "¿Cómo deportes?"**. Cada vi
 
 ## COLA (4 dic) — Partes 1 sueltas listas, sin subir (vidIQ pide aprobación y no hubo quien aprobara)
 - e237 El niño más bajito · e238 El portero sin penales · e239 Mi mamá árbitro · e240 Mi colonia vs profesionales · e241 El nuevo Messi · e242 Jugador de un brazo · e243 El árbitro comprado · e244 Gol de medio campo de la abuela · e245 El capitán sin equipo · e246 Balón de Oro del barrio · e247 QB de 12 años · e248 La final sin portero · e249 El estadio en mi patio (videos/serie_youtube/)
+
+## 4 dic (usuario presente) — fábrica de Partes 1 sueltas
+- YT 4 dic (5/5): Mi papá P1 publicado (https://www.youtube.com/watch?v=G3q1MIP-3f8) · portera P1 18:00Z · Zidane–Henry 20:00Z · e237 bajito 22:00Z (422bccdd) · e238 portero sin penales 5 dic 00:30Z (38a2a955).
+- IG programados: e237 4 dic 22:30Z · e238 5 dic 01:00Z · e239 5 dic 21:30Z · e240 5 dic 23:30Z · e241 6 dic 22:30Z · e242 7 dic 01:00Z · e243 7 dic 22:30Z · e244 8 dic 01:00Z · e245 8 dic 22:30Z.
+### COLA YT (publicar el destino YT después de 08:00Z de ese día; draft_get → revision → publish)
+- 5 dic: abuelo 29e1a940/1295a15a (16:00Z) · gemelo ad3d6772/39336a97 (22:00Z) · e239 mamá árbitro aa0c003d/d047565c (18:00Z) · e240 colonia 19516662/6a8542e6 (20:00Z) · e241 Messi 9daad1ff/1cf67532 (6 dic 00:30Z)
+- 6 dic: novia 93d5402a/86ee0c3e (16:00Z) · e242 brazo 7e2b01a5/0e41dea9 (18:00Z) · e243 árbitro comprado b85e259b/7d272a59 (20:00Z) · e244 abuela 106f50f6/39290e97 (22:00Z) · e245 capitán e5a7650a/f5f8f9a5 (7 dic 00:30Z)
+- 7 dic: e246–e249 (subidos a vidIQ: 24f718eb, 81dde464, 43c6737b, 7df3589f; falta borrador) + Rooney 5fab7fff/ed64f1b3 · Messi 91 ab4daa2b/ea4181ba
