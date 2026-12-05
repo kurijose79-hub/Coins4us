@@ -283,3 +283,4 @@ Cuentas: **Instagram @como.deportes** + **YouTube "¿Cómo deportes?"**. Cada vi
   COLA YT 7 dic: e246 fca30340/9aac9d3d (16:00Z) · e247 fc3964f3/5dbb7f25 (18:00Z) · e248 86d9ec70/329ddb6a (20:00Z) · e249 8f55f6e4/929eda39 (22:00Z).
 - e250–e254 subidos a storage (uploadIds 33c2e289, a9998f81, fb272673, 63758fc7, 0a96372b): falta confirmar ready + borrador. e255–e261 renderizados, sin subir.
 - Usuario (4 dic 22Z): "puras en su mayoría Partes 1", intensificar.
+- 5 dic 04Z: renderizados e262–e269 (20 Partes 1 sin subir: e250–e269). Ideas nuevas e270–e279.
