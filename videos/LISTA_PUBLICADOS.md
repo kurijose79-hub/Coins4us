@@ -284,3 +284,4 @@ Cuentas: **Instagram @como.deportes** + **YouTube "¿Cómo deportes?"**. Cada vi
 - e250–e254 subidos a storage (uploadIds 33c2e289, a9998f81, fb272673, 63758fc7, 0a96372b): falta confirmar ready + borrador. e255–e261 renderizados, sin subir.
 - Usuario (4 dic 22Z): "puras en su mayoría Partes 1", intensificar.
 - 5 dic 04Z: renderizados e262–e269 (20 Partes 1 sin subir: e250–e269). Ideas nuevas e270–e279.
+- 5 dic 12Z: renderizados e270–e279. 30 Partes 1 sin subir (e250–e279). Cola YT del 5 dic NO publicada (aprobación sin respuesta).
