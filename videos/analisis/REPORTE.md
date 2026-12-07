@@ -23,6 +23,8 @@
 | 01 Dec 00h | 01 Dec 04h | 545→545 | **0** |
 | 01 Dec 04h | 01 Dec 12h | 545→545 | **0** |
 | 01 Dec 12h | 03 Dec 20h | 545→546 | **0** |
+| 03 Dec 20h | 04 Dec 02h | 546→547 | **4** |
+| 04 Dec 02h | 07 Dec 04h | 547→568 | **7** |
 
 ## 2. Instagram por formato (últimos reels)
 
