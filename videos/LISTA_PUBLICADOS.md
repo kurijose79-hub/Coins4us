@@ -304,3 +304,9 @@ IG programado: e250 10dic 20:30Z, e251 10dic 23:30Z, e252 11dic 14:00Z, e253 11d
 COLA YT:
 - 11 dic: Messi 91 ab4daa2b/ea4181ba, e250 094d3c22/7d9a954e 16:00Z, e251 f5a4333e/84ed774b 18:00Z, e252 9b6a1f0a/128be1fd 20:00Z, e253 f2217546/d58bd92a 22:00Z
 - 12 dic: e254 f3f3c0bd/443311a0 16:00Z
+
+## Subidos a vidIQ (8 dic, sin borrador todavía)
+- e255 83aaade5-644b-463d-a953-f9695d16b6f8
+- e256 b9dc2999-7579-43cc-ba59-f6c330e025ec
+- e257 be13a81b-e52f-4fca-84c9-339c913b49e9
+Huecos IG libres: 12 dic 14:00/15:30/20:30/23:30Z; 13 dic 14:00/15:30/17:30/20:30/23:30Z
