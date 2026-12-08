@@ -298,3 +298,9 @@ COLA YT pendiente (publicar destino YT tras 08:00Z):
 - 9 dic: abuelo 29e1a940/1295a15a, gemelo ad3d6772/39336a97, e239 aa0c003d/d047565c, e240 19516662/6a8542e6, e241 9daad1ff/1cf67532
 - 10 dic: novia 93d5402a/86ee0c3e, e242 7e2b01a5/0e41dea9, e243 b85e259b/7d272a59, e244 106f50f6/39290e97, Rooney 5fab7fff/ed64f1b3
 - Después: Messi 91 ab4daa2b/ea4181ba, e250–e279
+
+## e250–e254 (borradores YT+IG, 8 dic)
+IG programado: e250 10dic 20:30Z, e251 10dic 23:30Z, e252 11dic 14:00Z, e253 11dic 15:30Z, e254 11dic 20:30Z
+COLA YT:
+- 11 dic: Messi 91 ab4daa2b/ea4181ba, e250 094d3c22/7d9a954e 16:00Z, e251 f5a4333e/84ed774b 18:00Z, e252 9b6a1f0a/128be1fd 20:00Z, e253 f2217546/d58bd92a 22:00Z
+- 12 dic: e254 f3f3c0bd/443311a0 16:00Z
