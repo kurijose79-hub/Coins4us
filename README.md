@@ -1,6 +1,7 @@
 # audioUS
 
 🔗 **App en vivo:** https://kurijose79-hub.github.io/Coins4us/
+(se despliega automáticamente con GitHub Actions en cada push a esta rama)
 
 App hecha con React + Vite + TypeScript + Tailwind CSS que convierte libros en
 audiolibros usando la síntesis de voz del navegador (Web Speech API). Todo el
