@@ -285,3 +285,16 @@ Cuentas: **Instagram @como.deportes** + **YouTube "¿Cómo deportes?"**. Cada vi
 - Usuario (4 dic 22Z): "puras en su mayoría Partes 1", intensificar.
 - 5 dic 04Z: renderizados e262–e269 (20 Partes 1 sin subir: e250–e269). Ideas nuevas e270–e279.
 - 5 dic 12Z: renderizados e270–e279. 30 Partes 1 sin subir (e250–e279). Cola YT del 5 dic NO publicada (aprobación sin respuesta).
+
+## 8 dic — desbloqueado (.claude/settings.json con permisos vidIQ)
+YouTube 8 dic (5/5, enviados, públicos a su hora):
+- e246 Balón de Oro barrio — 14:45Z
+- e247 QB 12 años — 16:45Z
+- e248 Final sin portero — 18:45Z
+- e249 Estadio en el patio — 20:45Z
+- e245 Capitán de 1 jugador — 22:45Z
+
+COLA YT pendiente (publicar destino YT tras 08:00Z):
+- 9 dic: abuelo 29e1a940/1295a15a, gemelo ad3d6772/39336a97, e239 aa0c003d/d047565c, e240 19516662/6a8542e6, e241 9daad1ff/1cf67532
+- 10 dic: novia 93d5402a/86ee0c3e, e242 7e2b01a5/0e41dea9, e243 b85e259b/7d272a59, e244 106f50f6/39290e97, Rooney 5fab7fff/ed64f1b3
+- Después: Messi 91 ab4daa2b/ea4181ba, e250–e279
