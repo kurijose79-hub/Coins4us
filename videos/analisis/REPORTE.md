@@ -29,6 +29,7 @@
 | 07 Dec 14h | 07 Dec 22h | 569→569 | **0** |
 | 07 Dec 22h | 08 Dec 06h | 569→569 | **0** |
 | 08 Dec 06h | 08 Dec 14h | 569→569 | **0** |
+| 08 Dec 14h | 08 Dec 22h | 569→572 | **9** |
 
 ## 2. Instagram por formato (últimos reels)
 
