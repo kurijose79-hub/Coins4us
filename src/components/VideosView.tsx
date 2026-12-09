@@ -72,7 +72,10 @@ export function VideosView() {
             />
           </div>
           <div className="flex flex-wrap items-center justify-between gap-3 p-4">
-            <h3 className="font-black text-slate-800 dark:text-white">{current.title}</h3>
+            <div>
+              <h3 className="font-black text-slate-800 dark:text-white">{current.title}</h3>
+              <a href={`https://www.youtube.com/watch?v=${current.id}`} target="_blank" rel="noreferrer" className="text-sm font-bold text-red-500 hover:underline">▶ Abrir en YouTube</a>
+            </div>
             {s.videos.includes(current.id) ? (
               <span className="font-extrabold text-green-500">✓ Visto</span>
             ) : (
@@ -89,7 +92,8 @@ export function VideosView() {
             {s.myVideos.map((v) => (
               <div key={v.id} className={`group overflow-hidden rounded-2xl border-2 ${playing === v.id ? 'border-sky-400' : 'border-slate-200 dark:border-slate-700'}`}>
                 <button onClick={() => setPlaying(v.id)} className="relative block w-full">
-                  <img src={`https://i.ytimg.com/vi/${v.id}/mqdefault.jpg`} alt="" className="aspect-video w-full object-cover" loading="lazy" />
+                  <div className="flex aspect-video w-full items-center justify-center bg-gradient-to-br from-red-500 to-rose-700 text-4xl text-white">▶</div>
+                  <img src={`https://i.ytimg.com/vi/${v.id}/mqdefault.jpg`} alt="" className="absolute inset-0 aspect-video w-full object-cover" loading="lazy" onError={(e) => e.currentTarget.remove()} />
                   {s.videos.includes(v.id) && <span className="absolute right-2 top-2 rounded-full bg-green-500 px-2 text-xs font-black text-white">✓ VISTO</span>}
                 </button>
                 <div className="flex items-start justify-between gap-2 p-2">
