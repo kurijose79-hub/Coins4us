@@ -310,3 +310,14 @@ COLA YT:
 - e256 b9dc2999-7579-43cc-ba59-f6c330e025ec
 - e257 be13a81b-e52f-4fca-84c9-339c913b49e9
 Huecos IG libres: 12 dic 14:00/15:30/20:30/23:30Z; 13 dic 14:00/15:30/17:30/20:30/23:30Z
+
+## 9 dic — YouTube
+- abuelo (29e1a940) → público 16:30Z · enviado
+- gemelo (ad3d6772) → público 18:30Z · enviado
+- e239 mamá árbitro (aa0c003d) → público 20:30Z · enviado
+- e240 colonia (19516662) → público 22:30Z · enviado
+- e241 Messi zurdo (9daad1ff-8ede-4fd9-a2f3-b370a3d41136, pub 1cf67532-1c6b-4336-b063-60f2db5b807b) → borrador con publishAt 10 dic 00:30Z, rev 871522b8 · FALTA publicar (aprobación pendiente)
+
+## Renderizados nuevos
+- Ideas e280–e289 agregadas a p1ideas.py
+- e280 (portero de un brazo), e281 (penal de mi abuela) renderizados, sin subir
