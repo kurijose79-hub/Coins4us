@@ -1,62 +1,47 @@
-# Audiolibros
+# Coins4us · Aprende a invertir jugando 🪙
 
-App hecha con React + Vite + TypeScript + Tailwind CSS que convierte libros en
-audiolibros usando la síntesis de voz del navegador (Web Speech API). Todo el
-procesamiento ocurre en el dispositivo: tus libros nunca se suben a un
-servidor.
+App web estilo Duolingo para aprender a invertir desde cero, en español
+(con ejemplos para México). React + Vite + TypeScript + Tailwind, sin backend:
+el progreso se guarda en el navegador.
 
-## Secciones de la app
+## Qué trae
 
-- **Cuenta**: elige tu idioma (12 idiomas) y usa el **Lab de voz** para
-  previsualizar y elegir entre las voces instaladas en tu navegador/sistema,
-  con velocidad y tono predeterminados.
-- **Crear**: sube un archivo `.txt`/`.pdf` o pega texto (funciona ya). También
-  muestra, sin fingir que funcionan, las tarjetas de "Crear con IA",
-  "Traducción" e "Importar de YouTube/web", que requieren conectar un
-  servicio externo de IA.
-- **Biblioteca**: tus libros agrupados por serie cuando aplica, más un
-  estante de **audiolibros gratis de dominio público** (extractos de obras
-  como el Quijote o Alicia en el país de las maravillas, con su fuente
-  siempre visible, como exige su licencia).
-- **Análisis**: estadísticas de lectura (libros empezados/terminados, tiempo
-  escuchado estimado) y una lista de recomendados basada en lo que aún no
-  empezaste. El asistente conversacional sobre tus libros también requiere
-  una API de IA y por ahora solo se muestra como próximamente.
-
-## Lector
-
-- Reproduce el libro frase por frase, resaltando el texto que se está
-  leyendo y con navegación por **capítulos** (detectados automáticamente por
-  encabezados tipo "Capítulo 1") además de por frase.
-- Progreso guardado en IndexedDB para continuar donde quedaste.
-
-## Limitaciones conocidas (a propósito, no son bugs)
-
-- **No hay clonación de voz real**: grabar un video para crear tu propia voz
-  requiere un servicio de IA de voz (tipo ElevenLabs) conectado por API; no
-  se puede hacer solo en el navegador. Esta app no lo simula.
-- **No hay generación de libros con IA, traducción automática, ni importación
-  desde YouTube o páginas web**: todo esto requiere una API externa (de texto,
-  traducción o de extracción de contenido) que no está conectada. Se muestran
-  como "próximamente" en vez de fingir que funcionan.
-- **No hay conexión con Kindle/Google Books/Drive**: requiere OAuth con un
-  backend que esta app no tiene.
-- **"Audiolibros gratis" son solo de dominio público**: no se ocultan fuentes
-  de libros con derechos de autor; eso sería distribución no autorizada.
-- No es posible exportar el audio generado a un archivo `.mp3`/`.wav`: los
-  navegadores no exponen la salida de `speechSynthesis` como audio grabable.
-- Formatos soportados: `.txt`, `.pdf` y texto pegado. EPUB no está soportado
-  todavía.
+- **Camino de aprendizaje**: 9 unidades, 27 lecciones. Cada lección tiene
+  tarjetas de concepto (con botón 🔊 para escucharlas) y 5 tipos de ejercicio:
+  opción múltiple, verdadero/falso, completar la frase, relacionar pares y
+  ordenar pasos. Los errores regresan al final de la lección, como en Duolingo.
+  - Unidades: El dinero y tú · Interés compuesto · Deudas · Renta fija (CETES)
+    · Bolsa y acciones · ETFs y diversificación · Riesgo y psicología ·
+    Cripto y estafas · Retiro y plan.
+- **Gamificación**: XP, niveles con títulos, racha diaria con protector,
+  vidas que se recargan solas (1 cada 20 min), gemas, tienda, estrellas por
+  lección, combos, 13 logros y meta diaria. Mascota: Coini 🪙.
+- **Videos**: pega cualquier link de YouTube y míralo dentro de la app
+  (reproductor `youtube-nocookie`), márcalo como visto y gana XP. Incluye
+  búsquedas por tema y canales recomendados que abren YouTube.
+- **Libros**: resúmenes originales de 8 clásicos (Graham, Bogle, Malkiel,
+  Lynch, Housel, Clason, Kiyosaki, Sofía Macías) con ideas clave, lectura en
+  voz alta y quiz para ganar XP y gemas.
+- **Laboratorio**:
+  - Calculadora de interés compuesto con gráfica interactiva
+    (aportaciones vs. intereses).
+  - Bolsa de práctica: $100,000 virtuales, 6 activos ficticios con precios
+    aleatorios, noticias que mueven el mercado y avance mes a mes.
+- **Perfil**: estadísticas, XP de los últimos 7 días, logros, tienda y ajustes.
 
 ## Desarrollo
 
 ```bash
 npm install
-npm run dev
+npm run dev     # servidor local
+npm run build   # build de producción en dist/
 ```
 
-## Build de producción
+## Limitaciones conocidas
 
-```bash
-npm run build
-```
+- El progreso vive en `localStorage`: no hay cuentas ni sincronización
+  entre dispositivos.
+- Los videos no vienen precargados: la app abre búsquedas de YouTube y tú
+  agregas los que te gusten pegando el link.
+- La bolsa de práctica usa empresas y precios ficticios.
+- Contenido educativo; no es asesoría financiera.

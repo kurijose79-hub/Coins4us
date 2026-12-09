@@ -1,0 +1,9 @@
+{
+  "name": "Coins4us · Aprende a invertir",
+  "short_name": "Coins4us",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#22c55e",
+  "icons": [{ "src": "/favicon.svg", "sizes": "any", "type": "image/svg+xml" }]
+}
