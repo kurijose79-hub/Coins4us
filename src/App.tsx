@@ -55,7 +55,7 @@ function Shell() {
       <nav className="fixed inset-y-0 left-0 z-20 hidden w-60 flex-col gap-2 border-r-2 border-slate-100 p-4 md:flex dark:border-slate-800">
         <button onClick={() => setTab('learn')} className="mb-6 flex items-center gap-2 px-3 pt-2">
           <Coini size={36} />
-          <span className="text-2xl font-black tracking-tight text-green-600">Coins4us</span>
+          <span className="text-2xl font-black tracking-tight text-green-600">Rendi</span>
         </button>
         {TABS.map((t) => (
           <button
@@ -104,7 +104,7 @@ function Shell() {
                 <h3 className="mb-2 font-black">💡 Tip del día</h3>
                 <p className="text-sm text-slate-600 dark:text-slate-300">{TIPS[new Date().getDate() % TIPS.length]}</p>
               </Card>
-              <p className="px-2 text-xs text-slate-400">Coins4us es una herramienta educativa. Nada aquí es asesoría financiera personalizada.</p>
+              <p className="px-2 text-xs text-slate-400">Rendi es una herramienta educativa. Nada aquí es asesoría financiera personalizada.</p>
             </aside>
           )}
         </div>

@@ -27,7 +27,7 @@ export function Onboarding() {
         {step === 0 && (
           <>
             <Coini size={160} className="bounce mx-auto" />
-            <h1 className="mt-4 text-5xl font-black tracking-tight text-green-600">Coins4us</h1>
+            <h1 className="mt-4 text-6xl font-black tracking-tight text-green-600">Rendi 📈</h1>
             <p className="mb-8 mt-2 text-xl font-bold text-slate-600 dark:text-slate-300">La forma divertida, gratis y efectiva de aprender a invertir.</p>
             <div className="mb-8 grid grid-cols-4 gap-2 text-sm font-bold text-slate-500">
               <span>🎮<br />Lecciones</span><span>🎬<br />Videos</span><span>📚<br />Libros</span><span>🧪<br />Simulador</span>

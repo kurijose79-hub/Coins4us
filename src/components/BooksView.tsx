@@ -57,7 +57,7 @@ export function BooksView({ openId, onOpened }: { openId: string | null; onOpene
           </button>
         ))}
       </div>
-      <p className="mt-8 text-xs text-slate-400">Los resúmenes son originales de Coins4us y no sustituyen la lectura de los libros. Te recomendamos comprarlos o buscarlos en tu biblioteca pública.</p>
+      <p className="mt-8 text-xs text-slate-400">Los resúmenes son originales de Rendi y no sustituyen la lectura de los libros. Te recomendamos comprarlos o buscarlos en tu biblioteca pública.</p>
       {open && <BookModal b={open} onClose={() => { stopSpeaking(); setOpen(null) }} />}
     </div>
   )

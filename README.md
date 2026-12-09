@@ -1,4 +1,6 @@
-# Coins4us · Aprende a invertir jugando 🪙
+# Rendi · Aprende a invertir jugando 📈
+
+_(repositorio: Coins4us)_
 
 App web estilo Duolingo para aprender a invertir desde cero, en español
 (con ejemplos para México). React + Vite + TypeScript + Tailwind, sin backend:

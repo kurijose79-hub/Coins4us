@@ -139,7 +139,7 @@ export function VideosView() {
             </a>
           ))}
         </div>
-        <p className="mt-3 text-xs text-slate-400">Coins4us no está afiliado a estos canales. El contenido de YouTube es de sus autores.</p>
+        <p className="mt-3 text-xs text-slate-400">Rendi no está afiliado a estos canales. El contenido de YouTube es de sus autores.</p>
       </section>
     </div>
   )

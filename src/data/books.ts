@@ -1,6 +1,6 @@
 import type { Book } from './types'
 
-// Resúmenes originales escritos para Coins4us. No reproducen el texto de los libros.
+// Resúmenes originales escritos para Rendi. No reproducen el texto de los libros.
 export const BOOKS: Book[] = [
   {
     id: 'babilonia',

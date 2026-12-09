@@ -129,7 +129,7 @@ export function ProfileView() {
         ) : (
           <button onClick={() => setConfirm(true)} className="text-sm font-bold text-slate-400 hover:text-rose-500">Reiniciar progreso</button>
         )}
-        <p className="mt-4 text-xs text-slate-400">Tu progreso se guarda en este dispositivo (navegador). Coins4us es educativo: no es asesoría financiera.</p>
+        <p className="mt-4 text-xs text-slate-400">Tu progreso se guarda en este dispositivo (navegador). Rendi es educativo: no es asesoría financiera.</p>
       </Card>
     </div>
   )
