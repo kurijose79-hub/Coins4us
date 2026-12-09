@@ -321,3 +321,7 @@ Huecos IG libres: 12 dic 14:00/15:30/20:30/23:30Z; 13 dic 14:00/15:30/17:30/20:3
 ## Renderizados nuevos
 - Ideas e280–e289 agregadas a p1ideas.py
 - e280 (portero de un brazo), e281 (penal de mi abuela) renderizados, sin subir
+- e241 YT publicado (público 10 dic 00:30Z) → YT 9 dic 5/5 completo
+- e255 (bac837e6-5166-41fe-9a8f-b7e64818ec68): IG programado 12 dic 14:00Z · YT pub d9786e34-5ff1-4d07-8062-834ec4318bf5 en cola 12 dic 18:00Z
+- e256 (b25ac436-c5dd-4388-b158-8a8f79921f59, rev 20c793bf-59f83386): IG pub f47cb451-036b-4152-bd04-73c19221bf66 (12 dic 15:30Z) FALTA publicar · YT pub 962799e5-d7c8-4a88-a7d6-184c23933e99 cola 12 dic 20:00Z
+- e282, e283 renderizados, sin subir
