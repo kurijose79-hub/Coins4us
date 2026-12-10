@@ -8,28 +8,42 @@ el progreso se guarda en el navegador.
 
 ## Qué trae
 
-- **Camino de aprendizaje**: 9 unidades, 27 lecciones. Cada lección tiene
-  tarjetas de concepto (con botón 🔊 para escucharlas) y 5 tipos de ejercicio:
-  opción múltiple, verdadero/falso, completar la frase, relacionar pares y
-  ordenar pasos. Los errores regresan al final de la lección, como en Duolingo.
-  - Unidades: El dinero y tú · Interés compuesto · Deudas · Renta fija (CETES)
-    · Bolsa y acciones · ETFs y diversificación · Riesgo y psicología ·
-    Cripto y estafas · Retiro y plan.
-- **Gamificación**: XP, niveles con títulos, racha diaria con protector,
-  vidas que se recargan solas (1 cada 20 min), gemas, tienda, estrellas por
-  lección, combos, 13 logros y meta diaria. Mascota: Coini 🪙.
-- **Videos**: pega cualquier link de YouTube y míralo dentro de la app
-  (reproductor `youtube-nocookie`), márcalo como visto y gana XP. Incluye
-  búsquedas por tema y canales recomendados que abren YouTube.
-- **Libros**: resúmenes originales de 8 clásicos (Graham, Bogle, Malkiel,
-  Lynch, Housel, Clason, Kiyosaki, Sofía Macías) con ideas clave, lectura en
-  voz alta y quiz para ganar XP y gemas.
-- **Laboratorio**:
-  - Calculadora de interés compuesto con gráfica interactiva
-    (aportaciones vs. intereses).
-  - Bolsa de práctica: $100,000 virtuales, 6 activos ficticios con precios
-    aleatorios, noticias que mueven el mercado y avance mes a mes.
-- **Perfil**: estadísticas, XP de los últimos 7 días, logros, tienda y ajustes.
+- **Prueba de nivel al inicio**: puedes empezar desde cero o contestar unas
+  preguntas rápidas (con botón “No lo sé”) para arrancar en tu nivel. Las
+  unidades anteriores se marcan ⏩ y quedan abiertas para repasar.
+- **Aprende a tu manera**: eliges si aprendes leyendo, escuchando (Coini te lee
+  todo en voz alta), viendo (videos sugeridos por tema) o jugando. También hay
+  letra grande y letra para dislexia (Lexend).
+- **Camino de 14 unidades y 42 lecciones**, en 3 secciones:
+  1. Fundamentos: ¿Qué es el dinero? · El dinero y tú · Bancos y pagos ·
+     Interés compuesto · Economía para la vida real (inflación, tasas, PIB).
+  2. Inversor: Deudas · Renta fija (CETES) · Bolsa · ETFs · Riesgo y psicología.
+  3. Experto: Gana más dinero · Seguros e impuestos · Cripto y estafas · Retiro.
+- **5 tipos de ejercicio**: opción múltiple, verdadero/falso, completar,
+  relacionar pares y ordenar. Los errores regresan al final y se guardan para
+  la **práctica de repaso** (que además te regala una vida).
+- **Prueba para saltar** cualquier unidad, como en Duolingo.
+- **Diversión y XP extra**: 5 minijuegos (Relámpago, Clasifica, Atrapa
+  monedas, Memorama, Cálculo veloz), misiones diarias, cofre diario, cofres al
+  terminar cada unidad, **XP doble** por 15 minutos, combos, rachas, vidas,
+  gemas, tienda y 17 logros.
+- **Coini, tutor con IA** (dentro de claude.ai): “explícamelo más fácil”,
+  “dame un ejemplo real” y un chat para preguntar lo que sea.
+- **Videos, libros y laboratorio** (calculadora de interés compuesto y bolsa
+  de práctica).
+
+## Guardar el progreso
+
+- **Dentro de claude.ai**: se guarda solo, ligado a la cuenta de quien abre la app.
+- **Hospedada en tu dominio (Vercel/Netlify)**: inicio de sesión con Google
+  vía Supabase (proyecto `coins4us`, tabla `progress` con RLS). El botón
+  “Continuar con Google” aparece en cuanto el proveedor Google está activado:
+  1. En Google Cloud Console crea un *OAuth Client ID* (tipo Web) con la URL de
+     redirección `https://ukwprlzdlishgxthiyjm.supabase.co/auth/v1/callback`.
+  2. En Supabase → Authentication → Sign In / Providers → Google, pega el
+     Client ID y el Secret y actívalo.
+  3. En Supabase → Authentication → URL Configuration, agrega la URL de tu sitio.
+- Sin nada de lo anterior, el progreso vive en el navegador.
 
 ## Desarrollo
 
@@ -41,8 +55,6 @@ npm run build   # build de producción en dist/
 
 ## Limitaciones conocidas
 
-- El progreso vive en `localStorage`: no hay cuentas ni sincronización
-  entre dispositivos.
 - Los videos no vienen precargados: la app abre búsquedas de YouTube y tú
   agregas los que te gusten pegando el link.
 - La bolsa de práctica usa empresas y precios ficticios.

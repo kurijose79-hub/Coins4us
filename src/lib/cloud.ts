@@ -42,8 +42,11 @@ async function withTimeout<T>(p: Promise<T>, ms: number): Promise<T | null> {
 export async function startCloud(o: Opts): Promise<{ save: (s: GameState) => void; signIn?: () => void; signOut?: () => void }> {
   const rt = (window as unknown as { claude?: ClaudeRuntime }).claude
   if (rt?.use) {
+    // Dentro de claude.ai solo se puede usar la base de datos del artifact (la página no puede llamar a otros servidores).
     const api = await tryClaude(rt, o)
     if (api) return api
+    o.onStatus({ kind: 'local' })
+    return { save: () => {} }
   }
   const url = import.meta.env.VITE_SUPABASE_URL as string | undefined
   const key = import.meta.env.VITE_SUPABASE_ANON_KEY as string | undefined
@@ -97,7 +100,21 @@ async function tryClaude(rt: ClaudeRuntime, o: Opts) {
   }
 }
 
+async function googleEnabled(url: string, key: string) {
+  try {
+    const r = await fetch(`${url}/auth/v1/settings`, { headers: { apikey: key } })
+    const j = (await r.json()) as { external?: { google?: boolean } }
+    return !!j.external?.google
+  } catch {
+    return false
+  }
+}
+
 async function startSupabase(url: string, key: string, o: Opts) {
+  if (!(await googleEnabled(url, key))) {
+    o.onStatus({ kind: 'local' })
+    return { save: () => {} }
+  }
   const { createClient } = await import('@supabase/supabase-js')
   const sb = createClient(url, key)
   const signIn = () => {

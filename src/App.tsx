@@ -94,7 +94,7 @@ function Shell() {
             <div className="pt-4">
               {tab === 'learn' && (
                 <>
-                  <div className="mb-6 grid gap-3 lg:hidden">
+                  <div className="grid gap-3 has-[*]:mb-6 lg:hidden">
                     <BoostBadge />
                   </div>
                   <div className="mb-8 grid grid-cols-2 gap-3">
