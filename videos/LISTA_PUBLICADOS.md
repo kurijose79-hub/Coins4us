@@ -336,3 +336,5 @@ Huecos IG libres: 12 dic 14:00/15:30/20:30/23:30Z; 13 dic 14:00/15:30/17:30/20:3
 - e281 (82e80dc0-1cdc-4efd-bc8b-dfc594105c52): IG 13 dic 14:00Z programado · YT pub 6191af05-7ba6-4938-b40e-13465c6dcff2 cola 13 dic 18:00Z
 - e282 (bdba7688-9fda-4543-917e-54c5457d9e53): IG 13 dic 15:30Z programado · YT pub 817984c0-5309-4fd6-8b19-0a586e934a00 cola 13 dic 20:00Z
 - Faltan subir: e283–e289
+- e283 (e9755d37-9b3b-456a-9af8-18cb2be2c267, rev 0ab928c2-e3d9f82b): borrador listo, IG pub 77b8dbd2-14e8-450d-9385-cb594aecd3f6 (13 dic 20:30Z) FALTA publicar (aprobación interrumpida) · YT pub 162ced18-2d5c-474f-a9f1-04a9fefcb17b cola 13 dic 22:00Z
+- Faltan subir: e284–e289
