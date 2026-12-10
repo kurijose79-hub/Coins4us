@@ -325,3 +325,8 @@ Huecos IG libres: 12 dic 14:00/15:30/20:30/23:30Z; 13 dic 14:00/15:30/17:30/20:3
 - e255 (bac837e6-5166-41fe-9a8f-b7e64818ec68): IG programado 12 dic 14:00Z · YT pub d9786e34-5ff1-4d07-8062-834ec4318bf5 en cola 12 dic 18:00Z
 - e256 (b25ac436-c5dd-4388-b158-8a8f79921f59, rev 20c793bf-59f83386): IG pub f47cb451-036b-4152-bd04-73c19221bf66 (12 dic 15:30Z) FALTA publicar · YT pub 962799e5-d7c8-4a88-a7d6-184c23933e99 cola 12 dic 20:00Z
 - e282, e283 renderizados, sin subir
+
+## 10 dic — YouTube 5/5 enviados
+- novia 15:30Z · e242 17:30Z · e243 19:30Z · e244 21:30Z · Rooney 23:30Z
+- e256 IG sigue pendiente (aprobación interrumpida)
+- Renderizados sin subir: e257, e280–e289
