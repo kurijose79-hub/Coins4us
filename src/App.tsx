@@ -1,8 +1,12 @@
 import { useCallback, useEffect, useState } from 'react'
 import { ALL_LESSONS } from './data/course'
 import { TIPS } from './data/tips'
-import type { Lesson, Unit } from './data/types'
 import { GameProvider, MAX_HEARTS, nextHeartIn, useGame } from './lib/store'
+import { lessonSession, reviewSession, testSession } from './lib/sessions'
+import { GameRunner, GamesView, type GameDef } from './components/Games'
+import { BoostBadge, QuestsCard } from './components/Quests'
+import { TutorChat } from './components/Tutor'
+import type { Session } from './components/LessonPlayer'
 import { BooksView } from './components/BooksView'
 import { Coini } from './components/Coini'
 import { LearnPath } from './components/LearnPath'
@@ -13,13 +17,14 @@ import { SimulatorView } from './components/SimulatorView'
 import { VideosView } from './components/VideosView'
 import { Bar, Btn, Card } from './components/ui'
 
-type Tab = 'learn' | 'videos' | 'books' | 'lab' | 'profile'
+type Tab = 'learn' | 'games' | 'videos' | 'books' | 'lab' | 'profile'
 
 const TABS: { id: Tab; label: string; icon: string }[] = [
   { id: 'learn', label: 'Aprender', icon: '🏠' },
+  { id: 'games', label: 'Juegos', icon: '🕹️' },
   { id: 'videos', label: 'Videos', icon: '🎬' },
   { id: 'books', label: 'Libros', icon: '📚' },
-  { id: 'lab', label: 'Laboratorio', icon: '🧪' },
+  { id: 'lab', label: 'Lab', icon: '🧪' },
   { id: 'profile', label: 'Perfil', icon: '🪙' },
 ]
 
@@ -34,7 +39,9 @@ export default function App() {
 function Shell() {
   const { s, xpToday } = useGame()
   const [tab, setTab] = useState<Tab>(() => (location.hash.slice(1) as Tab) || 'learn')
-  const [playing, setPlaying] = useState<{ l: Lesson; u: Unit } | null>(null)
+  const [playing, setPlaying] = useState<Session | null>(null)
+  const [game, setGame] = useState<GameDef | null>(null)
+  const [noReview, setNoReview] = useState(false)
   const [bookToOpen, setBookToOpen] = useState<string | null>(null)
   const clearBook = useCallback(() => setBookToOpen(null), [])
 
@@ -45,12 +52,23 @@ function Shell() {
 
   if (!s.onboarded) return <Onboarding />
 
-  if (playing) return <LessonPlayer lesson={playing.l} unit={playing.u} onExit={() => setPlaying(null)} />
+  const cls = `${s.bigText ? 'big-text' : ''} ${s.easyFont ? 'easy-font' : ''}`
+  if (playing) return <div className={cls}><LessonPlayer session={playing} onExit={() => setPlaying(null)} /></div>
+  if (game) return <div className={cls}><GameRunner game={game} onExit={() => setGame(null)} /></div>
+
+  const practice = () => {
+    const r = reviewSession(s)
+    if (r) setPlaying(r)
+    else {
+      setNoReview(true)
+      setTimeout(() => setNoReview(false), 3000)
+    }
+  }
 
   const nextLesson = ALL_LESSONS.find((l) => !s.lessons[l.id])
 
   return (
-    <div className="min-h-screen bg-white text-slate-800 dark:bg-slate-900 dark:text-slate-100">
+    <div className={`min-h-screen bg-white text-slate-800 dark:bg-slate-900 dark:text-slate-100 ${cls}`}>
       {/* Sidebar (desktop) */}
       <nav className="fixed inset-y-0 left-0 z-20 hidden w-60 flex-col gap-2 border-r-2 border-slate-100 p-4 md:flex dark:border-slate-800">
         <button onClick={() => setTab('learn')} className="mb-6 flex items-center gap-2 px-3 pt-2">
@@ -74,7 +92,32 @@ function Shell() {
           <main className="min-w-0 flex-1">
             <TopStats compact />
             <div className="pt-4">
-              {tab === 'learn' && <LearnPath onStart={(l, u) => setPlaying({ l, u })} onOpenBook={(id) => { setBookToOpen(id); setTab('books') }} />}
+              {tab === 'learn' && (
+                <>
+                  <div className="mb-6 grid gap-3 lg:hidden">
+                    <BoostBadge />
+                  </div>
+                  <div className="mb-8 grid grid-cols-2 gap-3">
+                    <button onClick={practice} className="press rounded-2xl border-2 border-b-4 border-sky-200 bg-sky-50 p-3 text-left dark:border-sky-900 dark:bg-sky-950">
+                      <p className="font-black text-sky-700 dark:text-sky-300">🏋️ Practicar</p>
+                      <p className="text-xs text-slate-500">{s.mistakes.length ? `${s.mistakes.length} errores por repasar` : 'Repaso rápido'} · +1 ❤️</p>
+                    </button>
+                    <button onClick={() => setTab('games')} className="press rounded-2xl border-2 border-b-4 border-amber-200 bg-amber-50 p-3 text-left dark:border-amber-900 dark:bg-amber-950">
+                      <p className="font-black text-amber-700 dark:text-amber-300">🕹️ Jugar</p>
+                      <p className="text-xs text-slate-500">Minijuegos con XP extra</p>
+                    </button>
+                  </div>
+                  {noReview && <p className="pop mb-4 rounded-2xl bg-slate-100 p-3 text-center text-sm font-bold dark:bg-slate-800">Completa al menos una lección para desbloquear los repasos 😉</p>}
+                  <div className="mb-8 lg:hidden"><QuestsCard /></div>
+                  <LearnPath
+                    onStart={(l, u) => setPlaying(lessonSession(l, u))}
+                    onOpenBook={(id) => { setBookToOpen(id); setTab('books') }}
+                    onTest={(ui) => setPlaying(testSession(ui))}
+                    onGame={setGame}
+                  />
+                </>
+              )}
+              {tab === 'games' && <GamesView onPlay={setGame} />}
               {tab === 'videos' && <VideosView />}
               {tab === 'books' && <BooksView openId={bookToOpen} onOpened={clearBook} />}
               {tab === 'lab' && <SimulatorView />}
@@ -85,6 +128,8 @@ function Shell() {
           {tab === 'learn' && (
             <aside className="sticky top-0 hidden h-fit w-80 shrink-0 gap-4 pt-4 lg:grid">
               <TopStats />
+              <BoostBadge />
+              <QuestsCard />
               <Card>
                 <div className="mb-2 flex items-center justify-between">
                   <h3 className="font-black">🎯 Meta diaria</h3>
@@ -97,7 +142,7 @@ function Shell() {
                 <Card>
                   <h3 className="mb-1 font-black">Sigue aprendiendo</h3>
                   <p className="mb-3 text-sm text-slate-500">{nextLesson.emoji} {nextLesson.unit.title}: {nextLesson.title}</p>
-                  <Btn className="w-full" onClick={() => setPlaying({ l: nextLesson, u: nextLesson.unit })}>Continuar</Btn>
+                  <Btn className="w-full" onClick={() => setPlaying(lessonSession(nextLesson, nextLesson.unit))}>Continuar</Btn>
                 </Card>
               )}
               <Card>
@@ -110,11 +155,13 @@ function Shell() {
         </div>
       </div>
 
+      {tab === 'learn' && <TutorChat />}
+
       {/* Bottom bar (mobile) */}
-      <nav className="fixed inset-x-0 bottom-0 z-30 grid grid-cols-5 border-t-2 border-slate-100 bg-white pb-[env(safe-area-inset-bottom)] md:hidden dark:border-slate-800 dark:bg-slate-900">
+      <nav className="fixed inset-x-0 bottom-0 z-30 grid grid-cols-6 border-t-2 border-slate-100 bg-white pb-[env(safe-area-inset-bottom)] md:hidden dark:border-slate-800 dark:bg-slate-900">
         {TABS.map((t) => (
-          <button key={t.id} onClick={() => setTab(t.id)} aria-label={t.label} className={`flex flex-col items-center py-2 text-[10px] font-extrabold uppercase ${tab === t.id ? 'text-sky-500' : 'text-slate-400'}`}>
-            <span className={`mb-0.5 rounded-xl border-2 px-3 py-0.5 text-2xl ${tab === t.id ? 'border-sky-300 bg-sky-50 dark:bg-sky-950' : 'border-transparent'}`}>{t.icon}</span>
+          <button key={t.id} onClick={() => setTab(t.id)} aria-label={t.label} className={`flex flex-col items-center py-2 text-[9px] font-extrabold uppercase ${tab === t.id ? 'text-sky-500' : 'text-slate-400'}`}>
+            <span className={`mb-0.5 rounded-xl border-2 px-2 py-0.5 text-2xl ${tab === t.id ? 'border-sky-300 bg-sky-50 dark:bg-sky-950' : 'border-transparent'}`}>{t.icon}</span>
             {t.label}
           </button>
         ))}

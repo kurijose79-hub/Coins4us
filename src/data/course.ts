@@ -1,6 +1,7 @@
 import type { Unit } from './types'
+import { U_BANKS, U_EARN, U_ECON, U_MONEY, U_PROTECT } from './unitsExtra'
 
-export const UNITS: Unit[] = [
+const BASE: Unit[] = [
   {
     id: 'u1',
     title: 'El dinero y tú',
@@ -506,6 +507,16 @@ export const UNITS: Unit[] = [
       },
     ],
   },
+]
+
+const [u1, u2, u3, u4, u5, u6, u7, u8, u9] = BASE
+
+export const UNITS: Unit[] = [U_MONEY, u1, U_BANKS, u2, U_ECON, u3, u4, u5, u6, u7, U_EARN, U_PROTECT, u8, u9]
+
+export const SECTIONS = [
+  { from: 0, title: 'Sección 1 · Fundamentos', desc: 'Dinero, bancos, ahorro y economía básica', emoji: '🌱' },
+  { from: 5, title: 'Sección 2 · Inversor', desc: 'Deudas, renta fija, bolsa, ETFs y psicología', emoji: '📈' },
+  { from: 10, title: 'Sección 3 · Experto', desc: 'Ingresos, protección, cripto y tu plan de vida', emoji: '🏆' },
 ]
 
 export const ALL_LESSONS = UNITS.flatMap((u) => u.lessons.map((l) => ({ ...l, unit: u })))

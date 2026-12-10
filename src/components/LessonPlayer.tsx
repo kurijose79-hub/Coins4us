@@ -1,22 +1,41 @@
-import { useEffect, useMemo, useState } from 'react'
-import type { Lesson, Unit } from '../data/types'
-import { useGame } from '../lib/store'
+import { useEffect, useMemo, useRef, useState } from 'react'
+import type { Exercise, TeachCard } from '../data/types'
+import { useGame, xpMult } from '../lib/store'
 import { sfx } from '../lib/sfx'
 import { speak, stopSpeaking } from '../lib/speak'
+import { ytSearch } from '../lib/format'
 import { Coini } from './Coini'
 import { correctAnswerText, ExerciseView, grade, isReady, type Selection } from './Exercises'
 import { Bar, Btn } from './ui'
 import { Confetti } from './Confetti'
+import { ExplainButtons } from './Tutor'
+
+export interface Item { ex: Exercise; key: string }
+
+export interface Session {
+  kind: 'lesson' | 'review' | 'test'
+  title: string
+  color: string
+  cards: TeachCard[]
+  items: Item[]
+  lessonId?: string
+  unitIndex?: number
+  maxMistakes?: number
+}
 
 type Step = { type: 'card'; i: number } | { type: 'ex'; i: number; retry?: boolean }
 
-const PRAISE = ['¡Excelente!', '¡Bien hecho!', '¡Correcto!', '¡Eres un crack!', '¡Así se invierte!', '¡Perfecto!']
+const PRAISE = ['¡Excelente!', '¡Bien hecho!', '¡Correcto!', '¡Eres un crack!', '¡Así se invierte!', '¡Perfecto!', '¡Tremendo!', '¡Vas volando!']
+const COMFORT = ['¡Casi! Así se aprende 💪', 'Tranquilo, lo repasamos al final', 'Errar es parte de aprender', '¡La próxima es tuya!']
 
-export function LessonPlayer({ lesson, unit, onExit }: { lesson: Lesson; unit: Unit; onExit: () => void }) {
-  const { s, loseHeart, finishLesson } = useGame()
+export const exText = (ex: Exercise) => (ex.kind === 'fill' ? `${ex.before} … ${ex.after}` : ex.prompt)
+
+export function LessonPlayer({ session, onExit }: { session: Session; onExit: () => void }) {
+  const { s, set, loseHeart, finishLesson, finishReview, placeAt } = useGame()
+  const isTest = session.kind === 'test'
   const initialSteps = useMemo<Step[]>(
-    () => [...lesson.cards.map((_, i) => ({ type: 'card' as const, i })), ...lesson.exercises.map((_, i) => ({ type: 'ex' as const, i }))],
-    [lesson],
+    () => [...session.cards.map((_, i) => ({ type: 'card' as const, i })), ...session.items.map((_, i) => ({ type: 'ex' as const, i }))],
+    [session],
   )
   const [steps, setSteps] = useState<Step[]>(initialSteps)
   const [pos, setPos] = useState(0)
@@ -25,43 +44,70 @@ export function LessonPlayer({ lesson, unit, onExit }: { lesson: Lesson; unit: U
   const [mistakes, setMistakes] = useState(0)
   const [combo, setCombo] = useState(0)
   const [bestCombo, setBestCombo] = useState(0)
-  const [finished, setFinished] = useState(false)
+  const [missed, setMissed] = useState<string[]>([])
+  const [fixed, setFixed] = useState<string[]>([])
+  const [finished, setFinished] = useState<null | 'pass' | 'fail'>(null)
   const [elapsed, setElapsed] = useState(0)
   const [startedAt] = useState(() => Date.now())
   const [confirmExit, setConfirmExit] = useState(false)
+  const [mult] = useState(() => xpMult(s))
+  const spoken = useRef(-1)
 
   const step = steps[pos]
   const total = steps.length
-  const outOfHearts = s.hearts <= 0 && !finished && result === null
+  const outOfHearts = !isTest && s.hearts <= 0 && !finished && result === null
+  const listen = s.autoSpeak || s.style === 'escuchar'
 
   useEffect(() => () => stopSpeaking(), [])
 
-  const xpEarned = useMemo(() => {
-    const base = 10 + lesson.exercises.length * 2
-    const bonus = mistakes === 0 ? 5 : 0
-    return base + bonus + Math.min(5, Math.floor(bestCombo / 3))
-  }, [lesson, mistakes, bestCombo])
+  const item = step?.type === 'ex' ? session.items[step.i] : null
+  const ex = item?.ex ?? null
+  const card = step?.type === 'card' ? session.cards[step.i] : null
 
+  // Auto-read for people who learn by listening
+  useEffect(() => {
+    if (!listen || spoken.current === pos || finished) return
+    spoken.current = pos
+    if (card) speak(`${card.title}. ${card.body}`)
+    else if (ex) speak(exText(ex))
+  }, [pos, listen, card, ex, finished])
+
+  const baseXp = session.kind === 'review' ? 10 + session.items.length : isTest ? 25 : 10 + session.items.length * 2
+  const xpEarned = (baseXp + (mistakes === 0 ? 5 : 0) + Math.min(5, Math.floor(bestCombo / 3))) * mult
   const stars = mistakes === 0 ? 3 : mistakes <= 2 ? 2 : 1
+
+  const finish = (outcome: 'pass' | 'fail') => {
+    setElapsed(Math.round((Date.now() - startedAt) / 1000))
+    setFinished(outcome)
+    if (outcome === 'fail') {
+      sfx.wrong()
+      return
+    }
+    sfx.win()
+    const base = xpEarned / mult
+    if (session.kind === 'lesson' && session.lessonId) finishLesson({ id: session.lessonId, stars, xp: base, perfect: mistakes === 0, combo: bestCombo, missed, fixed })
+    else if (session.kind === 'review') finishReview(base, fixed, missed, bestCombo)
+    else if (isTest && session.unitIndex !== undefined) {
+      placeAt(session.unitIndex + 1)
+      set((p) => ({ ...p, gems: p.gems + 20 }))
+      finishReview(base, [], [], bestCombo)
+    }
+  }
 
   const next = () => {
     setSel(null)
     setResult(null)
-    if (pos + 1 >= steps.length) {
-      sfx.win()
-      finishLesson(lesson.id, stars, xpEarned, mistakes === 0)
-      setElapsed(Math.round((Date.now() - startedAt) / 1000))
-      setFinished(true)
-    } else setPos(pos + 1)
+    if (pos + 1 >= steps.length) finish('pass')
+    else setPos(pos + 1)
   }
 
   const check = () => {
-    if (!step || step.type !== 'ex') return
-    const ex = lesson.exercises[step.i]
-    const ok = grade(ex, sel)
+    if (!step || step.type !== 'ex' || !item) return
+    const ok = grade(item.ex, sel)
     setResult(ok)
     if (ok) {
       sfx.correct()
+      if (s.mistakes.includes(item.key)) setFixed((f) => [...f, item.key])
       setCombo((c) => {
         setBestCombo((b) => Math.max(b, c + 1))
         return c + 1
@@ -70,17 +116,24 @@ export function LessonPlayer({ lesson, unit, onExit }: { lesson: Lesson; unit: U
       sfx.wrong()
       setMistakes((m) => m + 1)
       setCombo(0)
+      setMissed((m) => [...m, item.key])
+      if (isTest) return
       loseHeart()
-      // Duolingo style: the missed exercise comes back at the end
       setSteps((st) => [...st, { type: 'ex', i: step.i, retry: true }])
     }
   }
 
+  const afterFeedback = () => {
+    if (isTest && result === false && mistakes > (session.maxMistakes ?? 2)) finish('fail')
+    else next()
+  }
+
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => {
-      if (e.key !== 'Enter' || finished || outOfHearts) return
-      if (step?.type === 'card' || result !== null) next()
-      else if (step?.type === 'ex' && isReady(lesson.exercises[step.i], sel)) check()
+      if (e.key !== 'Enter' || finished || outOfHearts || confirmExit) return
+      if (step?.type === 'card') next()
+      else if (result !== null) afterFeedback()
+      else if (ex && isReady(ex, sel)) check()
     }
     window.addEventListener('keydown', onKey)
     return () => window.removeEventListener('keydown', onKey)
@@ -88,66 +141,101 @@ export function LessonPlayer({ lesson, unit, onExit }: { lesson: Lesson; unit: U
 
   if (finished) {
     const secs = elapsed
-    const answered = lesson.exercises.length
+    const answered = session.items.length
     const accuracy = Math.round((answered / (answered + mistakes)) * 100)
+    if (finished === 'fail') {
+      return (
+        <div className="fixed inset-0 z-40 flex flex-col items-center justify-center gap-5 bg-white p-6 text-center dark:bg-slate-900">
+          <Coini size={130} mood="sad" />
+          <h1 className="text-3xl font-black text-slate-800 dark:text-white">¡Casi lo logras!</h1>
+          <p className="max-w-sm text-slate-500">Esta prueba permite máximo {session.maxMistakes ?? 2} errores. No pasa nada: aprender las lecciones de esta unidad te dejará listo. 💪</p>
+          <Btn className="w-full max-w-sm" onClick={onExit}>Volver al camino</Btn>
+        </div>
+      )
+    }
     return (
       <div className="fixed inset-0 z-40 flex flex-col items-center justify-center gap-6 overflow-y-auto bg-white p-6 text-center dark:bg-slate-900">
         <Confetti />
         <Coini size={140} mood="wow" className="bounce" />
-        <h1 className="text-3xl font-black text-amber-500">¡Lección completada!</h1>
-        <div className="flex gap-1 text-5xl">
-          {[1, 2, 3].map((n) => (
-            <span key={n} className={`pop ${n <= stars ? '' : 'opacity-20 grayscale'}`} style={{ animationDelay: `${n * 150}ms` }}>⭐</span>
-          ))}
-        </div>
+        <h1 className="text-3xl font-black text-amber-500">
+          {isTest ? '¡Unidad desbloqueada! 🔓' : session.kind === 'review' ? '¡Repaso completado! +1 ❤️' : '¡Lección completada!'}
+        </h1>
+        {session.kind === 'lesson' && (
+          <div className="flex gap-1 text-5xl">
+            {[1, 2, 3].map((n) => (
+              <span key={n} className={`pop ${n <= stars ? '' : 'opacity-20 grayscale'}`} style={{ animationDelay: `${n * 150}ms` }}>⭐</span>
+            ))}
+          </div>
+        )}
         <div className="grid w-full max-w-md grid-cols-3 gap-3">
-          <Stat label="XP total" value={`+${xpEarned}`} color="#f59e0b" icon="⚡" />
+          <Stat label={mult > 1 ? 'XP ×2 ⚡' : 'XP total'} value={`+${xpEarned}`} color={mult > 1 ? '#d946ef' : '#f59e0b'} icon="⚡" />
           <Stat label="Precisión" value={`${accuracy}%`} color="#22c55e" icon="🎯" />
           <Stat label="Tiempo" value={`${Math.floor(secs / 60)}:${String(secs % 60).padStart(2, '0')}`} color="#0ea5e9" icon="⏱️" />
         </div>
-        {mistakes === 0 && <p className="font-bold text-purple-500">💎 ¡Lección perfecta! +5 gemas extra</p>}
+        {bestCombo >= 5 && <p className="font-bold text-orange-500">🔥 Mejor combo: {bestCombo} seguidas</p>}
+        {mistakes === 0 && session.kind === 'lesson' && <p className="font-bold text-purple-500">💎 ¡Lección perfecta! +5 gemas extra</p>}
+        {isTest && <p className="font-bold text-sky-500">💎 +20 gemas por saltar con estilo</p>}
         <Btn className="w-full max-w-md" onClick={onExit}>Continuar</Btn>
       </div>
     )
   }
 
-  const ex = step?.type === 'ex' ? lesson.exercises[step.i] : null
-  const card = step?.type === 'card' ? lesson.cards[step.i] : null
-
   return (
     <div className="fixed inset-0 z-40 flex flex-col bg-white dark:bg-slate-900">
       <header className="mx-auto flex w-full max-w-3xl items-center gap-4 px-4 pt-5">
         <button aria-label="Salir" onClick={() => setConfirmExit(true)} className="text-3xl font-bold text-slate-400 hover:text-slate-600">×</button>
-        <Bar value={pos / total} color={unit.color} className="flex-1" />
-        <span className="flex items-center gap-1 font-extrabold text-rose-500">❤️ {s.hearts}</span>
+        <Bar value={pos / total} color={session.color} className="flex-1" />
+        {isTest ? (
+          <span className="font-extrabold text-orange-500" title="Errores permitidos">🎯 {Math.max(0, (session.maxMistakes ?? 2) - mistakes)}</span>
+        ) : (
+          <span className="flex items-center gap-1 font-extrabold text-rose-500">❤️ {s.hearts}</span>
+        )}
       </header>
-      {combo >= 3 && result === null && <p className="pop mt-2 text-center text-sm font-extrabold text-orange-500">🔥 ¡{combo} seguidas!</p>}
+      <p className="mt-1 text-center text-xs font-extrabold uppercase tracking-wider text-slate-400">
+        {session.title}{mult > 1 && <span className="ml-2 text-fuchsia-500">⚡ XP ×2</span>}
+      </p>
+      {combo >= 3 && result === null && <p className="pop text-center text-sm font-extrabold text-orange-500">🔥 ¡{combo} seguidas!</p>}
 
-      <main className="mx-auto w-full max-w-2xl flex-1 overflow-y-auto px-5 py-8">
+      <main className="mx-auto w-full max-w-2xl flex-1 overflow-y-auto px-5 py-6">
         {outOfHearts ? (
           <div className="pop flex flex-col items-center gap-4 text-center">
             <Coini size={120} mood="sad" />
             <h2 className="text-2xl font-black text-slate-800 dark:text-white">Te quedaste sin vidas</h2>
-            <p className="text-slate-500">Las vidas se recargan solas (1 cada 20 min) o puedes recargarlas con gemas en la tienda. ¡Repasa un video o un libro mientras tanto!</p>
-            <Btn variant="blue" onClick={onExit}>Volver</Btn>
+            <p className="text-slate-500">Se recargan solas (1 cada 20 min). También puedes ganar una haciendo un repaso o usar gemas.</p>
+            <div className="grid w-full max-w-xs gap-3">
+              <Btn variant="red" disabled={s.gems < 50} onClick={() => set((p) => ({ ...p, gems: p.gems - 50, hearts: 5, heartsAt: Date.now() }))}>❤️ Recargar · 💎 50</Btn>
+              <Btn variant="white" onClick={onExit}>Volver</Btn>
+            </div>
           </div>
         ) : card ? (
           <div className="pop flex flex-col items-center text-center">
-            {step.type === 'card' && step.i === 0 && <p className="mb-4 rounded-full bg-amber-100 px-4 py-1 text-sm font-extrabold text-amber-700 dark:bg-amber-950 dark:text-amber-300">💡 NUEVO CONCEPTO</p>}
+            {step?.type === 'card' && step.i === 0 && <p className="mb-4 rounded-full bg-amber-100 px-4 py-1 text-sm font-extrabold text-amber-700 dark:bg-amber-950 dark:text-amber-300">💡 NUEVO CONCEPTO</p>}
             <div className="mb-4 text-7xl">{card.emoji}</div>
             <h2 className="mb-4 text-3xl font-black text-slate-800 dark:text-white">{card.title}</h2>
-            <div className="flex items-start gap-3 text-left">
+            <div className="flex w-full items-start gap-3 text-left">
               <Coini size={64} mood="think" className="shrink-0" />
-              <div className="relative rounded-3xl border-2 border-slate-200 p-5 text-lg leading-relaxed text-slate-700 dark:border-slate-700 dark:text-slate-200">
+              <div className="relative flex-1 rounded-3xl border-2 border-slate-200 p-5 text-lg leading-relaxed text-slate-700 dark:border-slate-700 dark:text-slate-200">
                 {card.body}
-                <button onClick={() => speak(`${card.title}. ${card.body}`)} className="mt-3 block text-sm font-bold text-sky-500 hover:underline">🔊 Escuchar</button>
+                <div className="mt-3 flex flex-wrap gap-3 text-sm font-bold">
+                  <button onClick={() => speak(`${card.title}. ${card.body}`)} className="text-sky-500 hover:underline">🔊 Escuchar</button>
+                  {(s.style === 'ver' || step?.type === 'card') && (
+                    <a href={ytSearch(card.title + ' explicado')} target="_blank" rel="noreferrer" className={`hover:underline ${s.style === 'ver' ? 'text-red-500' : 'text-slate-400'}`}>🎬 Ver un video de esto</a>
+                  )}
+                </div>
               </div>
             </div>
+            <ExplainButtons key={pos} topic={card.title} context={card.body} />
           </div>
         ) : ex ? (
-          <ExerciseView key={pos} ex={ex} sel={sel} setSel={setSel} locked={result !== null} />
+          <>
+            <div className="mb-2 flex justify-end">
+              <button onClick={() => speak(exText(ex))} aria-label="Escuchar pregunta" className="rounded-full p-1 text-xl text-sky-500 hover:bg-sky-50 dark:hover:bg-slate-800">🔊</button>
+            </div>
+            <ExerciseView key={pos} ex={ex} sel={sel} setSel={setSel} locked={result !== null} />
+          </>
         ) : null}
-        {step?.type === 'ex' && step.retry && result === null && <p className="mt-6 text-center text-sm font-bold text-orange-500">↩️ Error anterior: ¡inténtalo de nuevo!</p>}
+        {!outOfHearts && step?.type === 'ex' && step.retry && result === null && <p className="mt-6 text-center text-sm font-bold text-orange-500">↩️ Error anterior: ¡inténtalo de nuevo!</p>}
+        {result === false && ex && !isTest && <ExplainButtons key={`w${pos}`} topic={exText(ex)} context={`Respuesta correcta: ${correctAnswerText(ex)}. ${ex.explain}`} />}
       </main>
 
       {!outOfHearts && (
@@ -155,12 +243,12 @@ export function LessonPlayer({ lesson, unit, onExit }: { lesson: Lesson; unit: U
           <div className="mx-auto flex max-w-3xl flex-col gap-4 px-5 py-5 sm:flex-row sm:items-center sm:justify-between">
             {result !== null && ex ? (
               <div className="pop flex items-start gap-3">
-                <span className={`flex h-12 w-12 shrink-0 items-center justify-center rounded-full text-2xl ${result ? 'bg-white text-green-500' : 'bg-white text-rose-500'}`}>{result ? '✓' : '✕'}</span>
+                <span className={`flex h-12 w-12 shrink-0 items-center justify-center rounded-full bg-white text-2xl ${result ? 'text-green-500' : 'text-rose-500'}`}>{result ? '✓' : '✕'}</span>
                 <div>
                   <p className={`text-xl font-black ${result ? 'text-green-600 dark:text-green-400' : 'text-rose-600 dark:text-rose-400'}`}>
-                    {result ? PRAISE[(pos + mistakes) % PRAISE.length] : 'Respuesta correcta:'}
+                    {result ? PRAISE[(pos + mistakes) % PRAISE.length] : COMFORT[mistakes % COMFORT.length]}
                   </p>
-                  {!result && correctAnswerText(ex) && <p className="font-bold text-rose-600 dark:text-rose-300">{correctAnswerText(ex)}</p>}
+                  {!result && correctAnswerText(ex) && <p className="font-bold text-rose-600 dark:text-rose-300">Respuesta: {correctAnswerText(ex)}</p>}
                   <p className={`text-sm ${result ? 'text-green-700 dark:text-green-300' : 'text-rose-700 dark:text-rose-300'}`}>{ex.explain}</p>
                 </div>
               </div>
@@ -172,7 +260,7 @@ export function LessonPlayer({ lesson, unit, onExit }: { lesson: Lesson; unit: U
             ) : result === null ? (
               <Btn onClick={check} disabled={!ex || !isReady(ex, sel)} className="sm:min-w-44">Comprobar</Btn>
             ) : (
-              <Btn variant={result ? 'green' : 'red'} onClick={next} className="sm:min-w-44">Continuar</Btn>
+              <Btn variant={result ? 'green' : 'red'} onClick={afterFeedback} className="sm:min-w-44">Continuar</Btn>
             )}
           </div>
         </footer>
@@ -183,7 +271,7 @@ export function LessonPlayer({ lesson, unit, onExit }: { lesson: Lesson; unit: U
           <div className="pop w-full max-w-md rounded-t-3xl bg-white p-6 text-center sm:rounded-3xl dark:bg-slate-900" onClick={(e) => e.stopPropagation()}>
             <Coini size={80} mood="sad" className="mx-auto" />
             <h3 className="my-3 text-xl font-black text-slate-800 dark:text-white">¿Seguro que quieres salir?</h3>
-            <p className="mb-5 text-slate-500">Perderás el progreso de esta lección.</p>
+            <p className="mb-5 text-slate-500">Perderás el progreso de esta sesión.</p>
             <div className="grid gap-3">
               <Btn variant="blue" onClick={() => setConfirmExit(false)}>Seguir aprendiendo</Btn>
               <Btn variant="ghost" className="text-rose-500" onClick={onExit}>Salir</Btn>

@@ -5,6 +5,8 @@ import { levelFor, levelTitle, MAX_HEARTS, useGame } from '../lib/store'
 import { sfx } from '../lib/sfx'
 import { Coini } from './Coini'
 import { Bar, Btn, Card } from './ui'
+import { AccountCard } from './Account'
+import { STYLES } from './Onboarding'
 
 function lastDays(n: number) {
   return Array.from({ length: n }, (_, i) => {
@@ -40,6 +42,8 @@ export function ProfileView() {
           <p className="mt-1 text-xs text-slate-400">{lvl.into}/{lvl.need} XP para el nivel {lvl.level + 1}</p>
         </div>
       </Card>
+
+      <AccountCard />
 
       <section className="grid grid-cols-2 gap-3 sm:grid-cols-4">
         {[
@@ -112,6 +116,23 @@ export function ProfileView() {
           Tu nombre
           <input value={s.name} onChange={(e) => set((p) => ({ ...p, name: e.target.value }))} className="mt-1 block w-full rounded-2xl border-2 border-slate-200 bg-slate-50 px-4 py-2 dark:border-slate-700 dark:bg-slate-900" />
         </label>
+        <p className="mb-2 text-sm font-bold text-slate-600 dark:text-slate-300">Cómo aprendes mejor</p>
+        <div className="mb-4 grid grid-cols-2 gap-2 sm:grid-cols-4">
+          {STYLES.map((x) => (
+            <button key={x.id} onClick={() => set((p) => ({ ...p, style: x.id, autoSpeak: x.id === 'escuchar' ? true : p.autoSpeak }))} className={`rounded-2xl border-2 p-2 text-center ${s.style === x.id ? 'border-sky-400 bg-sky-50 dark:bg-sky-950' : 'border-slate-200 dark:border-slate-700'}`}>
+              <div className="text-2xl">{x.e}</div>
+              <p className="text-sm font-black">{x.t}</p>
+            </button>
+          ))}
+        </div>
+        <p className="mb-2 text-sm font-bold text-slate-600 dark:text-slate-300">Accesibilidad</p>
+        <div className="mb-4 grid gap-2 sm:grid-cols-3">
+          {([['bigText', '🔠 Letra grande'], ['easyFont', '👓 Letra fácil de leer'], ['autoSpeak', '🔊 Leer todo en voz alta']] as const).map(([k, l]) => (
+            <label key={k} className="flex items-center gap-2 rounded-2xl border-2 border-slate-200 p-3 text-sm font-bold dark:border-slate-700">
+              <input type="checkbox" checked={s[k]} onChange={(e) => set((p) => ({ ...p, [k]: e.target.checked }))} className="h-5 w-5 accent-green-500" /> {l}
+            </label>
+          ))}
+        </div>
         <p className="mb-2 text-sm font-bold text-slate-600 dark:text-slate-300">Meta diaria</p>
         <div className="mb-4 flex flex-wrap gap-2">
           {[[10, 'Relajada'], [30, 'Normal'], [50, 'Seria'], [80, 'Intensa']].map(([v, l]) => (
@@ -123,13 +144,13 @@ export function ProfileView() {
         {confirm ? (
           <div className="flex flex-wrap items-center gap-3">
             <span className="text-sm font-bold text-rose-500">¿Borrar todo tu progreso? No se puede deshacer.</span>
-            <Btn variant="red" className="py-2! text-sm" onClick={() => { reset(); setConfirm(false) }}>Sí, borrar</Btn>
+            <Btn variant="red" className="py-2! text-sm" onClick={() => { reset(); setConfirm(false); location.hash = '' }}>Sí, borrar</Btn>
             <Btn variant="white" className="py-2! text-sm" onClick={() => setConfirm(false)}>Cancelar</Btn>
           </div>
         ) : (
           <button onClick={() => setConfirm(true)} className="text-sm font-bold text-slate-400 hover:text-rose-500">Reiniciar progreso</button>
         )}
-        <p className="mt-4 text-xs text-slate-400">Tu progreso se guarda en este dispositivo (navegador). Rendi es educativo: no es asesoría financiera.</p>
+        <p className="mt-4 text-xs text-slate-400">Rendi es educativo: no es asesoría financiera.</p>
       </Card>
     </div>
   )

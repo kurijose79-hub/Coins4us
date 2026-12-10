@@ -1,26 +1,37 @@
-import { createContext, useCallback, useContext, useEffect, useMemo, useState, type ReactNode } from 'react'
-import { ALL_LESSONS } from '../data/course'
+import { createContext, useCallback, useContext, useEffect, useMemo, useRef, useState, type ReactNode } from 'react'
+import { ALL_LESSONS, UNITS } from '../data/course'
+import { startCloud, type CloudStatus } from './cloud'
 
 export const MAX_HEARTS = 5
 const HEART_REGEN_MS = 20 * 60 * 1000
+export const BOOST_MS = 15 * 60 * 1000
 const KEY = 'coins4us:v1'
+
+export type LearnStyle = 'leer' | 'escuchar' | 'ver' | 'jugar'
 
 export interface SavedVideo { id: string; title: string; addedAt: number }
 
 export interface SimState {
   month: number
   cash: number
-  holdings: Record<string, number> // units
+  holdings: Record<string, number>
   prices: Record<string, number[]>
-  history: number[] // portfolio value per month
+  history: number[]
   news: { month: number; text: string; tone: 'up' | 'down' | 'flat' }[]
 }
+
+export interface DayStats { day: string; lessons: number; games: number; perfect: number; combo: number; reviews: number; books: number }
 
 export interface GameState {
   name: string
   onboarded: boolean
   goal: string
   dailyGoal: number
+  style: LearnStyle
+  bigText: boolean
+  easyFont: boolean
+  autoSpeak: boolean
+  placedUnit: number
   xp: number
   gems: number
   hearts: number
@@ -29,7 +40,7 @@ export interface GameState {
   bestStreak: number
   lastDay: string | null
   xpByDay: Record<string, number>
-  lessons: Record<string, { stars: number; plays: number }>
+  lessons: Record<string, { stars: number; plays: number; placed?: boolean }>
   books: string[]
   videos: string[]
   myVideos: SavedVideo[]
@@ -37,16 +48,30 @@ export interface GameState {
   freezes: number
   sim: SimState | null
   sound: boolean
+  boostUntil: number
+  dayStats: DayStats
+  questsClaimed: { day: string; ids: string[]; chest: boolean }
+  chests: string[]
+  gameBest: Record<string, number>
+  gamesPlayed: number
+  mistakes: string[]
+  updatedAt: number
 }
 
-const today = () => new Date().toLocaleDateString('en-CA')
+export const today = () => new Date().toLocaleDateString('en-CA')
 const yesterday = () => new Date(Date.now() - 86400000).toLocaleDateString('en-CA')
+const emptyDay = (): DayStats => ({ day: today(), lessons: 0, games: 0, perfect: 0, combo: 0, reviews: 0, books: 0 })
 
 const initial: GameState = {
   name: '',
   onboarded: false,
   goal: '',
   dailyGoal: 30,
+  style: 'leer',
+  bigText: false,
+  easyFont: false,
+  autoSpeak: false,
+  placedUnit: 0,
   xp: 0,
   gems: 100,
   hearts: MAX_HEARTS,
@@ -63,35 +88,43 @@ const initial: GameState = {
   freezes: 1,
   sim: null,
   sound: true,
+  boostUntil: 0,
+  dayStats: emptyDay(),
+  questsClaimed: { day: '', ids: [], chest: false },
+  chests: [],
+  gameBest: {},
+  gamesPlayed: 0,
+  mistakes: [],
+  updatedAt: 0,
+}
+
+export function normalize(raw: Partial<GameState>): GameState {
+  return { ...initial, ...raw }
 }
 
 function load(): GameState {
   try {
     const raw = localStorage.getItem(KEY)
-    if (raw) return { ...initial, ...JSON.parse(raw) }
+    if (raw) return normalize(JSON.parse(raw))
   } catch { /* ignore */ }
   return initial
 }
 
 function regen(s: GameState): GameState {
-  if (s.hearts >= MAX_HEARTS) return { ...s, heartsAt: Date.now() }
+  if (s.hearts >= MAX_HEARTS) return s
   const gained = Math.floor((Date.now() - s.heartsAt) / HEART_REGEN_MS)
   if (gained <= 0) return s
   const hearts = Math.min(MAX_HEARTS, s.hearts + gained)
   return { ...s, hearts, heartsAt: hearts >= MAX_HEARTS ? Date.now() : s.heartsAt + gained * HEART_REGEN_MS }
 }
 
-/** Streak breaks if you skipped a day (unless a freeze saves you). */
 function checkStreak(s: GameState): GameState {
   if (!s.lastDay || s.lastDay === today() || s.lastDay === yesterday()) return s
-  if (s.freezes > 0 && s.streak > 0) {
-    return { ...s, freezes: s.freezes - 1, lastDay: yesterday() }
-  }
+  if (s.freezes > 0 && s.streak > 0) return { ...s, freezes: s.freezes - 1, lastDay: yesterday() }
   return { ...s, streak: 0 }
 }
 
 export function levelFor(xp: number) {
-  // each level needs 20% more xp than the previous; level 1 → 60xp
   let level = 1
   let need = 60
   let rest = xp
@@ -106,20 +139,13 @@ export function levelFor(xp: number) {
 export const LEVEL_TITLES = ['Alcancía', 'Ahorrador', 'Presupuestador', 'Inversor novato', 'Diversificador', 'Estratega', 'Inversor de valor', 'Gestor', 'Magnate', 'Leyenda de Wall Street']
 export const levelTitle = (level: number) => LEVEL_TITLES[Math.min(LEVEL_TITLES.length - 1, Math.floor((level - 1) / 2))]
 
-interface Ctx {
-  s: GameState
-  set: (fn: (s: GameState) => GameState) => void
-  addXp: (xp: number) => void
-  loseHeart: () => void
-  finishLesson: (id: string, stars: number, xp: number, perfect: boolean) => void
-  isUnlocked: (lessonId: string) => boolean
-  xpToday: number
-  reset: () => void
-}
+export const boostActive = (s: GameState) => s.boostUntil > Date.now()
+export const xpMult = (s: GameState) => (boostActive(s) ? 2 : 1)
+export const dayStats = (s: GameState): DayStats => (s.dayStats.day === today() ? s.dayStats : emptyDay())
 
-const GameCtx = createContext<Ctx | null>(null)
-
-function touchDay(s: GameState, xp: number): GameState {
+/** Adds XP (doubled during a boost) and keeps the streak alive. */
+function gain(s: GameState, base: number): GameState {
+  const xp = base * xpMult(s)
   const d = today()
   let { streak, bestStreak } = s
   if (s.lastDay !== d) {
@@ -129,11 +155,53 @@ function touchDay(s: GameState, xp: number): GameState {
   return { ...s, xp: s.xp + xp, lastDay: d, streak, bestStreak, xpByDay: { ...s.xpByDay, [d]: (s.xpByDay[d] ?? 0) + xp } }
 }
 
+export function bump(s: GameState, patch: Partial<Omit<DayStats, 'day'>>): GameState {
+  const d = dayStats(s)
+  const next = { ...d }
+  for (const [k, v] of Object.entries(patch) as [keyof Omit<DayStats, 'day'>, number][]) {
+    next[k] = k === 'combo' ? Math.max(d.combo, v) : d[k] + v
+  }
+  return { ...s, dayStats: next }
+}
+
+export interface LessonResult { id: string; stars: number; xp: number; perfect: boolean; combo: number; missed: string[]; fixed: string[] }
+
+interface Ctx {
+  s: GameState
+  set: (fn: (s: GameState) => GameState) => void
+  addXp: (xp: number) => void
+  loseHeart: () => void
+  finishLesson: (r: LessonResult) => void
+  finishReview: (xp: number, fixed: string[], missed: string[], combo: number) => void
+  finishGame: (game: string, score: number, xp: number) => void
+  placeAt: (unitIndex: number) => void
+  isUnlocked: (lessonId: string) => boolean
+  xpToday: number
+  reset: () => void
+  cloud: CloudStatus
+  signInGoogle: (() => void) | null
+  signOut: (() => void) | null
+}
+
+const GameCtx = createContext<Ctx | null>(null)
+
 export function GameProvider({ children }: { children: ReactNode }) {
   const [s, setS] = useState<GameState>(() => checkStreak(regen(load())))
+  const [cloud, setCloud] = useState<CloudStatus>({ kind: 'local' })
+  const cloudRef = useRef<{ save: (s: GameState) => void } | null>(null)
+  const [auth, setAuth] = useState<{ signIn?: () => void; signOut?: () => void }>({})
+  const firstSave = useRef(true)
 
   useEffect(() => {
-    localStorage.setItem(KEY, JSON.stringify(s))
+    try {
+      localStorage.setItem(KEY, JSON.stringify(s))
+    } catch { /* storage full or blocked */ }
+    if (firstSave.current) {
+      firstSave.current = false
+      return
+    }
+    const t = setTimeout(() => cloudRef.current?.save(s), 1500)
+    return () => clearTimeout(t)
   }, [s])
 
   useEffect(() => {
@@ -141,34 +209,76 @@ export function GameProvider({ children }: { children: ReactNode }) {
     return () => clearInterval(t)
   }, [])
 
-  const set = useCallback((fn: (s: GameState) => GameState) => setS(fn), [])
+  useEffect(() => {
+    let cancelled = false
+    startCloud({
+      getLocal: () => JSON.parse(localStorage.getItem(KEY) ?? 'null') as GameState | null,
+      apply: (remote) => !cancelled && setS(checkStreak(regen(normalize(remote)))),
+      onStatus: (st) => !cancelled && setCloud(st),
+    }).then((api) => {
+      cloudRef.current = api
+      setAuth({ signIn: api.signIn, signOut: api.signOut })
+    })
+    return () => {
+      cancelled = true
+    }
+  }, [])
+
+  const set = useCallback((fn: (s: GameState) => GameState) => setS((p) => ({ ...fn(p), updatedAt: Date.now() })), [])
 
   const value = useMemo<Ctx>(() => {
     const order = ALL_LESSONS.map((l) => l.id)
     return {
       s,
       set,
-      addXp: (xp) => setS((p) => touchDay(p, xp)),
-      loseHeart: () => setS((p) => ({ ...p, hearts: Math.max(0, p.hearts - 1), heartsAt: p.hearts >= MAX_HEARTS ? Date.now() : p.heartsAt })),
-      finishLesson: (id, stars, xp, perfect) =>
-        setS((p) => {
-          const prev = p.lessons[id]
-          const next = touchDay(p, xp)
+      cloud,
+      signInGoogle: auth.signIn ?? null,
+      signOut: auth.signOut ?? null,
+      addXp: (xp) => set((p) => gain(p, xp)),
+      loseHeart: () => set((p) => ({ ...p, hearts: Math.max(0, p.hearts - 1), heartsAt: p.hearts >= MAX_HEARTS ? Date.now() : p.heartsAt })),
+      finishLesson: (r) =>
+        set((p) => {
+          const prev = p.lessons[r.id]
+          let next = gain(p, r.xp)
+          next = bump(next, { lessons: 1, perfect: r.perfect ? 1 : 0, combo: r.combo })
+          const mistakes = [...new Set([...next.mistakes.filter((m) => !r.fixed.includes(m)), ...r.missed])].slice(-60)
           return {
             ...next,
-            gems: next.gems + (prev ? 2 : 10) + (perfect ? 5 : 0),
-            perfectLessons: next.perfectLessons + (perfect ? 1 : 0),
-            lessons: { ...next.lessons, [id]: { stars: Math.max(stars, prev?.stars ?? 0), plays: (prev?.plays ?? 0) + 1 } },
+            mistakes,
+            gems: next.gems + (prev && !prev.placed ? 2 : 10) + (r.perfect ? 5 : 0),
+            perfectLessons: next.perfectLessons + (r.perfect ? 1 : 0),
+            lessons: { ...next.lessons, [r.id]: { stars: Math.max(r.stars, prev?.stars ?? 0), plays: (prev?.plays ?? 0) + 1 } },
           }
+        }),
+      finishReview: (xp, fixed, missed, combo) =>
+        set((p) => {
+          let next = gain(p, xp)
+          next = bump(next, { reviews: 1, combo })
+          const mistakes = [...new Set([...next.mistakes.filter((m) => !fixed.includes(m)), ...missed])].slice(-60)
+          return { ...next, mistakes, hearts: Math.min(MAX_HEARTS, next.hearts + 1) }
+        }),
+      finishGame: (game, score, xp) =>
+        set((p) => {
+          let next = gain(p, xp)
+          next = bump(next, { games: 1 })
+          return { ...next, gamesPlayed: next.gamesPlayed + 1, gameBest: { ...next.gameBest, [game]: Math.max(score, next.gameBest[game] ?? 0) } }
+        }),
+      placeAt: (unitIndex) =>
+        set((p) => {
+          const lessons = { ...p.lessons }
+          UNITS.slice(0, unitIndex).forEach((u) => u.lessons.forEach((l) => {
+            if (!lessons[l.id]) lessons[l.id] = { stars: 0, plays: 0, placed: true }
+          }))
+          return { ...p, lessons, placedUnit: Math.max(p.placedUnit, unitIndex) }
         }),
       isUnlocked: (id) => {
         const i = order.indexOf(id)
-        return i <= 0 || !!s.lessons[order[i - 1]]
+        return i <= 0 || !!s.lessons[order[i - 1]] || !!s.lessons[id]
       },
       xpToday: s.xpByDay[today()] ?? 0,
-      reset: () => setS({ ...initial, heartsAt: Date.now() }),
+      reset: () => set(() => ({ ...initial, heartsAt: Date.now(), dayStats: emptyDay() })),
     }
-  }, [s, set])
+  }, [s, set, cloud, auth])
 
   return <GameCtx.Provider value={value}>{children}</GameCtx.Provider>
 }

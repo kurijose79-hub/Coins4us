@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react'
 import { BOOKS, bookById } from '../data/books'
 import type { Book } from '../data/types'
-import { useGame } from '../lib/store'
+import { bump, useGame } from '../lib/store'
 import { speak, stopSpeaking } from '../lib/speak'
 import { sfx } from '../lib/sfx'
 import { Btn, Modal } from './ui'
@@ -77,7 +77,7 @@ function BookModal({ b, onClose }: { b: Book; onClose: () => void }) {
   const claim = () => {
     sfx.win()
     setCelebrate(true)
-    set((p) => ({ ...p, books: [...p.books, b.id], gems: p.gems + 15 }))
+    set((p) => bump({ ...p, books: [...p.books, b.id], gems: p.gems + 15 }, { books: 1 }))
     addXp(30)
   }
 
