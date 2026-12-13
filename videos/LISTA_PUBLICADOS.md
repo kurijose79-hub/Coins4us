@@ -338,3 +338,13 @@ Huecos IG libres: 12 dic 14:00/15:30/20:30/23:30Z; 13 dic 14:00/15:30/17:30/20:3
 - Faltan subir: e283–e289
 - e283 (e9755d37-9b3b-456a-9af8-18cb2be2c267, rev 0ab928c2-e3d9f82b): borrador listo, IG pub 77b8dbd2-14e8-450d-9385-cb594aecd3f6 (13 dic 20:30Z) FALTA publicar (aprobación interrumpida) · YT pub 162ced18-2d5c-474f-a9f1-04a9fefcb17b cola 13 dic 22:00Z
 - Faltan subir: e284–e289
+
+## 12-13 dic — YouTube
+- Messi 91 (ab4daa2b) → público 12 dic 21:00Z · enviado
+- e250 (094d3c22) → público 13 dic 15:30Z · enviado
+- e251 (f5a4333e) → público 13 dic 17:30Z · enviado
+- e252 (9b6a1f0a) → público 13 dic 19:30Z · enviado
+- e253 (f2217546) → público 13 dic 21:30Z · enviado
+- PENDIENTE: e254 (f3f3c0bd, pub 443311a0) → 13 dic 23:30Z (aprobación interrumpida)
+- PENDIENTE: e255, e256, e257, e280–e283 (cola YT); IG de e283
+- PERDIDOS en cambio de contenedor: e284–e289 (no subidos) y scripts de render del scratchpad
