@@ -348,3 +348,13 @@ Huecos IG libres: 12 dic 14:00/15:30/20:30/23:30Z; 13 dic 14:00/15:30/17:30/20:3
 - PENDIENTE: e254 (f3f3c0bd, pub 443311a0) → 13 dic 23:30Z (aprobación interrumpida)
 - PENDIENTE: e255, e256, e257, e280–e283 (cola YT); IG de e283
 - PERDIDOS en cambio de contenedor: e284–e289 (no subidos) y scripts de render del scratchpad
+
+## 14 dic — YouTube (5/5)
+- e254 (f3f3c0bd) → público 14 dic 16:15Z · enviado
+- e255 (bac837e6) → público 14 dic 18:15Z · enviado
+- e256 (b25ac436) → público 14 dic 20:15Z · enviado
+- e257 (115608b8) → público 14 dic 22:15Z · enviado
+- e280 (d88bfde1) → público 15 dic 00:15Z · enviado
+- IG e283 (e9755d37) → 14 dic 17:30Z · programado
+- COLA YT 15 dic: e281 (82e80dc0), e282 (bdba7688), e283 (e9755d37)
+- Canal 14 dic 15:30Z: 575 subs, 132,457 vistas, 307 videos
