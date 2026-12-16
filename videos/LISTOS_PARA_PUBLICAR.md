@@ -19,3 +19,6 @@ Meta: 120. Fábrica: `videos/motor/p1new.sh <ids>` (voz Piper es_MX, render 3D, 
 | 10 | e298 | ¿11 contra 1? | 65e060f9-ca48-42b0-8f2d-869f5cdd3fd5 |
 | 11 | e299 | ¿Jugar con zapatos? | 97fdbbe1-1a29-416d-bf6c-a13cef1655ff |
 | 12 | e301 | ¿Un club de $100? | 89671ec6-f590-408a-bf52-0ed9587e3f24 |
+| 13 | e302 | ¿Patear de 70 yardas? | 50c86ce7-c109-4926-8345-7c01ec913c35 |
+| 14 | e303 | ¿Portero de 1.50? | b4993081-f4c5-441e-a9e4-94f87780b6f4 |
+| 15 | e304 | ¿Partido bajo la lluvia? | 11be8b5c-04ed-4ee2-9529-af232db9b31f |
