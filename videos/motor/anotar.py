@@ -10,7 +10,7 @@ new = []
 for a in sys.argv[1:]:
     k, u = a.split('=')
     if k in have: continue
-    n += 1; t = T[k]; t = t[0] + t[1:].lower() if t.isupper() else t
+    n += 1; t = T[k]; t = (t[:2] + t[2:].lower()) if t.isupper() else t
     new.append(f'| {n} | {k} | {t} | {u} |')
 lines[last + 1:last + 1] = new
 open(f, 'w').write('\n'.join(lines)); print('total', n)

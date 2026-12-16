@@ -108,8 +108,11 @@ Meta: 120. Fábrica: `videos/motor/p1new.sh <ids>` (voz Piper es_MX, render 3D, 
 | 99 | e388 | ¿Mi maestro vs liniero de 150 kg? | 561595b8-5579-4add-9d76-84488ff67252 |
 | 100 | e389 | ¿El vecino vs liniero de 150 kg? | c2d05b06-6b4b-477b-9c84-7bcdc7612af5 |
 | 101 | e390 | ¿El panadero tiro libre al ángulo? | 420cf27d-c7cf-47cc-a9fd-88a80af7afd2 |
-| 102 | e391 | ¿mi primo gamer tiro libre al ángulo? | fc80cb9a-3fdb-48eb-ae7f-091999d7700d |
-| 103 | e392 | ¿mi abuela tiro libre al ángulo? | 58b939e4-0036-4cd0-8265-2873da7b569d |
-| 104 | e393 | ¿mi abuelo tiro libre al ángulo? | 8828d65f-efeb-4e5d-ba55-a81020ff6b46 |
+| 102 | e391 | ¿Mi primo gamer tiro libre al ángulo? | fc80cb9a-3fdb-48eb-ae7f-091999d7700d |
+| 103 | e392 | ¿Mi abuela tiro libre al ángulo? | 58b939e4-0036-4cd0-8265-2873da7b569d |
+| 104 | e393 | ¿Mi abuelo tiro libre al ángulo? | 8828d65f-efeb-4e5d-ba55-a81020ff6b46 |
+| 105 | e394 | ¿Mi hermanita tiro libre al ángulo? | bb00b7e5-4a1c-4aba-8d48-8f7de0331b97 |
+| 106 | e395 | ¿Mi tía tiro libre al ángulo? | dbebfb86-29ae-4f8f-a3fe-3a4cfd61c0a1 |
+| 107 | e396 | ¿El chofer tiro libre al ángulo? | ffbbf075-cc0f-4d7e-bb5e-c53b6c4b770b |
 
 > Video de prueba vidIQ IA (aprobado, 104 créditos): "El penal del abuelo" → videos/vidiq_ai/abuelo_penal.mp4 · https://assets.vidiq.com/compositions/ee22fcc7-43b9-4d5e-a9d1-61d66ed34a23/k16r93afbsmk3oy26kp7nk48.mp4
