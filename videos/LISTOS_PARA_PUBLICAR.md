@@ -34,3 +34,6 @@ Meta: 120. Fábrica: `videos/motor/p1new.sh <ids>` (voz Piper es_MX, render 3D, 
 | 25 | e314 | ¿Jugar a oscuras? | a37e547b-4017-4dd6-94c6-79673beed946 |
 | 26 | e315 | ¿El conserje de delantero? | 5ae819cb-aef3-4d9e-a263-efa550adb869 |
 | 27 | e316 | ¿Penal de cabeza? | 5086a0fc-9a67-4bc2-94d9-60805a122618 |
+| 28 | e317 | ¿El pateador es mi mamá? | ec9281c3-8e06-47bd-bcfd-60ba11807a10 |
+| 29 | e318 | ¿5 balones a la vez? | 95a267f2-78c5-4276-a3b6-c06adf1fb7d7 |
+| 30 | e319 | ¿El primo que nunca falla? | 5dbcd406-fd8f-43eb-93c2-d56fc5bf6a57 |
