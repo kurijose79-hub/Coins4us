@@ -49,5 +49,8 @@ Meta: 120. Fábrica: `videos/motor/p1new.sh <ids>` (voz Piper es_MX, render 3D, 
 | 40 | e329 | ¿Mi abuela vs portero pro? | dfa92cbb-8f52-44f8-9771-a2b7e7f31b9b |
 | 41 | e330 | ¿Mi hermanita 50 dominadas? | 8717ee3b-00de-44de-9849-525f92f4a5f9 |
 | 42 | e331 | ¿Mi tía 50 dominadas? | a84282a9-b7b4-4e18-8ebb-790b3d40f162 |
+| 43 | e332 | ¿El chofer 50 dominadas? | f9d8fe98-3ce8-402f-bee5-484ce98e07f2 |
+| 44 | e333 | ¿Mi maestro 50 dominadas? | 41a03821-9388-4bed-af33-c607398f077d |
+| 45 | e334 | ¿El vecino 50 dominadas? | 173631a1-fb38-400f-8fbb-f4e21587b8ef |
 
 > Video de prueba vidIQ IA (aprobado, 104 créditos): "El penal del abuelo" → videos/vidiq_ai/abuelo_penal.mp4 · https://assets.vidiq.com/compositions/ee22fcc7-43b9-4d5e-a9d1-61d66ed34a23/k16r93afbsmk3oy26kp7nk48.mp4
