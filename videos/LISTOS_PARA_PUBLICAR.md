@@ -120,5 +120,8 @@ Meta: 120. Fábrica: `videos/motor/p1new.sh <ids>` (voz Piper es_MX, render 3D, 
 | 111 | e400 | ¿Mi primo gamer 90 minutos sin parar? | 70c302bd-ae78-4dbe-9405-660153428567 |
 | 112 | e401 | ¿Mi abuela 90 minutos sin parar? | f8ca7716-7125-479a-a977-72ee58fffba3 |
 | 113 | e402 | ¿Mi abuelo 90 minutos sin parar? | 6459052c-1862-40f3-b9cd-11eac2bb2ba7 |
+| 114 | e403 | ¿Mi hermanita 90 minutos sin parar? | 8d161e63-37c6-4fe0-9197-eee870672ce7 |
+| 115 | e404 | ¿Mi tía 90 minutos sin parar? | 2e1ef2c5-d75c-4beb-903d-572c633dd5bb |
+| 116 | e405 | ¿El chofer 90 minutos sin parar? | 74392750-ead7-4e9c-86d1-959b7689eab8 |
 
 > Video de prueba vidIQ IA (aprobado, 104 créditos): "El penal del abuelo" → videos/vidiq_ai/abuelo_penal.mp4 · https://assets.vidiq.com/compositions/ee22fcc7-43b9-4d5e-a9d1-61d66ed34a23/k16r93afbsmk3oy26kp7nk48.mp4
