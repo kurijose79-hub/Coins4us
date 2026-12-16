@@ -17,3 +17,5 @@ Meta: 120. Fábrica: `videos/motor/p1new.sh <ids>` (voz Piper es_MX, render 3D, 
 | 8 | e296 | ¿Penal contra mi perro? | 93ade99d-b36f-4b72-a928-42b9000cb93b |
 | 9 | e297 | ¿Mi abuela de mariscal? | 07840d8f-440a-459f-b442-bd55e3e39d1c |
 | 10 | e298 | ¿11 contra 1? | 65e060f9-ca48-42b0-8f2d-869f5cdd3fd5 |
+| 11 | e299 | ¿Jugar con zapatos? | 97fdbbe1-1a29-416d-bf6c-a13cef1655ff |
+| 12 | e301 | ¿Un club de $100? | 89671ec6-f590-408a-bf52-0ed9587e3f24 |
