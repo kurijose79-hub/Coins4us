@@ -90,5 +90,11 @@ Meta: 120. Fábrica: `videos/motor/p1new.sh <ids>` (voz Piper es_MX, render 3D, 
 | 81 | e370 | ¿El vecino pase de 60 yardas? | 9a4d8437-5185-47ed-b1ae-b12c6eca7b6f |
 | 82 | e371 | ¿Mi papá pase de 60 yardas? | fe77db05-cafe-4f6a-8a75-2bbe1bd4419d |
 | 83 | e372 | ¿El panadero pase de 60 yardas? | e01cf6e7-bc42-432f-815a-187f046fdf8c |
+| 84 | e373 | ¿Mi primo gamer pase de 60 yardas? | 193138ac-4152-4301-9623-4dbf5a5fa078 |
+| 85 | e374 | ¿Mi abuela pase de 60 yardas? | 2c0f8990-e96c-47f5-b045-543b86dba960 |
+| 86 | e375 | ¿Mi abuelo pase de 60 yardas? | 6834a158-c41c-4341-a7a7-71f049e623b6 |
+| 87 | e376 | ¿Mi hermanita pase de 60 yardas? | 4dfd805c-5009-4eb8-b039-ef072c79b784 |
+| 88 | e377 | ¿Mi tía pase de 60 yardas? | 9ed316b3-2fda-4ca4-af88-63b4f7e19428 |
+| 89 | e378 | ¿El chofer pase de 60 yardas? | 4ebd24f0-9ddb-44c7-9191-4afb8ed18c1f |
 
 > Video de prueba vidIQ IA (aprobado, 104 créditos): "El penal del abuelo" → videos/vidiq_ai/abuelo_penal.mp4 · https://assets.vidiq.com/compositions/ee22fcc7-43b9-4d5e-a9d1-61d66ed34a23/k16r93afbsmk3oy26kp7nk48.mp4
