@@ -38,3 +38,6 @@ YT['e190']=dict(kind='soccer',part='PARTE 1',series='SERIE ⚽ MI HIJO FUTBOLIST
      ('Y ustedes deciden en los comentarios: ¿portero, defensa o delantero?', SK([(0,9,0,'p')],cam='front',stamp='¿QUÉ POSICIÓN?')),
      ('Si llegamos a mil horas, hace una prueba en un club de verdad.', SK([(0,9,0,'x')],cam='close',stamp='META: 1,000 HORAS')),
      ('Comenta su posición. Parte dos: su primer entrenamiento.', dict(type='outro'))])
+
+import os
+if os.path.exists('p1ideas.py'): exec(open('p1ideas.py').read())

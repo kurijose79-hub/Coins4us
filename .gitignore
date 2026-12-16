@@ -28,3 +28,7 @@ videos/**/*.mp4
 videos/*.mp4
 videos/**/*.voz
 .claude/settings.local.json
+videos/motor/voz/
+videos/motor/out/
+videos/motor/audio/*.wav
+videos/motor/log_*.txt

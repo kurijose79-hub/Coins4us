@@ -1491,5 +1491,3210 @@
    }
   ],
   "_fake": true
+ },
+ "e01": {
+  "dur": 14.2,
+  "segs": [
+   {
+    "text": "MÉXICO 86",
+    "start": 0.0,
+    "end": 1.775
+   },
+   {
+    "text": "MARADONA",
+    "start": 1.875,
+    "end": 3.65
+   },
+   {
+    "text": "DESDE MEDIO CAMPO",
+    "start": 3.75,
+    "end": 6.463
+   },
+   {
+    "text": "EL GOL DEL SIGLO",
+    "start": 6.562,
+    "end": 8.338
+   },
+   {
+    "text": "D10S",
+    "start": 8.438,
+    "end": 10.213
+   },
+   {
+    "text": "CAMPEONES DEL MUNDO",
+    "start": 10.312,
+    "end": 13.025
+   },
+   {
+    "text": " ",
+    "start": 13.125,
+    "end": 14.9
+   }
+  ],
+  "bpm": 128
+ },
+ "e02": {
+  "dur": 17.012,
+  "segs": [
+   {
+    "text": "LA FINAL MÁS LOCA",
+    "start": 0.0,
+    "end": 1.775
+   },
+   {
+    "text": "2-0",
+    "start": 1.875,
+    "end": 4.119
+   },
+   {
+    "text": "2-2 EN 97 SEGUNDOS",
+    "start": 4.219,
+    "end": 6.463
+   },
+   {
+    "text": "3-2 MESSI",
+    "start": 6.562,
+    "end": 8.806
+   },
+   {
+    "text": "3-3 MBAPPÉ",
+    "start": 8.906,
+    "end": 11.15
+   },
+   {
+    "text": "EL DIBU",
+    "start": 11.25,
+    "end": 13.025
+   },
+   {
+    "text": "¡CAMPEONES!",
+    "start": 13.125,
+    "end": 15.838
+   },
+   {
+    "text": " ",
+    "start": 15.938,
+    "end": 17.712
+   }
+  ],
+  "bpm": 128
+ },
+ "e03": {
+  "dur": 11.387,
+  "segs": [
+   {
+    "text": "TURÍN 2018",
+    "start": 0.0,
+    "end": 1.775
+   },
+   {
+    "text": "CRISTIANO",
+    "start": 1.875,
+    "end": 3.65
+   },
+   {
+    "text": "¡CHILENA!",
+    "start": 3.75,
+    "end": 6.463
+   },
+   {
+    "text": "EL ESTADIO RIVAL APLAUDE",
+    "start": 6.562,
+    "end": 8.338
+   },
+   {
+    "text": "SIUUU",
+    "start": 8.438,
+    "end": 10.213
+   },
+   {
+    "text": " ",
+    "start": 10.312,
+    "end": 12.088
+   }
+  ],
+  "bpm": 128
+ },
+ "e04": {
+  "dur": 12.325,
+  "segs": [
+   {
+    "text": "GLASGOW 2002",
+    "start": 0.0,
+    "end": 1.775
+   },
+   {
+    "text": "ZIDANE",
+    "start": 1.875,
+    "end": 3.65
+   },
+   {
+    "text": "DE VOLEA",
+    "start": 3.75,
+    "end": 6.463
+   },
+   {
+    "text": "ZURDA",
+    "start": 6.562,
+    "end": 8.338
+   },
+   {
+    "text": "LA NOVENA",
+    "start": 8.438,
+    "end": 11.15
+   },
+   {
+    "text": " ",
+    "start": 11.25,
+    "end": 13.025
+   }
+  ],
+  "bpm": 128
+ },
+ "e05": {
+  "dur": 13.731,
+  "segs": [
+   {
+    "text": "BERNABÉU 2005",
+    "start": 0.0,
+    "end": 1.775
+   },
+   {
+    "text": "RONALDINHO",
+    "start": 1.875,
+    "end": 3.65
+   },
+   {
+    "text": "UNO",
+    "start": 3.75,
+    "end": 5.994
+   },
+   {
+    "text": "Y OTRO",
+    "start": 6.094,
+    "end": 8.338
+   },
+   {
+    "text": "EL BERNABÉU DE PIE",
+    "start": 8.438,
+    "end": 10.681
+   },
+   {
+    "text": "OVACIÓN",
+    "start": 10.781,
+    "end": 12.556
+   },
+   {
+    "text": " ",
+    "start": 12.656,
+    "end": 14.431
+   }
+  ],
+  "bpm": 128
+ },
+ "e06": {
+  "dur": 12.325,
+  "segs": [
+   {
+    "text": "SUDÁFRICA 2010",
+    "start": 0.0,
+    "end": 1.775
+   },
+   {
+    "text": "MINUTO 116",
+    "start": 1.875,
+    "end": 3.65
+   },
+   {
+    "text": "INIESTA",
+    "start": 3.75,
+    "end": 6.463
+   },
+   {
+    "text": "DE TU CASA",
+    "start": 6.562,
+    "end": 8.338
+   },
+   {
+    "text": "CAMPEONES",
+    "start": 8.438,
+    "end": 11.15
+   },
+   {
+    "text": " ",
+    "start": 11.25,
+    "end": 13.025
+   }
+  ],
+  "bpm": 128
+ },
+ "e07": {
+  "dur": 12.794,
+  "segs": [
+   {
+    "text": "PERDÍAN 1-2",
+    "start": 0.0,
+    "end": 1.775
+   },
+   {
+    "text": "92: EMPATE",
+    "start": 1.875,
+    "end": 4.119
+   },
+   {
+    "text": "93:20",
+    "start": 4.219,
+    "end": 6.463
+   },
+   {
+    "text": "¡AGÜEROOO!",
+    "start": 6.562,
+    "end": 9.275
+   },
+   {
+    "text": "CAMPEONES POR DIFERENCIA DE GOLES",
+    "start": 9.375,
+    "end": 11.619
+   },
+   {
+    "text": " ",
+    "start": 11.719,
+    "end": 13.494
+   }
+  ],
+  "bpm": 128
+ },
+ "e08": {
+  "dur": 12.325,
+  "segs": [
+   {
+    "text": "MÉXICO VS FRANCIA",
+    "start": 0.0,
+    "end": 1.775
+   },
+   {
+    "text": "CHICHARITO",
+    "start": 1.875,
+    "end": 3.65
+   },
+   {
+    "text": "MANO A MANO",
+    "start": 3.75,
+    "end": 6.463
+   },
+   {
+    "text": "BLANCO DE PENAL",
+    "start": 6.562,
+    "end": 8.806
+   },
+   {
+    "text": "¡VIVA MÉXICO!",
+    "start": 8.906,
+    "end": 11.15
+   },
+   {
+    "text": " ",
+    "start": 11.25,
+    "end": 13.025
+   }
+  ],
+  "bpm": 128
+ },
+ "e09": {
+  "dur": 12.325,
+  "segs": [
+   {
+    "text": "VS EL CAMPEÓN",
+    "start": 0.0,
+    "end": 1.775
+   },
+   {
+    "text": "CONTRAGOLPE",
+    "start": 1.875,
+    "end": 3.65
+   },
+   {
+    "text": "¡CHUCKY LOZANO!",
+    "start": 3.75,
+    "end": 6.463
+   },
+   {
+    "text": "SISMO EN MÉXICO",
+    "start": 6.562,
+    "end": 8.806
+   },
+   {
+    "text": "1-0 AL CAMPEÓN",
+    "start": 8.906,
+    "end": 11.15
+   },
+   {
+    "text": " ",
+    "start": 11.25,
+    "end": 13.025
+   }
+  ],
+  "bpm": 128
+ },
+ "e10": {
+  "dur": 12.794,
+  "segs": [
+   {
+    "text": "PERDÍAN 3-0",
+    "start": 0.0,
+    "end": 1.775
+   },
+   {
+    "text": "REMONTADA",
+    "start": 1.875,
+    "end": 4.119
+   },
+   {
+    "text": "2-0 · 3-0",
+    "start": 4.219,
+    "end": 6.463
+   },
+   {
+    "text": "¡CÓRNER RÁPIDO!",
+    "start": 6.562,
+    "end": 9.275
+   },
+   {
+    "text": "ANFIELD",
+    "start": 9.375,
+    "end": 11.619
+   },
+   {
+    "text": " ",
+    "start": 11.719,
+    "end": 13.494
+   }
+  ],
+  "bpm": 128
+ },
+ "e11": {
+  "dur": 17.012,
+  "segs": [
+   {
+    "text": "FINAL CLAUSURA 2013",
+    "start": 0.0,
+    "end": 1.775
+   },
+   {
+    "text": "AMÉRICA PERDÍA 2-0",
+    "start": 1.875,
+    "end": 3.65
+   },
+   {
+    "text": "88': MOSQUERA",
+    "start": 3.75,
+    "end": 5.994
+   },
+   {
+    "text": "ÚLTIMA JUGADA",
+    "start": 6.094,
+    "end": 7.869
+   },
+   {
+    "text": "SUBE EL PORTERO",
+    "start": 7.969,
+    "end": 10.681
+   },
+   {
+    "text": "¡CABEZAZO DE MOISÉS!",
+    "start": 10.781,
+    "end": 13.025
+   },
+   {
+    "text": "CAMPEÓN EN PENALES",
+    "start": 13.125,
+    "end": 15.838
+   },
+   {
+    "text": " ",
+    "start": 15.938,
+    "end": 17.712
+   }
+  ],
+  "bpm": 128
+ },
+ "e12": {
+  "dur": 15.137,
+  "segs": [
+   {
+    "text": "PARA DON RICHARD",
+    "start": 0.0,
+    "end": 1.775
+   },
+   {
+    "text": "MINUTO 80: '¿YA PERDIÓ SU AMÉRICA?'",
+    "start": 1.875,
+    "end": 3.65
+   },
+   {
+    "text": "88': MOSQUERA",
+    "start": 3.75,
+    "end": 5.994
+   },
+   {
+    "text": "90+3': SUBE MOISÉS",
+    "start": 6.094,
+    "end": 8.806
+   },
+   {
+    "text": "CAMPEÓN EN PENALES",
+    "start": 8.906,
+    "end": 11.619
+   },
+   {
+    "text": "EN MEMORIA DE DON RICHARD",
+    "start": 11.719,
+    "end": 13.963
+   },
+   {
+    "text": " ",
+    "start": 14.062,
+    "end": 15.838
+   }
+  ],
+  "bpm": 128
+ },
+ "e13": {
+  "dur": 16.075,
+  "segs": [
+   {
+    "text": "¿Y SI LE DAN QUEQUE?",
+    "start": 0.0,
+    "end": 1.775
+   },
+   {
+    "text": "ADVÍNCULA",
+    "start": 1.875,
+    "end": 3.65
+   },
+   {
+    "text": "YA ERA EL MÁS RÁPIDO",
+    "start": 3.75,
+    "end": 5.525
+   },
+   {
+    "text": "+ UN QUEQUE...",
+    "start": 5.625,
+    "end": 7.4
+   },
+   {
+    "text": "¡ADVÍNCULA IMPARABLE!",
+    "start": 7.5,
+    "end": 10.213
+   },
+   {
+    "text": "¡Y OTRO!",
+    "start": 10.312,
+    "end": 12.556
+   },
+   {
+    "text": "PERÚ GANA EL PARTIDO",
+    "start": 12.656,
+    "end": 14.9
+   },
+   {
+    "text": " ",
+    "start": 15.0,
+    "end": 16.775
+   }
+  ],
+  "bpm": 128
+ },
+ "e14": {
+  "dur": 11.387,
+  "segs": [
+   {
+    "text": "¿Y EL PORTERO?",
+    "start": 0.0,
+    "end": 1.775
+   },
+   {
+    "text": "VA A TIRAR EL TIRO LIBRE",
+    "start": 1.875,
+    "end": 5.056
+   },
+   {
+    "text": "ROGÉRIO CENI",
+    "start": 5.156,
+    "end": 7.4
+   },
+   {
+    "text": "UN PORTERO CON 131 GOLES",
+    "start": 7.5,
+    "end": 9.744
+   },
+   {
+    "text": " ",
+    "start": 9.844,
+    "end": 12.088
+   }
+  ],
+  "bpm": 128
+ },
+ "e15": {
+  "dur": 11.387,
+  "segs": [
+   {
+    "text": "¿EL PORTERO DE DELANTERO?",
+    "start": 0.0,
+    "end": 1.775
+   },
+   {
+    "text": "JORGE CAMPOS",
+    "start": 1.875,
+    "end": 5.056
+   },
+   {
+    "text": "CON SU UNIFORME DE COLORES",
+    "start": 5.156,
+    "end": 7.4
+   },
+   {
+    "text": "PORTERO Y DELANTERO",
+    "start": 7.5,
+    "end": 9.744
+   },
+   {
+    "text": " ",
+    "start": 9.844,
+    "end": 12.088
+   }
+  ],
+  "bpm": 128
+ },
+ "e16": {
+  "dur": 11.387,
+  "segs": [
+   {
+    "text": "¿EL PORTERO TIRA EL PENAL?",
+    "start": 0.0,
+    "end": 1.775
+   },
+   {
+    "text": "CHILAVERT",
+    "start": 1.875,
+    "end": 5.056
+   },
+   {
+    "text": "Y REGRESA CORRIENDO A SU ARCO",
+    "start": 5.156,
+    "end": 7.4
+   },
+   {
+    "text": "MÁS DE 60 GOLES DE PORTERO",
+    "start": 7.5,
+    "end": 9.744
+   },
+   {
+    "text": " ",
+    "start": 9.844,
+    "end": 12.088
+   }
+  ],
+  "bpm": 128
+ },
+ "e17": {
+  "dur": 11.387,
+  "segs": [
+   {
+    "text": "¿QUIÉN REMATÓ?",
+    "start": 0.0,
+    "end": 1.775
+   },
+   {
+    "text": "ÚLTIMO CÓRNER",
+    "start": 1.875,
+    "end": 5.056
+   },
+   {
+    "text": "ALISSON DE CABEZA",
+    "start": 5.156,
+    "end": 7.4
+   },
+   {
+    "text": "MINUTO 95",
+    "start": 7.5,
+    "end": 9.744
+   },
+   {
+    "text": " ",
+    "start": 9.844,
+    "end": 12.088
+   }
+  ],
+  "bpm": 128
+ },
+ "e18": {
+  "dur": 11.387,
+  "segs": [
+   {
+    "text": "¿CÓMO LO PARÓ?",
+    "start": 0.0,
+    "end": 1.775
+   },
+   {
+    "text": "NEYMAR DE CABEZA",
+    "start": 1.875,
+    "end": 5.056
+   },
+   {
+    "text": "Y OTRA",
+    "start": 5.156,
+    "end": 7.4
+   },
+   {
+    "text": "0-0 CONTRA BRASIL",
+    "start": 7.5,
+    "end": 9.744
+   },
+   {
+    "text": " ",
+    "start": 9.844,
+    "end": 12.088
+   }
+  ],
+  "bpm": 128
+ },
+ "e19": {
+  "dur": 11.387,
+  "segs": [
+   {
+    "text": "¿A CUÁNTOS DRIBLÓ?",
+    "start": 0.0,
+    "end": 1.775
+   },
+   {
+    "text": "DESDE MEDIO CAMPO",
+    "start": 1.875,
+    "end": 5.056
+   },
+   {
+    "text": "MESSI CON 19 AÑOS",
+    "start": 5.156,
+    "end": 7.4
+   },
+   {
+    "text": "5 RIVALES Y EL PORTERO",
+    "start": 7.5,
+    "end": 9.744
+   },
+   {
+    "text": " ",
+    "start": 9.844,
+    "end": 12.088
+   }
+  ],
+  "bpm": 128
+ },
+ "e20": {
+  "dur": 11.387,
+  "segs": [
+   {
+    "text": "¿POR EL CENTRO?",
+    "start": 0.0,
+    "end": 1.775
+   },
+   {
+    "text": "EL PORTERO SE TIRA…",
+    "start": 1.875,
+    "end": 5.056
+   },
+   {
+    "text": "ANTONÍN PANENKA",
+    "start": 5.156,
+    "end": 7.4
+   },
+   {
+    "text": "ASÍ NACIÓ EL PENAL \"A LO PANENKA\"",
+    "start": 7.5,
+    "end": 9.744
+   },
+   {
+    "text": " ",
+    "start": 9.844,
+    "end": 12.088
+   }
+  ],
+  "bpm": 128
+ },
+ "e21": {
+  "dur": 11.387,
+  "segs": [
+   {
+    "text": "¿CÓMO SE CURVÓ?",
+    "start": 0.0,
+    "end": 1.775
+   },
+   {
+    "text": "TIRO LIBRE DE 35 METROS",
+    "start": 1.875,
+    "end": 5.056
+   },
+   {
+    "text": "ROBERTO CARLOS",
+    "start": 5.156,
+    "end": 7.4
+   },
+   {
+    "text": "EL PORTERO NI SE MOVIÓ",
+    "start": 7.5,
+    "end": 9.744
+   },
+   {
+    "text": " ",
+    "start": 9.844,
+    "end": 12.088
+   }
+  ],
+  "bpm": 128
+ },
+ "e22": {
+  "dur": 11.387,
+  "segs": [
+   {
+    "text": "¿DESDE MEDIO CAMPO?",
+    "start": 0.0,
+    "end": 1.775
+   },
+   {
+    "text": "VE AL PORTERO ADELANTADO",
+    "start": 1.875,
+    "end": 5.056
+   },
+   {
+    "text": "DAVID BECKHAM",
+    "start": 5.156,
+    "end": 7.4
+   },
+   {
+    "text": "TENÍA 21 AÑOS",
+    "start": 7.5,
+    "end": 9.744
+   },
+   {
+    "text": " ",
+    "start": 9.844,
+    "end": 12.088
+   }
+  ],
+  "bpm": 128
+ },
+ "e23": {
+  "dur": 11.387,
+  "segs": [
+   {
+    "text": "¿GOL DEL PORTERO?",
+    "start": 0.0,
+    "end": 1.775
+   },
+   {
+    "text": "DESPEJA DESDE SU ÁREA",
+    "start": 1.875,
+    "end": 5.056
+   },
+   {
+    "text": "ASMIR BEGOVIĆ",
+    "start": 5.156,
+    "end": 7.4
+   },
+   {
+    "text": "A LOS 13 SEGUNDOS",
+    "start": 7.5,
+    "end": 9.744
+   },
+   {
+    "text": " ",
+    "start": 9.844,
+    "end": 12.088
+   }
+  ],
+  "bpm": 128
+ },
+ "e24": {
+  "dur": 11.387,
+  "segs": [
+   {
+    "text": "¿DE CHILENA DESDE 30 METROS?",
+    "start": 0.0,
+    "end": 1.775
+   },
+   {
+    "text": "EL PORTERO SALE…",
+    "start": 1.875,
+    "end": 5.056
+   },
+   {
+    "text": "ZLATAN IBRAHIMOVIĆ",
+    "start": 5.156,
+    "end": 7.4
+   },
+   {
+    "text": "SU 4º GOL DE LA NOCHE",
+    "start": 7.5,
+    "end": 9.744
+   },
+   {
+    "text": " ",
+    "start": 9.844,
+    "end": 12.088
+   }
+  ],
+  "bpm": 128
+ },
+ "e25": {
+  "dur": 11.387,
+  "segs": [
+   {
+    "text": "¿DE CHILENA EN EL DERBI?",
+    "start": 0.0,
+    "end": 1.775
+   },
+   {
+    "text": "CENTRO DE NANI",
+    "start": 1.875,
+    "end": 5.056
+   },
+   {
+    "text": "WAYNE ROONEY",
+    "start": 5.156,
+    "end": 7.4
+   },
+   {
+    "text": "GANARON EL DERBI",
+    "start": 7.5,
+    "end": 9.744
+   },
+   {
+    "text": " ",
+    "start": 9.844,
+    "end": 12.088
+   }
+  ],
+  "bpm": 128
+ },
+ "e26": {
+  "dur": 11.387,
+  "segs": [
+   {
+    "text": "¿DE PECHO Y VOLEA?",
+    "start": 0.0,
+    "end": 1.775
+   },
+   {
+    "text": "LA BAJA CON EL PECHO…",
+    "start": 1.875,
+    "end": 5.056
+   },
+   {
+    "text": "JAMES RODRÍGUEZ",
+    "start": 5.156,
+    "end": 7.4
+   },
+   {
+    "text": "EL MEJOR GOL DEL MUNDIAL",
+    "start": 7.5,
+    "end": 9.744
+   },
+   {
+    "text": " ",
+    "start": 9.844,
+    "end": 12.088
+   }
+  ],
+  "bpm": 128
+ },
+ "e27": {
+  "dur": 11.387,
+  "segs": [
+   {
+    "text": "¿DE PALOMITA?",
+    "start": 0.0,
+    "end": 1.775
+   },
+   {
+    "text": "PASE LARGO DE BLIND",
+    "start": 1.875,
+    "end": 5.056
+   },
+   {
+    "text": "VAN PERSIE",
+    "start": 5.156,
+    "end": 7.4
+   },
+   {
+    "text": "EL HOLANDÉS VOLADOR",
+    "start": 7.5,
+    "end": 9.744
+   },
+   {
+    "text": " ",
+    "start": 9.844,
+    "end": 12.088
+   }
+  ],
+  "bpm": 128
+ },
+ "e28": {
+  "dur": 11.387,
+  "segs": [
+   {
+    "text": "¿CHILENA EN EL 89?",
+    "start": 0.0,
+    "end": 1.775
+   },
+   {
+    "text": "SE NECESITABA GANAR",
+    "start": 1.875,
+    "end": 5.056
+   },
+   {
+    "text": "RIVALDO",
+    "start": 5.156,
+    "end": 7.4
+   },
+   {
+    "text": "HAT-TRICK Y A CHAMPIONS",
+    "start": 7.5,
+    "end": 9.744
+   },
+   {
+    "text": " ",
+    "start": 9.844,
+    "end": 12.088
+   }
+  ],
+  "bpm": 128
+ },
+ "e29": {
+  "dur": 11.387,
+  "segs": [
+   {
+    "text": "¿UN LATERAL HIZO ESO?",
+    "start": 0.0,
+    "end": 1.775
+   },
+   {
+    "text": "CENTRO AL SEGUNDO PALO",
+    "start": 1.875,
+    "end": 5.056
+   },
+   {
+    "text": "BENJAMIN PAVARD",
+    "start": 5.156,
+    "end": 7.4
+   },
+   {
+    "text": "FRANCIA GANÓ 4-3",
+    "start": 7.5,
+    "end": 9.744
+   },
+   {
+    "text": " ",
+    "start": 9.844,
+    "end": 12.088
+   }
+  ],
+  "bpm": 128
+ },
+ "e30": {
+  "dur": 11.387,
+  "segs": [
+   {
+    "text": "¿EL CAPITÁN DE CABEZA?",
+    "start": 0.0,
+    "end": 1.775
+   },
+   {
+    "text": "TIRO DE ESQUINA",
+    "start": 1.875,
+    "end": 5.056
+   },
+   {
+    "text": "RAFA MÁRQUEZ",
+    "start": 5.156,
+    "end": 7.4
+   },
+   {
+    "text": "MÉXICO GANÓ 3-1",
+    "start": 7.5,
+    "end": 9.744
+   },
+   {
+    "text": " ",
+    "start": 9.844,
+    "end": 12.088
+   }
+  ],
+  "bpm": 128
+ },
+ "e31": {
+  "dur": 11.387,
+  "segs": [
+   {
+    "text": "¿CÓMO LA METIÓ AHÍ?",
+    "start": 0.0,
+    "end": 1.775
+   },
+   {
+    "text": "SE QUITA AL PORTERO…",
+    "start": 1.875,
+    "end": 5.056
+   },
+   {
+    "text": "GIOVANI DOS SANTOS",
+    "start": 5.156,
+    "end": 7.4
+   },
+   {
+    "text": "MÉXICO CAMPEÓN",
+    "start": 7.5,
+    "end": 9.744
+   },
+   {
+    "text": " ",
+    "start": 9.844,
+    "end": 12.088
+   }
+  ],
+  "bpm": 128
+ },
+ "e32": {
+  "dur": 11.387,
+  "segs": [
+   {
+    "text": "¿A CUÁNTOS DEJÓ ATRÁS?",
+    "start": 0.0,
+    "end": 1.775
+   },
+   {
+    "text": "DESDE SU PROPIO CAMPO",
+    "start": 1.875,
+    "end": 5.056
+   },
+   {
+    "text": "RONALDO NAZÁRIO",
+    "start": 5.156,
+    "end": 7.4
+   },
+   {
+    "text": "TENÍA 20 AÑOS",
+    "start": 7.5,
+    "end": 9.744
+   },
+   {
+    "text": " ",
+    "start": 9.844,
+    "end": 12.088
+   }
+  ],
+  "bpm": 128
+ },
+ "e33": {
+  "dur": 11.387,
+  "segs": [
+   {
+    "text": "¿CÓMO SE MOVIÓ ASÍ?",
+    "start": 0.0,
+    "end": 1.775
+   },
+   {
+    "text": "TIRO LIBRE A 30 METROS",
+    "start": 1.875,
+    "end": 5.056
+   },
+   {
+    "text": "CRISTIANO RONALDO",
+    "start": 5.156,
+    "end": 7.4
+   },
+   {
+    "text": "EL PORTERO NI LA VIO",
+    "start": 7.5,
+    "end": 9.744
+   },
+   {
+    "text": " ",
+    "start": 9.844,
+    "end": 12.088
+   }
+  ],
+  "bpm": 128
+ },
+ "e34": {
+  "dur": 13.262,
+  "segs": [
+   {
+    "text": "¡LO LOGRAMOS!",
+    "start": 0.0,
+    "end": 1.775
+   },
+   {
+    "text": "GOL NÚMERO 50",
+    "start": 1.875,
+    "end": 4.588
+   },
+   {
+    "text": "GRACIAS A CADA UNO",
+    "start": 4.688,
+    "end": 6.931
+   },
+   {
+    "text": "50 SEGUIDORES",
+    "start": 7.031,
+    "end": 9.744
+   },
+   {
+    "text": "¿VAMOS POR 100?",
+    "start": 9.844,
+    "end": 12.088
+   },
+   {
+    "text": " ",
+    "start": 12.188,
+    "end": 13.963
+   }
+  ],
+  "bpm": 128
+ },
+ "e35": {
+  "dur": 11.387,
+  "segs": [
+   {
+    "text": "¿CÓMO SE CURVÓ ASÍ?",
+    "start": 0.0,
+    "end": 1.775
+   },
+   {
+    "text": "TIRO LIBRE A 35 METROS",
+    "start": 1.875,
+    "end": 5.056
+   },
+   {
+    "text": "ROBERTO CARLOS",
+    "start": 5.156,
+    "end": 7.4
+   },
+   {
+    "text": "EL BALÓN IBA AFUERA",
+    "start": 7.5,
+    "end": 9.744
+   },
+   {
+    "text": " ",
+    "start": 9.844,
+    "end": 12.088
+   }
+  ],
+  "bpm": 128
+ },
+ "e36": {
+  "dur": 11.387,
+  "segs": [
+   {
+    "text": "¿A CUÁNTOS SE QUITÓ?",
+    "start": 0.0,
+    "end": 1.775
+   },
+   {
+    "text": "DESDE MEDIO CAMPO",
+    "start": 1.875,
+    "end": 5.056
+   },
+   {
+    "text": "DIEGO MARADONA",
+    "start": 5.156,
+    "end": 7.4
+   },
+   {
+    "text": "EL GOL DEL SIGLO",
+    "start": 7.5,
+    "end": 9.744
+   },
+   {
+    "text": " ",
+    "start": 9.844,
+    "end": 12.088
+   }
+  ],
+  "bpm": 128
+ },
+ "e37": {
+  "dur": 11.387,
+  "segs": [
+   {
+    "text": "¿Y EL PORTERO?",
+    "start": 0.0,
+    "end": 1.775
+   },
+   {
+    "text": "SE QUEDA SOLO…",
+    "start": 1.875,
+    "end": 5.056
+   },
+   {
+    "text": "CHICHARITO",
+    "start": 5.156,
+    "end": 7.4
+   },
+   {
+    "text": "MÉXICO 2-0 FRANCIA",
+    "start": 7.5,
+    "end": 9.744
+   },
+   {
+    "text": " ",
+    "start": 9.844,
+    "end": 12.088
+   }
+  ],
+  "bpm": 128
+ },
+ "e38": {
+  "dur": 11.387,
+  "segs": [
+   {
+    "text": "¿IGUAL QUE MARADONA?",
+    "start": 0.0,
+    "end": 1.775
+   },
+   {
+    "text": "DESDE SU CAMPO",
+    "start": 1.875,
+    "end": 5.056
+   },
+   {
+    "text": "LIONEL MESSI",
+    "start": 5.156,
+    "end": 7.4
+   },
+   {
+    "text": "TENÍA 19 AÑOS",
+    "start": 7.5,
+    "end": 9.744
+   },
+   {
+    "text": " ",
+    "start": 9.844,
+    "end": 12.088
+   }
+  ],
+  "bpm": 128
+ },
+ "e39": {
+  "dur": 11.387,
+  "segs": [
+   {
+    "text": "¿EN EL MINUTO 116?",
+    "start": 0.0,
+    "end": 1.775
+   },
+   {
+    "text": "PRÓRROGA, 0-0…",
+    "start": 1.875,
+    "end": 5.056
+   },
+   {
+    "text": "ANDRÉS INIESTA",
+    "start": 5.156,
+    "end": 7.4
+   },
+   {
+    "text": "ESPAÑA CAMPEÓN DEL MUNDO",
+    "start": 7.5,
+    "end": 9.744
+   },
+   {
+    "text": " ",
+    "start": 9.844,
+    "end": 12.088
+   }
+  ],
+  "bpm": 128
+ },
+ "e40": {
+  "dur": 11.387,
+  "segs": [
+   {
+    "text": "¿EN EL MINUTO 93?",
+    "start": 0.0,
+    "end": 1.775
+   },
+   {
+    "text": "NECESITABAN UN GOL",
+    "start": 1.875,
+    "end": 5.056
+   },
+   {
+    "text": "SERGIO AGÜERO",
+    "start": 5.156,
+    "end": 7.4
+   },
+   {
+    "text": "CAMPEONES EN EL ÚLTIMO SEGUNDO",
+    "start": 7.5,
+    "end": 9.744
+   },
+   {
+    "text": " ",
+    "start": 9.844,
+    "end": 12.088
+   }
+  ],
+  "bpm": 128
+ },
+ "e41": {
+  "dur": 11.387,
+  "segs": [
+   {
+    "text": "¿7-1 EN SU CASA?",
+    "start": 0.0,
+    "end": 1.775
+   },
+   {
+    "text": "ALEMANIA NO PARABA",
+    "start": 1.875,
+    "end": 5.056
+   },
+   {
+    "text": "5 GOLES EN 29 MINUTOS",
+    "start": 5.156,
+    "end": 7.4
+   },
+   {
+    "text": "BRASIL NO LO OLVIDA",
+    "start": 7.5,
+    "end": 9.744
+   },
+   {
+    "text": " ",
+    "start": 9.844,
+    "end": 12.088
+   }
+  ],
+  "bpm": 128
+ },
+ "e42": {
+  "dur": 11.387,
+  "segs": [
+   {
+    "text": "¿CÓMO LA BAJÓ?",
+    "start": 0.0,
+    "end": 1.775
+   },
+   {
+    "text": "PASE DE 60 METROS",
+    "start": 1.875,
+    "end": 5.056
+   },
+   {
+    "text": "DENNIS BERGKAMP",
+    "start": 5.156,
+    "end": 7.4
+   },
+   {
+    "text": "3 TOQUES PERFECTOS",
+    "start": 7.5,
+    "end": 9.744
+   },
+   {
+    "text": " ",
+    "start": 9.844,
+    "end": 12.088
+   }
+  ],
+  "bpm": 128
+ },
+ "e43": {
+  "dur": 11.387,
+  "segs": [
+   {
+    "text": "¿EL PORTERO LA TIRA?",
+    "start": 0.0,
+    "end": 1.775
+   },
+   {
+    "text": "TIRO LIBRE…",
+    "start": 1.875,
+    "end": 5.056
+   },
+   {
+    "text": "JOSÉ LUIS CHILAVERT",
+    "start": 5.156,
+    "end": 7.4
+   },
+   {
+    "text": "UN PORTERO CON 62 GOLES",
+    "start": 7.5,
+    "end": 9.744
+   },
+   {
+    "text": " ",
+    "start": 9.844,
+    "end": 12.088
+   }
+  ],
+  "bpm": 128
+ },
+ "e44": {
+  "dur": 11.387,
+  "segs": [
+   {
+    "text": "¿QUÉ HIZO EL PORTERO?",
+    "start": 0.0,
+    "end": 1.775
+   },
+   {
+    "text": "DISPARO AL ARCO…",
+    "start": 1.875,
+    "end": 5.056
+   },
+   {
+    "text": "RENÉ HIGUITA",
+    "start": 5.156,
+    "end": 7.4
+   },
+   {
+    "text": "LA ATAJADA MÁS LOCA",
+    "start": 7.5,
+    "end": 9.744
+   },
+   {
+    "text": " ",
+    "start": 9.844,
+    "end": 12.088
+   }
+  ],
+  "bpm": 128
+ },
+ "e45": {
+  "dur": 11.387,
+  "segs": [
+   {
+    "text": "¿DE VOLEA?",
+    "start": 0.0,
+    "end": 1.775
+   },
+   {
+    "text": "EL CENTRO VIENE ALTO…",
+    "start": 1.875,
+    "end": 5.056
+   },
+   {
+    "text": "ZINEDINE ZIDANE",
+    "start": 5.156,
+    "end": 7.4
+   },
+   {
+    "text": "GANÓ LA CHAMPIONS",
+    "start": 7.5,
+    "end": 9.744
+   },
+   {
+    "text": " ",
+    "start": 9.844,
+    "end": 12.088
+   }
+  ],
+  "bpm": 128
+ },
+ "e46": {
+  "dur": 11.387,
+  "segs": [
+   {
+    "text": "¿CENTRO O TIRO?",
+    "start": 0.0,
+    "end": 1.775
+   },
+   {
+    "text": "TIRO LIBRE A 40 METROS",
+    "start": 1.875,
+    "end": 5.056
+   },
+   {
+    "text": "RONALDINHO",
+    "start": 5.156,
+    "end": 7.4
+   },
+   {
+    "text": "EL PORTERO NO LO CREÍA",
+    "start": 7.5,
+    "end": 9.744
+   },
+   {
+    "text": " ",
+    "start": 9.844,
+    "end": 12.088
+   }
+  ],
+  "bpm": 128
+ },
+ "e47": {
+  "dur": 11.387,
+  "segs": [
+   {
+    "text": "¿EL MEJOR GOL EN EQUIPO?",
+    "start": 0.0,
+    "end": 1.775
+   },
+   {
+    "text": "9 JUGADORES LA TOCAN",
+    "start": 1.875,
+    "end": 5.056
+   },
+   {
+    "text": "CARLOS ALBERTO",
+    "start": 5.156,
+    "end": 7.4
+   },
+   {
+    "text": "BRASIL TRICAMPEÓN",
+    "start": 7.5,
+    "end": 9.744
+   },
+   {
+    "text": " ",
+    "start": 9.844,
+    "end": 12.088
+   }
+  ],
+  "bpm": 128
+ },
+ "e48": {
+  "dur": 11.387,
+  "segs": [
+   {
+    "text": "¿ENTRÓ O NO?",
+    "start": 0.0,
+    "end": 1.775
+   },
+   {
+    "text": "PEGA EN EL TRAVESAÑO…",
+    "start": 1.875,
+    "end": 5.056
+   },
+   {
+    "text": "FRANK LAMPARD",
+    "start": 5.156,
+    "end": 7.4
+   },
+   {
+    "text": "NO LO DIERON",
+    "start": 7.5,
+    "end": 9.744
+   },
+   {
+    "text": " ",
+    "start": 9.844,
+    "end": 12.088
+   }
+  ],
+  "bpm": 128
+ },
+ "e49": {
+  "dur": 11.387,
+  "segs": [
+   {
+    "text": "¿SE LA DIO AL RIVAL?",
+    "start": 0.0,
+    "end": 1.775
+   },
+   {
+    "text": "EL PORTERO SACA CON LA MANO…",
+    "start": 1.875,
+    "end": 5.056
+   },
+   {
+    "text": "BENZEMA LA METE",
+    "start": 5.156,
+    "end": 7.4
+   },
+   {
+    "text": "REAL MADRID CAMPEÓN",
+    "start": 7.5,
+    "end": 9.744
+   },
+   {
+    "text": " ",
+    "start": 9.844,
+    "end": 12.088
+   }
+  ],
+  "bpm": 128
+ },
+ "e50": {
+  "dur": 11.387,
+  "segs": [
+   {
+    "text": "¿CÓMO LA SACÓ?",
+    "start": 0.0,
+    "end": 1.775
+   },
+   {
+    "text": "CABEZAZO DE NEYMAR…",
+    "start": 1.875,
+    "end": 5.056
+   },
+   {
+    "text": "MEMO OCHOA",
+    "start": 5.156,
+    "end": 7.4
+   },
+   {
+    "text": "BRASIL NO PUDO",
+    "start": 7.5,
+    "end": 9.744
+   },
+   {
+    "text": " ",
+    "start": 9.844,
+    "end": 12.088
+   }
+  ],
+  "bpm": 128
+ },
+ "e51": {
+  "dur": 11.387,
+  "segs": [
+   {
+    "text": "¿CUÁNTAS ATAJÓ?",
+    "start": 0.0,
+    "end": 1.775
+   },
+   {
+    "text": "TIRO DE SALAH…",
+    "start": 1.875,
+    "end": 5.056
+   },
+   {
+    "text": "THIBAUT COURTOIS",
+    "start": 5.156,
+    "end": 7.4
+   },
+   {
+    "text": "9 ATAJADAS EN LA FINAL",
+    "start": 7.5,
+    "end": 9.744
+   },
+   {
+    "text": " ",
+    "start": 9.844,
+    "end": 12.088
+   }
+  ],
+  "bpm": 128
+ },
+ "e52": {
+  "dur": 11.387,
+  "segs": [
+   {
+    "text": "¿91 GOLES EN UN AÑO?",
+    "start": 0.0,
+    "end": 1.775
+   },
+   {
+    "text": "UNO MÁS…",
+    "start": 1.875,
+    "end": 5.056
+   },
+   {
+    "text": "LIONEL MESSI",
+    "start": 5.156,
+    "end": 7.4
+   },
+   {
+    "text": "RÉCORD MUNDIAL",
+    "start": 7.5,
+    "end": 9.744
+   },
+   {
+    "text": " ",
+    "start": 9.844,
+    "end": 12.088
+   }
+  ],
+  "bpm": 128
+ },
+ "e53": {
+  "dur": 11.387,
+  "segs": [
+   {
+    "text": "¿EL PORTERO DE CABEZA?",
+    "start": 0.0,
+    "end": 1.775
+   },
+   {
+    "text": "SUBE EL PORTERO",
+    "start": 1.875,
+    "end": 4.588
+   },
+   {
+    "text": "¡CABEZAZO!",
+    "start": 4.688,
+    "end": 6.931
+   },
+   {
+    "text": "EL PRIMER PORTERO DEL LIVERPOOL",
+    "start": 7.031,
+    "end": 9.744
+   },
+   {
+    "text": " ",
+    "start": 9.844,
+    "end": 12.088
+   }
+  ],
+  "bpm": 128
+ },
+ "e54": {
+  "dur": 11.387,
+  "segs": [
+   {
+    "text": "¿POR FUERA DE LA CANCHA?",
+    "start": 0.0,
+    "end": 1.775
+   },
+   {
+    "text": "CARRERA DE 50 METROS",
+    "start": 1.875,
+    "end": 5.056
+   },
+   {
+    "text": "GARETH BALE",
+    "start": 5.156,
+    "end": 7.4
+   },
+   {
+    "text": "¡LO DEJÓ ATRÁS!",
+    "start": 7.5,
+    "end": 9.744
+   },
+   {
+    "text": " ",
+    "start": 9.844,
+    "end": 12.088
+   }
+  ],
+  "bpm": 128
+ },
+ "e55": {
+  "dur": 11.387,
+  "segs": [
+   {
+    "text": "¿DE PORTERO A PORTERO?",
+    "start": 0.0,
+    "end": 1.775
+   },
+   {
+    "text": "SAQUE LARGO DEL PORTERO…",
+    "start": 1.875,
+    "end": 5.056
+   },
+   {
+    "text": "ASMIR BEGOVIĆ",
+    "start": 5.156,
+    "end": 7.4
+   },
+   {
+    "text": "¡DESDE 91 METROS!",
+    "start": 7.5,
+    "end": 9.744
+   },
+   {
+    "text": " ",
+    "start": 9.844,
+    "end": 12.088
+   }
+  ],
+  "bpm": 128
+ },
+ "e56": {
+  "dur": 11.387,
+  "segs": [
+   {
+    "text": "¿UNA PANENKA EN LA FINAL?",
+    "start": 0.0,
+    "end": 1.775
+   },
+   {
+    "text": "PENAL PARA FRANCIA",
+    "start": 1.875,
+    "end": 5.056
+   },
+   {
+    "text": "ZINEDINE ZIDANE",
+    "start": 5.156,
+    "end": 7.4
+   },
+   {
+    "text": "PEGÓ EN EL TRAVESAÑO Y ENTRÓ",
+    "start": 7.5,
+    "end": 9.744
+   },
+   {
+    "text": " ",
+    "start": 9.844,
+    "end": 12.088
+   }
+  ],
+  "bpm": 128
+ },
+ "e57": {
+  "dur": 11.387,
+  "segs": [
+   {
+    "text": "¿5 GOLES EN 9 MINUTOS?",
+    "start": 0.0,
+    "end": 1.775
+   },
+   {
+    "text": "ENTRA DE CAMBIO…",
+    "start": 1.875,
+    "end": 5.056
+   },
+   {
+    "text": "ROBERT LEWANDOWSKI",
+    "start": 5.156,
+    "end": 7.4
+   },
+   {
+    "text": "¡EN SOLO 9 MINUTOS!",
+    "start": 7.5,
+    "end": 9.744
+   },
+   {
+    "text": " ",
+    "start": 9.844,
+    "end": 12.088
+   }
+  ],
+  "bpm": 128
+ },
+ "e58": {
+  "dur": 11.387,
+  "segs": [
+   {
+    "text": "¿CON LA MANO?",
+    "start": 0.0,
+    "end": 1.775
+   },
+   {
+    "text": "SALTA CON EL PORTERO",
+    "start": 1.875,
+    "end": 4.588
+   },
+   {
+    "text": "¡EL ÁRBITRO LO DIO!",
+    "start": 4.688,
+    "end": 6.931
+   },
+   {
+    "text": "LA MANO DE DIOS",
+    "start": 7.031,
+    "end": 9.744
+   },
+   {
+    "text": " ",
+    "start": 9.844,
+    "end": 12.088
+   }
+  ],
+  "bpm": 128
+ },
+ "e59": {
+  "dur": 11.387,
+  "segs": [
+   {
+    "text": "¿EN 11 SEGUNDOS?",
+    "start": 0.0,
+    "end": 1.775
+   },
+   {
+    "text": "SACAN DE MEDIO…",
+    "start": 1.875,
+    "end": 5.056
+   },
+   {
+    "text": "HAKAN ŞÜKÜR",
+    "start": 5.156,
+    "end": 7.4
+   },
+   {
+    "text": "EL GOL MÁS RÁPIDO DE LOS MUNDIALES",
+    "start": 7.5,
+    "end": 9.744
+   },
+   {
+    "text": " ",
+    "start": 9.844,
+    "end": 12.088
+   }
+  ],
+  "bpm": 128
+ },
+ "e60": {
+  "dur": 13.262,
+  "segs": [
+   {
+    "text": "¡LO VOLVIMOS A HACER!",
+    "start": 0.0,
+    "end": 1.775
+   },
+   {
+    "text": "GOL NÚMERO 70",
+    "start": 1.875,
+    "end": 4.588
+   },
+   {
+    "text": "GRACIAS A CADA UNO",
+    "start": 4.688,
+    "end": 6.931
+   },
+   {
+    "text": "70 SEGUIDORES",
+    "start": 7.031,
+    "end": 9.744
+   },
+   {
+    "text": "¿VAMOS POR 100?",
+    "start": 9.844,
+    "end": 12.088
+   },
+   {
+    "text": " ",
+    "start": 12.188,
+    "end": 13.963
+   }
+  ],
+  "bpm": 128
+ },
+ "e61": {
+  "dur": 11.387,
+  "segs": [
+   {
+    "text": "¿DESDE ESE ÁNGULO?",
+    "start": 0.0,
+    "end": 1.775
+   },
+   {
+    "text": "CENTRO LARGO…",
+    "start": 1.875,
+    "end": 5.056
+   },
+   {
+    "text": "MARCO VAN BASTEN",
+    "start": 5.156,
+    "end": 7.4
+   },
+   {
+    "text": "HOLANDA CAMPEONA",
+    "start": 7.5,
+    "end": 9.744
+   },
+   {
+    "text": " ",
+    "start": 9.844,
+    "end": 12.088
+   }
+  ],
+  "bpm": 128
+ },
+ "e62": {
+  "dur": 11.387,
+  "segs": [
+   {
+    "text": "¿UN SOMBRERO EN LA FINAL?",
+    "start": 0.0,
+    "end": 1.775
+   },
+   {
+    "text": "LA LEVANTA SOBRE EL DEFENSA",
+    "start": 1.875,
+    "end": 5.056
+   },
+   {
+    "text": "PELÉ",
+    "start": 5.156,
+    "end": 7.4
+   },
+   {
+    "text": "TENÍA 17 AÑOS",
+    "start": 7.5,
+    "end": 9.744
+   },
+   {
+    "text": " ",
+    "start": 9.844,
+    "end": 12.088
+   }
+  ],
+  "bpm": 128
+ },
+ "e63": {
+  "dur": 11.387,
+  "segs": [
+   {
+    "text": "¿SALTÓ CON EL BALÓN?",
+    "start": 0.0,
+    "end": 1.775
+   },
+   {
+    "text": "LO ENCIERRAN DOS…",
+    "start": 1.875,
+    "end": 5.056
+   },
+   {
+    "text": "CUAUHTÉMOC BLANCO",
+    "start": 5.156,
+    "end": 7.4
+   },
+   {
+    "text": "LA CUAUHTEMIÑA",
+    "start": 7.5,
+    "end": 9.744
+   },
+   {
+    "text": " ",
+    "start": 9.844,
+    "end": 12.088
+   }
+  ],
+  "bpm": 128
+ },
+ "e64": {
+  "dur": 11.387,
+  "segs": [
+   {
+    "text": "¿SE CAYÓ SOLO?",
+    "start": 0.0,
+    "end": 1.775
+   },
+   {
+    "text": "UN AMAGUE Y…",
+    "start": 1.875,
+    "end": 5.056
+   },
+   {
+    "text": "LIONEL MESSI",
+    "start": 5.156,
+    "end": 7.4
+   },
+   {
+    "text": "EL DEFENSA AL SUELO",
+    "start": 7.5,
+    "end": 9.744
+   },
+   {
+    "text": " ",
+    "start": 9.844,
+    "end": 12.088
+   }
+  ],
+  "bpm": 128
+ },
+ "e65": {
+  "dur": 11.387,
+  "segs": [
+   {
+    "text": "¿3-0 Y REMONTARON?",
+    "start": 0.0,
+    "end": 1.775
+   },
+   {
+    "text": "EN 6 MINUTOS…",
+    "start": 1.875,
+    "end": 5.056
+   },
+   {
+    "text": "EL MILAGRO DE ESTAMBUL",
+    "start": 5.156,
+    "end": 7.4
+   },
+   {
+    "text": "CAMPEONES EN PENALES",
+    "start": 7.5,
+    "end": 9.744
+   },
+   {
+    "text": " ",
+    "start": 9.844,
+    "end": 12.088
+   }
+  ],
+  "bpm": 128
+ },
+ "e66": {
+  "dur": 11.387,
+  "segs": [
+   {
+    "text": "¿EN EL 92:48?",
+    "start": 0.0,
+    "end": 1.775
+   },
+   {
+    "text": "TIRO DE ESQUINA…",
+    "start": 1.875,
+    "end": 4.588
+   },
+   {
+    "text": "SERGIO RAMOS",
+    "start": 4.688,
+    "end": 6.931
+   },
+   {
+    "text": "LA DÉCIMA",
+    "start": 7.031,
+    "end": 9.744
+   },
+   {
+    "text": " ",
+    "start": 9.844,
+    "end": 12.088
+   }
+  ],
+  "bpm": 128
+ },
+ "e67": {
+  "dur": 11.387,
+  "segs": [
+   {
+    "text": "¿CON EL PIE?",
+    "start": 0.0,
+    "end": 1.775
+   },
+   {
+    "text": "ROBBEN SOLO FRENTE AL PORTERO",
+    "start": 1.875,
+    "end": 5.056
+   },
+   {
+    "text": "IKER CASILLAS",
+    "start": 5.156,
+    "end": 7.4
+   },
+   {
+    "text": "ESPAÑA CAMPEONA",
+    "start": 7.5,
+    "end": 9.744
+   },
+   {
+    "text": " ",
+    "start": 9.844,
+    "end": 12.088
+   }
+  ],
+  "bpm": 128
+ },
+ "e68": {
+  "dur": 11.387,
+  "segs": [
+   {
+    "text": "¿LA MEJOR ATAJADA?",
+    "start": 0.0,
+    "end": 1.775
+   },
+   {
+    "text": "CABEZAZO DE PELÉ…",
+    "start": 1.875,
+    "end": 5.056
+   },
+   {
+    "text": "GORDON BANKS",
+    "start": 5.156,
+    "end": 7.4
+   },
+   {
+    "text": "NI PELÉ LO CREÍA",
+    "start": 7.5,
+    "end": 9.744
+   },
+   {
+    "text": " ",
+    "start": 9.844,
+    "end": 12.088
+   }
+  ],
+  "bpm": 128
+ },
+ "e69": {
+  "dur": 11.387,
+  "segs": [
+   {
+    "text": "¿LO APLAUDIÓ EL RIVAL?",
+    "start": 0.0,
+    "end": 1.775
+   },
+   {
+    "text": "SE QUITA A TODOS…",
+    "start": 1.875,
+    "end": 5.056
+   },
+   {
+    "text": "RONALDINHO",
+    "start": 5.156,
+    "end": 7.4
+   },
+   {
+    "text": "EN EL BERNABÉU",
+    "start": 7.5,
+    "end": 9.744
+   },
+   {
+    "text": " ",
+    "start": 9.844,
+    "end": 12.088
+   }
+  ],
+  "bpm": 128
+ },
+ "e70": {
+  "dur": 11.387,
+  "segs": [
+   {
+    "text": "¿ENSEÑÓ LA CAMISETA?",
+    "start": 0.0,
+    "end": 1.775
+   },
+   {
+    "text": "ÚLTIMO MINUTO…",
+    "start": 1.875,
+    "end": 5.056
+   },
+   {
+    "text": "LIONEL MESSI",
+    "start": 5.156,
+    "end": 7.4
+   },
+   {
+    "text": "SU GOL 500",
+    "start": 7.5,
+    "end": 9.744
+   },
+   {
+    "text": " ",
+    "start": 9.844,
+    "end": 12.088
+   }
+  ],
+  "bpm": 128
+ },
+ "e71": {
+  "dur": 11.387,
+  "segs": [
+   {
+    "text": "¿DE ESPALDAS?",
+    "start": 0.0,
+    "end": 1.775
+   },
+   {
+    "text": "CENTRO AL ÁREA",
+    "start": 1.875,
+    "end": 4.588
+   },
+   {
+    "text": "JARED BORGETTI",
+    "start": 4.688,
+    "end": 6.931
+   },
+   {
+    "text": "DE NUCA A ITALIA",
+    "start": 7.031,
+    "end": 9.744
+   },
+   {
+    "text": " ",
+    "start": 9.844,
+    "end": 12.088
+   }
+  ],
+  "bpm": 128
+ },
+ "e72": {
+  "dur": 11.387,
+  "segs": [
+   {
+    "text": "¿LE GANÓ AL CAMPEÓN?",
+    "start": 0.0,
+    "end": 1.775
+   },
+   {
+    "text": "CONTRAGOLPE…",
+    "start": 1.875,
+    "end": 5.056
+   },
+   {
+    "text": "HIRVING LOZANO",
+    "start": 5.156,
+    "end": 7.4
+   },
+   {
+    "text": "¡HASTA UN SISMO!",
+    "start": 7.5,
+    "end": 9.744
+   },
+   {
+    "text": " ",
+    "start": 9.844,
+    "end": 12.088
+   }
+  ],
+  "bpm": 128
+ },
+ "e73": {
+  "dur": 11.387,
+  "segs": [
+   {
+    "text": "¿AL FIN?",
+    "start": 0.0,
+    "end": 1.775
+   },
+   {
+    "text": "EL ÚLTIMO PENAL…",
+    "start": 1.875,
+    "end": 5.056
+   },
+   {
+    "text": "LIONEL MESSI",
+    "start": 5.156,
+    "end": 7.4
+   },
+   {
+    "text": "CAMPEÓN DEL MUNDO",
+    "start": 7.5,
+    "end": 9.744
+   },
+   {
+    "text": " ",
+    "start": 9.844,
+    "end": 12.088
+   }
+  ],
+  "bpm": 128
+ },
+ "e74": {
+  "dur": 11.387,
+  "segs": [
+   {
+    "text": "¿3 GOLES Y PERDIÓ?",
+    "start": 0.0,
+    "end": 1.775
+   },
+   {
+    "text": "PENAL EN EL 118",
+    "start": 1.875,
+    "end": 5.056
+   },
+   {
+    "text": "KYLIAN MBAPPÉ",
+    "start": 5.156,
+    "end": 7.4
+   },
+   {
+    "text": "Y AUN ASÍ PERDIÓ",
+    "start": 7.5,
+    "end": 9.744
+   },
+   {
+    "text": " ",
+    "start": 9.844,
+    "end": 12.088
+   }
+  ],
+  "bpm": 128
+ },
+ "e75": {
+  "dur": 11.387,
+  "segs": [
+   {
+    "text": "¿5000 A 1?",
+    "start": 0.0,
+    "end": 1.775
+   },
+   {
+    "text": "NADIE CREÍA EN ELLOS",
+    "start": 1.875,
+    "end": 5.056
+   },
+   {
+    "text": "JAMIE VARDY",
+    "start": 5.156,
+    "end": 7.4
+   },
+   {
+    "text": "LEICESTER CAMPEÓN",
+    "start": 7.5,
+    "end": 9.744
+   },
+   {
+    "text": " ",
+    "start": 9.844,
+    "end": 12.088
+   }
+  ],
+  "bpm": 128
+ },
+ "e76": {
+  "dur": 11.387,
+  "segs": [
+   {
+    "text": "¿MESSI DE CABEZA?",
+    "start": 0.0,
+    "end": 1.775
+   },
+   {
+    "text": "CENTRO DE XAVI",
+    "start": 1.875,
+    "end": 4.588
+   },
+   {
+    "text": "MIDE 1.70",
+    "start": 4.688,
+    "end": 6.931
+   },
+   {
+    "text": "BARÇA CAMPEÓN",
+    "start": 7.031,
+    "end": 9.744
+   },
+   {
+    "text": " ",
+    "start": 9.844,
+    "end": 12.088
+   }
+  ],
+  "bpm": 128
+ },
+ "e77": {
+  "dur": 11.387,
+  "segs": [
+   {
+    "text": "¿DOS DE CABEZA EN LA FINAL?",
+    "start": 0.0,
+    "end": 1.775
+   },
+   {
+    "text": "TIRO DE ESQUINA",
+    "start": 1.875,
+    "end": 4.588
+   },
+   {
+    "text": "¡Y OTRA VEZ!",
+    "start": 4.688,
+    "end": 6.931
+   },
+   {
+    "text": "FRANCIA CAMPEONA",
+    "start": 7.031,
+    "end": 9.744
+   },
+   {
+    "text": " ",
+    "start": 9.844,
+    "end": 12.088
+   }
+  ],
+  "bpm": 128
+ },
+ "e78": {
+  "dur": 11.387,
+  "segs": [
+   {
+    "text": "¿EN EL 113?",
+    "start": 0.0,
+    "end": 1.775
+   },
+   {
+    "text": "LA BAJA CON EL PECHO…",
+    "start": 1.875,
+    "end": 5.056
+   },
+   {
+    "text": "MARIO GÖTZE",
+    "start": 5.156,
+    "end": 7.4
+   },
+   {
+    "text": "ALEMANIA CAMPEONA",
+    "start": 7.5,
+    "end": 9.744
+   },
+   {
+    "text": " ",
+    "start": 9.844,
+    "end": 12.088
+   }
+  ],
+  "bpm": 128
+ },
+ "e79": {
+  "dur": 11.387,
+  "segs": [
+   {
+    "text": "¿A LOS 28 SEGUNDOS?",
+    "start": 0.0,
+    "end": 1.775
+   },
+   {
+    "text": "ROBO EN LA SALIDA",
+    "start": 1.875,
+    "end": 5.056
+   },
+   {
+    "text": "ORIBE PERALTA",
+    "start": 5.156,
+    "end": 7.4
+   },
+   {
+    "text": "¡MEDALLA DE ORO!",
+    "start": 7.5,
+    "end": 9.744
+   },
+   {
+    "text": " ",
+    "start": 9.844,
+    "end": 12.088
+   }
+  ],
+  "bpm": 128
+ },
+ "e80": {
+  "dur": 11.387,
+  "segs": [
+   {
+    "text": "¿PANENKA EN PENALES?",
+    "start": 0.0,
+    "end": 1.775
+   },
+   {
+    "text": "ITALIA PERDÍA…",
+    "start": 1.875,
+    "end": 5.056
+   },
+   {
+    "text": "ANDREA PIRLO",
+    "start": 5.156,
+    "end": 7.4
+   },
+   {
+    "text": "ITALIA GANÓ",
+    "start": 7.5,
+    "end": 9.744
+   },
+   {
+    "text": " ",
+    "start": 9.844,
+    "end": 12.088
+   }
+  ],
+  "bpm": 128
+ },
+ "e91": {
+  "dur": 13.262,
+  "segs": [
+   {
+    "text": "¡LO LOGRAMOS!",
+    "start": 0.0,
+    "end": 1.775
+   },
+   {
+    "text": "GOL NÚMERO 100",
+    "start": 1.875,
+    "end": 4.588
+   },
+   {
+    "text": "GRACIAS A CADA UNO",
+    "start": 4.688,
+    "end": 6.931
+   },
+   {
+    "text": "100 SEGUIDORES",
+    "start": 7.031,
+    "end": 9.744
+   },
+   {
+    "text": "¿VAMOS POR 1000?",
+    "start": 9.844,
+    "end": 12.088
+   },
+   {
+    "text": " ",
+    "start": 12.188,
+    "end": 13.963
+   }
+  ],
+  "bpm": 128
+ },
+ "e81": {
+  "dur": 11.387,
+  "segs": [
+   {
+    "text": "¿28-3 Y REMONTARON?",
+    "start": 0.0,
+    "end": 1.775
+   },
+   {
+    "text": "TOM BRADY NO SE RINDIÓ",
+    "start": 1.875,
+    "end": 5.056
+   },
+   {
+    "text": "TIEMPO EXTRA",
+    "start": 5.156,
+    "end": 7.4
+   },
+   {
+    "text": "LA MAYOR REMONTADA",
+    "start": 7.5,
+    "end": 9.744
+   },
+   {
+    "text": " ",
+    "start": 9.844,
+    "end": 12.088
+   }
+  ],
+  "bpm": 128
+ },
+ "e82": {
+  "dur": 11.387,
+  "segs": [
+   {
+    "text": "¿CON EL CASCO?",
+    "start": 0.0,
+    "end": 1.775
+   },
+   {
+    "text": "SE ESCAPA DE 3…",
+    "start": 1.875,
+    "end": 5.056
+   },
+   {
+    "text": "LA ATRAPA CONTRA EL CASCO",
+    "start": 5.156,
+    "end": 7.4
+   },
+   {
+    "text": "ARRUINÓ LA TEMPORADA PERFECTA",
+    "start": 7.5,
+    "end": 9.744
+   },
+   {
+    "text": " ",
+    "start": 9.844,
+    "end": 12.088
+   }
+  ],
+  "bpm": 128
+ },
+ "e83": {
+  "dur": 11.387,
+  "segs": [
+   {
+    "text": "¿CÓMO LA ATRAPÓ?",
+    "start": 0.0,
+    "end": 1.775
+   },
+   {
+    "text": "ÚLTIMOS SEGUNDOS…",
+    "start": 1.875,
+    "end": 5.056
+   },
+   {
+    "text": "DWIGHT CLARK",
+    "start": 5.156,
+    "end": 7.4
+   },
+   {
+    "text": "\"THE CATCH\"",
+    "start": 7.5,
+    "end": 9.744
+   },
+   {
+    "text": " ",
+    "start": 9.844,
+    "end": 12.088
+   }
+  ],
+  "bpm": 128
+ },
+ "e84": {
+  "dur": 11.387,
+  "segs": [
+   {
+    "text": "¿EN 13 SEGUNDOS?",
+    "start": 0.0,
+    "end": 1.775
+   },
+   {
+    "text": "PASE LARGO…",
+    "start": 1.875,
+    "end": 5.056
+   },
+   {
+    "text": "PATRICK MAHOMES",
+    "start": 5.156,
+    "end": 7.4
+   },
+   {
+    "text": "GANARON EN TIEMPO EXTRA",
+    "start": 7.5,
+    "end": 9.744
+   },
+   {
+    "text": " ",
+    "start": 9.844,
+    "end": 12.088
+   }
+  ],
+  "bpm": 128
+ },
+ "e85": {
+  "dur": 11.387,
+  "segs": [
+   {
+    "text": "¿EL MILAGRO DE MIAMI?",
+    "start": 0.0,
+    "end": 1.775
+   },
+   {
+    "text": "PASE, LATERAL, LATERAL…",
+    "start": 1.875,
+    "end": 5.056
+   },
+   {
+    "text": "¡69 YARDAS!",
+    "start": 5.156,
+    "end": 7.4
+   },
+   {
+    "text": "LE GANARON A BRADY",
+    "start": 7.5,
+    "end": 9.744
+   },
+   {
+    "text": " ",
+    "start": 9.844,
+    "end": 12.088
+   }
+  ],
+  "bpm": 128
+ },
+ "e86": {
+  "dur": 11.387,
+  "segs": [
+   {
+    "text": "¿A LOS 43 AÑOS?",
+    "start": 0.0,
+    "end": 1.775
+   },
+   {
+    "text": "TOM BRADY",
+    "start": 1.875,
+    "end": 5.056
+   },
+   {
+    "text": "SU SÉPTIMO ANILLO",
+    "start": 5.156,
+    "end": 7.4
+   },
+   {
+    "text": "NADIE TIENE MÁS",
+    "start": 7.5,
+    "end": 9.744
+   },
+   {
+    "text": " ",
+    "start": 9.844,
+    "end": 12.088
+   }
+  ],
+  "bpm": 128
+ },
+ "e87": {
+  "dur": 11.387,
+  "segs": [
+   {
+    "text": "¿UN TEMBLOR?",
+    "start": 0.0,
+    "end": 1.775
+   },
+   {
+    "text": "SE QUITA A 9 RIVALES",
+    "start": 1.875,
+    "end": 5.056
+   },
+   {
+    "text": "MARSHAWN LYNCH",
+    "start": 5.156,
+    "end": 7.4
+   },
+   {
+    "text": "LOS FANS HICIERON TEMBLAR LA TIERRA",
+    "start": 7.5,
+    "end": 9.744
+   },
+   {
+    "text": " ",
+    "start": 9.844,
+    "end": 12.088
+   }
+  ],
+  "bpm": 128
+ },
+ "e88": {
+  "dur": 11.387,
+  "segs": [
+   {
+    "text": "¿EL QB LA ATRAPÓ?",
+    "start": 0.0,
+    "end": 1.775
+   },
+   {
+    "text": "JUGADA DE ENGAÑO",
+    "start": 1.875,
+    "end": 5.056
+   },
+   {
+    "text": "\"PHILLY SPECIAL\"",
+    "start": 5.156,
+    "end": 7.4
+   },
+   {
+    "text": "EAGLES CAMPEONES",
+    "start": 7.5,
+    "end": 9.744
+   },
+   {
+    "text": " ",
+    "start": 9.844,
+    "end": 12.088
+   }
+  ],
+  "bpm": 128
+ },
+ "e89": {
+  "dur": 11.387,
+  "segs": [
+   {
+    "text": "¿CON UNA MANO?",
+    "start": 0.0,
+    "end": 1.775
+   },
+   {
+    "text": "LE JALAN EL BRAZO…",
+    "start": 1.875,
+    "end": 5.056
+   },
+   {
+    "text": "ODELL BECKHAM JR.",
+    "start": 5.156,
+    "end": 7.4
+   },
+   {
+    "text": "LA MEJOR ATRAPADA",
+    "start": 7.5,
+    "end": 9.744
+   },
+   {
+    "text": " ",
+    "start": 9.844,
+    "end": 12.088
+   }
+  ],
+  "bpm": 128
+ },
+ "e90": {
+  "dur": 11.387,
+  "segs": [
+   {
+    "text": "¿REBOTÓ Y LA ATRAPÓ?",
+    "start": 0.0,
+    "end": 1.775
+   },
+   {
+    "text": "ÚLTIMA JUGADA…",
+    "start": 1.875,
+    "end": 5.056
+   },
+   {
+    "text": "FRANCO HARRIS",
+    "start": 5.156,
+    "end": 7.4
+   },
+   {
+    "text": "\"LA RECEPCIÓN INMACULADA\"",
+    "start": 7.5,
+    "end": 9.744
+   },
+   {
+    "text": " ",
+    "start": 9.844,
+    "end": 12.088
+   }
+  ],
+  "bpm": 128
+ },
+ "e300": {
+  "dur": 16.33,
+  "segs": [
+   {
+    "text": "Mi abuelo dice que todavía mete gol de chilena.",
+    "start": 0.23,
+    "end": 2.93
+   },
+   {
+    "text": "Tiene setenta años y la rodilla mala.",
+    "start": 3.25,
+    "end": 5.55
+   },
+   {
+    "text": "Cada like es un intento de chilena.",
+    "start": 5.87,
+    "end": 7.96
+   },
+   {
+    "text": "Comenta: ¿lo logra o se lastima?",
+    "start": 8.29,
+    "end": 10.17
+   },
+   {
+    "text": "Si llegamos a mil, lo intenta en un estadio.",
+    "start": 10.49,
+    "end": 13.39
+   },
+   {
+    "text": "Síguenos. En la parte dos lo intenta.",
+    "start": 13.71,
+    "end": 16.01
+   }
+  ],
+  "bpm": 128,
+  "voice": "piper"
+ },
+ "e290": {
+  "dur": 18.45,
+  "segs": [
+   {
+    "text": "Mi tío juega de portero… con lentes de botella.",
+    "start": 0.23,
+    "end": 3.14
+   },
+   {
+    "text": "Dice que sin lentes no ve ni el balón.",
+    "start": 3.46,
+    "end": 5.56
+   },
+   {
+    "text": "Cada like es un balón que tiene que atajar.",
+    "start": 5.88,
+    "end": 8.74
+   },
+   {
+    "text": "Comenta: ¿se le caen o los aguanta?",
+    "start": 9.06,
+    "end": 11.22
+   },
+   {
+    "text": "Si llegamos a mil, juega contra profesionales.",
+    "start": 11.55,
+    "end": 14.7
+   },
+   {
+    "text": "Síguenos. En la parte dos ataja el primer penal.",
+    "start": 15.03,
+    "end": 18.12
+   }
+  ],
+  "bpm": 128,
+  "voice": "piper"
+ },
+ "e291": {
+  "dur": 15.79,
+  "segs": [
+   {
+    "text": "Mi hermano dice que mete gol desde su propia portería.",
+    "start": 0.23,
+    "end": 3.17
+   },
+   {
+    "text": "Son cien metros de cancha.",
+    "start": 3.49,
+    "end": 5.14
+   },
+   {
+    "text": "Cada like es un intento más.",
+    "start": 5.46,
+    "end": 7.25
+   },
+   {
+    "text": "Comenta cuántos intentos le toma.",
+    "start": 7.57,
+    "end": 9.51
+   },
+   {
+    "text": "Si llegamos a mil, lo graba en un estadio.",
+    "start": 9.83,
+    "end": 12.55
+   },
+   {
+    "text": "Síguenos. En la parte dos vemos si lo logra.",
+    "start": 12.87,
+    "end": 15.47
+   }
+  ],
+  "bpm": 128,
+  "voice": "piper"
+ },
+ "e292": {
+  "dur": 18.29,
+  "segs": [
+   {
+    "text": "Armé un equipo donde nadie pesa menos de cien kilos.",
+    "start": 0.23,
+    "end": 3.56
+   },
+   {
+    "text": "Vamos a jugar contra un equipo de maratonistas.",
+    "start": 3.88,
+    "end": 6.63
+   },
+   {
+    "text": "Cada like es un minuto que aguantamos.",
+    "start": 6.95,
+    "end": 9.87
+   },
+   {
+    "text": "Comenta quién gana.",
+    "start": 10.19,
+    "end": 11.47
+   },
+   {
+    "text": "Si llegamos a mil, el partido es en un estadio.",
+    "start": 11.8,
+    "end": 14.87
+   },
+   {
+    "text": "Síguenos. En la parte dos empieza el partido.",
+    "start": 15.19,
+    "end": 17.96
+   }
+  ],
+  "bpm": 128,
+  "voice": "piper"
+ },
+ "e293": {
+  "dur": 18.36,
+  "segs": [
+   {
+    "text": "Mi primo jugó futbol americano y dice que taclea a un toro.",
+    "start": 0.23,
+    "end": 4.35
+   },
+   {
+    "text": "El toro pesa seiscientos kilos.",
+    "start": 4.68,
+    "end": 6.44
+   },
+   {
+    "text": "Cada like es un kilo de músculo que entrena.",
+    "start": 6.76,
+    "end": 9.7
+   },
+   {
+    "text": "Comenta: ¿lo logra o sale volando?",
+    "start": 10.03,
+    "end": 12.12
+   },
+   {
+    "text": "Si llegamos a mil, lo intenta en un rodeo.",
+    "start": 12.44,
+    "end": 15.26
+   },
+   {
+    "text": "Síguenos. En la parte dos entra al ruedo.",
+    "start": 15.58,
+    "end": 18.04
+   }
+  ],
+  "bpm": 128,
+  "voice": "piper"
+ },
+ "e294": {
+  "dur": 17.84,
+  "segs": [
+   {
+    "text": "Vamos a jugar un partido con un metro de nieve.",
+    "start": 0.23,
+    "end": 3.21
+   },
+   {
+    "text": "El balón se hunde cada vez que lo pateas.",
+    "start": 3.54,
+    "end": 5.74
+   },
+   {
+    "text": "Cada like es una pala para limpiar la cancha.",
+    "start": 6.06,
+    "end": 9.48
+   },
+   {
+    "text": "Comenta cuántos goles habrá.",
+    "start": 9.81,
+    "end": 11.42
+   },
+   {
+    "text": "Si llegamos a mil, jugamos en la montaña.",
+    "start": 11.74,
+    "end": 14.44
+   },
+   {
+    "text": "Síguenos. En la parte dos empieza el partido.",
+    "start": 14.76,
+    "end": 17.52
+   }
+  ],
+  "bpm": 128,
+  "voice": "piper"
+ },
+ "e295": {
+  "dur": 16.82,
+  "segs": [
+   {
+    "text": "Un equipo quiere ficharme… y me pagan con tacos.",
+    "start": 0.23,
+    "end": 3.23
+   },
+   {
+    "text": "Un taco por cada gol que meta.",
+    "start": 3.56,
+    "end": 5.38
+   },
+   {
+    "text": "Cada like es un taco extra en el contrato.",
+    "start": 5.7,
+    "end": 8.32
+   },
+   {
+    "text": "Comenta: ¿firmo o no firmo?",
+    "start": 8.65,
+    "end": 10.49
+   },
+   {
+    "text": "Si llegamos a mil, me pagan una taquería.",
+    "start": 10.81,
+    "end": 13.55
+   },
+   {
+    "text": "Síguenos. En la parte dos firmo el contrato.",
+    "start": 13.87,
+    "end": 16.49
+   }
+  ],
+  "bpm": 128,
+  "voice": "piper"
  }
 }
