@@ -8,5 +8,5 @@ def P1(k, kind, poses, big, beats, fin, idx=10):
     b.append((fin, dict(type='outro')))
     YT[k] = dict(kind=kind, part='PARTE 1', series='¿CÓMO DEPORTES? · PARTE 1', label=big.replace('\n', ' ') + ' · PARTE 1',
                  hud=None, outro='PARTE 2 → SÍGUENOS', beats=b)
-exec(open('p1lista.py').read()); exec(open('p1lista2.py').read())
+exec(open('p1lista.py').read()); exec(open('p1lista2.py').read()); exec(open('p1lista3.py').read())
 for k, v in IDEAS.items(): P1(k, *v)
