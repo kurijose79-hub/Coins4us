@@ -84,5 +84,11 @@ Meta: 120. Fábrica: `videos/motor/p1new.sh <ids>` (voz Piper es_MX, render 3D, 
 | 75 | e364 | ¿Mi primo gamer 10 penales seguidos? | ced240ff-2c75-4178-af46-f0bb42f5eec3 |
 | 76 | e365 | ¿Mi abuela 10 penales seguidos? | f4ffdb5d-2060-41c1-832b-80dc93ef45d1 |
 | 77 | e366 | ¿Mi abuelo 10 penales seguidos? | 194403d4-c3bd-44e5-8e05-64cb842fd7d2 |
+| 78 | e367 | ¿Mi hermanita 10 penales seguidos? | 39946f39-f288-4db8-868f-976a6d810402 |
+| 79 | e368 | ¿Mi tía 10 penales seguidos? | eaa4c35a-361a-416f-ba85-2a6d776c348a |
+| 80 | e369 | ¿El chofer 10 penales seguidos? | d5453cfb-38df-4257-90af-8974bd81dc00 |
+| 81 | e370 | ¿El vecino pase de 60 yardas? | 9a4d8437-5185-47ed-b1ae-b12c6eca7b6f |
+| 82 | e371 | ¿Mi papá pase de 60 yardas? | fe77db05-cafe-4f6a-8a75-2bbe1bd4419d |
+| 83 | e372 | ¿El panadero pase de 60 yardas? | e01cf6e7-bc42-432f-815a-187f046fdf8c |
 
 > Video de prueba vidIQ IA (aprobado, 104 créditos): "El penal del abuelo" → videos/vidiq_ai/abuelo_penal.mp4 · https://assets.vidiq.com/compositions/ee22fcc7-43b9-4d5e-a9d1-61d66ed34a23/k16r93afbsmk3oy26kp7nk48.mp4
