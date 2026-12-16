@@ -28,3 +28,6 @@ Meta: 120. Fábrica: `videos/motor/p1new.sh <ids>` (voz Piper es_MX, render 3D, 
 | 19 | e308 | ¿Gol olímpico o nada? | e23afda0-4322-4260-8dfe-9766a791339a |
 | 20 | e309 | ¿El árbitro es mi suegra? | 025e5571-852b-4542-9db2-39d17d7884b3 |
 | 21 | e310 | ¿Un balón de 10 kilos? | af3e54cc-3268-441b-9bff-bfa897da773c |
+| 22 | e311 | ¿Tiro libre con la izquierda? | 82671f1f-d980-46e6-a53a-23f3e8967169 |
+| 23 | e312 | ¿100 yardas sin caer? | 20e43566-825f-420a-94c3-e5010f118bc6 |
+| 24 | e313 | ¿Equipo de gemelos? | 32016ab4-ae19-4c7f-b7c5-d05aa0406791 |
