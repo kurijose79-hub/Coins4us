@@ -43,3 +43,6 @@ Meta: 120. Fábrica: `videos/motor/p1new.sh <ids>` (voz Piper es_MX, render 3D, 
 | 34 | e323 | ¿El chofer vs portero pro? | b6c5d732-242f-4b85-bdb9-7dfcb5359d22 |
 | 35 | e324 | ¿Mi maestro vs portero pro? | 21d66fb5-cf91-4afa-a57c-841f9f69575a |
 | 36 | e325 | ¿El vecino vs portero pro? | d46dbf11-31c3-472d-8108-cfdadd367753 |
+| 37 | e326 | ¿Mi papá vs portero pro? | 69726920-b3ea-4e79-87c6-140a25cc2e58 |
+| 38 | e327 | ¿El panadero vs portero pro? | 9fd7a338-c017-4137-a947-6e4c68ff3a20 |
+| 39 | e328 | ¿Mi primo gamer vs portero pro? | 6bac3bb0-f3a3-4914-95a9-ffa41592234e |
