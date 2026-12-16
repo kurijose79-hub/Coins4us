@@ -52,5 +52,14 @@ Meta: 120. Fábrica: `videos/motor/p1new.sh <ids>` (voz Piper es_MX, render 3D, 
 | 43 | e332 | ¿El chofer 50 dominadas? | f9d8fe98-3ce8-402f-bee5-484ce98e07f2 |
 | 44 | e333 | ¿Mi maestro 50 dominadas? | 41a03821-9388-4bed-af33-c607398f077d |
 | 45 | e334 | ¿El vecino 50 dominadas? | 173631a1-fb38-400f-8fbb-f4e21587b8ef |
+| 46 | e335 | ¿Mi papá 50 dominadas? | 44b994f9-9127-4413-8dc9-7f56c8543fa8 |
+| 47 | e336 | ¿El panadero 50 dominadas? | 52a450b6-b096-408b-8a8b-0badb84144b4 |
+| 48 | e337 | ¿Mi primo gamer 50 dominadas? | 538dbb20-d53e-41e3-815a-a9b191495c46 |
+| 49 | e338 | ¿Mi abuela 50 dominadas? | f9effc82-d534-4a97-a4b1-dcf578c0720a |
+| 50 | e339 | ¿Mi abuelo 50 dominadas? | a11300f4-d5fe-437b-bc75-e1e46a100c6b |
+| 51 | e340 | ¿Mi tía gol de media cancha? | 9f3e87f1-9bd2-4d56-85a9-4850ddddb9fb |
+| 52 | e341 | ¿El chofer gol de media cancha? | 18b856cf-528c-45a1-b45b-ac672e86a123 |
+| 53 | e342 | ¿Mi maestro gol de media cancha? | 674d511a-45a4-4952-b0c6-6a1813f610bc |
+| 54 | e343 | ¿El vecino gol de media cancha? | 649e34b3-d83b-4152-ab4d-78f2fed161c5 |
 
 > Video de prueba vidIQ IA (aprobado, 104 créditos): "El penal del abuelo" → videos/vidiq_ai/abuelo_penal.mp4 · https://assets.vidiq.com/compositions/ee22fcc7-43b9-4d5e-a9d1-61d66ed34a23/k16r93afbsmk3oy26kp7nk48.mp4
