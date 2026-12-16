@@ -22,3 +22,6 @@ Meta: 120. Fábrica: `videos/motor/p1new.sh <ids>` (voz Piper es_MX, render 3D, 
 | 13 | e302 | ¿Patear de 70 yardas? | 50c86ce7-c109-4926-8345-7c01ec913c35 |
 | 14 | e303 | ¿Portero de 1.50? | b4993081-f4c5-441e-a9e4-94f87780b6f4 |
 | 15 | e304 | ¿Partido bajo la lluvia? | 11be8b5c-04ed-4ee2-9529-af232db9b31f |
+| 16 | e305 | ¿100 toques sin caer? | d15ecc54-ee34-46b9-ba2b-72937d247d5a |
+| 17 | e306 | ¿Mamá vs hijo? | e0d06460-cd67-4e76-832b-da97fb9b9ab4 |
+| 18 | e307 | ¿Un equipo de niños? | 62a73f83-2fa7-4fe8-8d6d-f99f8a5f5516 |
