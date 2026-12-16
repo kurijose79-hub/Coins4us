@@ -141,5 +141,8 @@ Meta: 120. Fábrica: `videos/motor/p1new.sh <ids>` (voz Piper es_MX, render 3D, 
 | 132 | e421 | ¿Mi suegra 50 dominadas? | a75d8596-edd0-40d4-a33b-3a82bb1c384f |
 | 133 | e422 | ¿El elotero 50 dominadas? | 9afdacd9-6653-448a-b74d-b015d3b2cbcc |
 | 134 | e423 | ¿El padre 50 dominadas? | 27c808c9-9427-4f72-a003-d666db643bbd |
+| 135 | e424 | ¿Mi novia 50 dominadas? | a2a7482d-a2ed-41ad-a1c6-d2138adc9c03 |
+| 136 | e425 | ¿El conserje 50 dominadas? | 8419773c-62fa-49b9-aa8b-e00009c22538 |
+| 137 | e426 | ¿Mi hermano flojo 50 dominadas? | 2af31fc6-f01a-4800-b225-7fa1560f2085 |
 
 > Video de prueba vidIQ IA (aprobado, 104 créditos): "El penal del abuelo" → videos/vidiq_ai/abuelo_penal.mp4 · https://assets.vidiq.com/compositions/ee22fcc7-43b9-4d5e-a9d1-61d66ed34a23/k16r93afbsmk3oy26kp7nk48.mp4
