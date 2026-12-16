@@ -31,3 +31,6 @@ Meta: 120. Fábrica: `videos/motor/p1new.sh <ids>` (voz Piper es_MX, render 3D, 
 | 22 | e311 | ¿Tiro libre con la izquierda? | 82671f1f-d980-46e6-a53a-23f3e8967169 |
 | 23 | e312 | ¿100 yardas sin caer? | 20e43566-825f-420a-94c3-e5010f118bc6 |
 | 24 | e313 | ¿Equipo de gemelos? | 32016ab4-ae19-4c7f-b7c5-d05aa0406791 |
+| 25 | e314 | ¿Jugar a oscuras? | a37e547b-4017-4dd6-94c6-79673beed946 |
+| 26 | e315 | ¿El conserje de delantero? | 5ae819cb-aef3-4d9e-a263-efa550adb869 |
+| 27 | e316 | ¿Penal de cabeza? | 5086a0fc-9a67-4bc2-94d9-60805a122618 |
