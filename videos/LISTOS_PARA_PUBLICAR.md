@@ -102,5 +102,8 @@ Meta: 120. Fábrica: `videos/motor/p1new.sh <ids>` (voz Piper es_MX, render 3D, 
 | 93 | e382 | ¿Mi primo gamer vs liniero de 150 kg? | 3c562d56-0b60-4d4f-9842-269ca1944d4e |
 | 94 | e383 | ¿Mi abuela vs liniero de 150 kg? | 2531250f-bb7a-40c8-a19a-229e07496703 |
 | 95 | e384 | ¿Mi abuelo vs liniero de 150 kg? | a02e8622-581f-48a3-936e-2b7268fbc141 |
+| 96 | e385 | ¿Mi hermanita vs liniero de 150 kg? | 12d796d3-29e0-4afe-9ed7-c5093a6ce795 |
+| 97 | e386 | ¿Mi tía vs liniero de 150 kg? | 64397224-14e3-4314-8c33-1d7c70361ff1 |
+| 98 | e387 | ¿El chofer vs liniero de 150 kg? | c5d3faa6-a9e8-4afd-b6f8-dbd2583e8c17 |
 
 > Video de prueba vidIQ IA (aprobado, 104 créditos): "El penal del abuelo" → videos/vidiq_ai/abuelo_penal.mp4 · https://assets.vidiq.com/compositions/ee22fcc7-43b9-4d5e-a9d1-61d66ed34a23/k16r93afbsmk3oy26kp7nk48.mp4
