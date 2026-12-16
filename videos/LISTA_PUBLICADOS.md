@@ -358,3 +358,9 @@ Huecos IG libres: 12 dic 14:00/15:30/20:30/23:30Z; 13 dic 14:00/15:30/17:30/20:3
 - IG e283 (e9755d37) → 14 dic 17:30Z · programado
 - COLA YT 15 dic: e281 (82e80dc0), e282 (bdba7688), e283 (e9755d37)
 - Canal 14 dic 15:30Z: 575 subs, 132,457 vistas, 307 videos
+
+## 16 dic — YouTube (3/5)
+- e281 (82e80dc0) → público 16 dic 14:15Z · enviado
+- e282 (bdba7688) → público 16 dic 16:15Z · enviado
+- e283 (e9755d37) → público 16 dic 18:15Z · enviado
+- COLA YT vacía: hay que rehacer la fábrica de videos
