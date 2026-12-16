@@ -78,5 +78,11 @@ Meta: 120. Fábrica: `videos/motor/p1new.sh <ids>` (voz Piper es_MX, render 3D, 
 | 69 | e358 | ¿Mi hermanita vs el más rápido? | 16925f0a-667a-4489-8af4-0398be292dd3 |
 | 70 | e359 | ¿Mi tía vs el más rápido? | f5917371-d1bf-4cc9-98ac-2d251a18017f |
 | 71 | e360 | ¿Mi maestro 10 penales seguidos? | e32a222e-77dc-47eb-956a-0033d39fe8ec |
+| 72 | e361 | ¿El vecino 10 penales seguidos? | 8ecec0c6-28dc-410d-b190-afb5c851092d |
+| 73 | e362 | ¿Mi papá 10 penales seguidos? | c9ca0faa-bb9e-4912-b627-84459c56133f |
+| 74 | e363 | ¿El panadero 10 penales seguidos? | 393921af-83f0-43ac-b2cc-6b6e7d3cd564 |
+| 75 | e364 | ¿Mi primo gamer 10 penales seguidos? | ced240ff-2c75-4178-af46-f0bb42f5eec3 |
+| 76 | e365 | ¿Mi abuela 10 penales seguidos? | f4ffdb5d-2060-41c1-832b-80dc93ef45d1 |
+| 77 | e366 | ¿Mi abuelo 10 penales seguidos? | 194403d4-c3bd-44e5-8e05-64cb842fd7d2 |
 
 > Video de prueba vidIQ IA (aprobado, 104 créditos): "El penal del abuelo" → videos/vidiq_ai/abuelo_penal.mp4 · https://assets.vidiq.com/compositions/ee22fcc7-43b9-4d5e-a9d1-61d66ed34a23/k16r93afbsmk3oy26kp7nk48.mp4
