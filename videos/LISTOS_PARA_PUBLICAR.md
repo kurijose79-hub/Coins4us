@@ -61,5 +61,11 @@ Meta: 120. Fábrica: `videos/motor/p1new.sh <ids>` (voz Piper es_MX, render 3D, 
 | 52 | e341 | ¿El chofer gol de media cancha? | 18b856cf-528c-45a1-b45b-ac672e86a123 |
 | 53 | e342 | ¿Mi maestro gol de media cancha? | 674d511a-45a4-4952-b0c6-6a1813f610bc |
 | 54 | e343 | ¿El vecino gol de media cancha? | 649e34b3-d83b-4152-ab4d-78f2fed161c5 |
+| 55 | e344 | ¿Mi papá gol de media cancha? | 27020ff6-161a-43a8-ba4a-1e8bc1e361c8 |
+| 56 | e345 | ¿El panadero gol de media cancha? | f3e1a42e-2e15-4be8-86d1-37c8daecd98c |
+| 57 | e346 | ¿Mi primo gamer gol de media cancha? | 321e966e-f029-4982-9cc4-026e1cd12b75 |
+| 58 | e347 | ¿Mi abuela gol de media cancha? | 08d4fb00-3d63-4436-984a-0cc342245e62 |
+| 59 | e348 | ¿Mi abuelo gol de media cancha? | 01f538e9-0b05-494b-8b61-97b12dfa79fc |
+| 60 | e349 | ¿Mi hermanita gol de media cancha? | 0386e352-7e61-4217-b5cb-1ebf1daf015e |
 
 > Video de prueba vidIQ IA (aprobado, 104 créditos): "El penal del abuelo" → videos/vidiq_ai/abuelo_penal.mp4 · https://assets.vidiq.com/compositions/ee22fcc7-43b9-4d5e-a9d1-61d66ed34a23/k16r93afbsmk3oy26kp7nk48.mp4
