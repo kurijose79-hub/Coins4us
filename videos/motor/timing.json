@@ -4696,5 +4696,1966 @@
   ],
   "bpm": 128,
   "voice": "piper"
+ },
+ "e296": {
+  "dur": 17.8,
+  "segs": [
+   {
+    "text": "Mi perro ataja mejor que cualquier portero.",
+    "start": 0.23,
+    "end": 2.89
+   },
+   {
+    "text": "Nadie le ha metido un penal en un año.",
+    "start": 3.21,
+    "end": 6.18
+   },
+   {
+    "text": "Cada like es un tiro para meterle gol.",
+    "start": 6.5,
+    "end": 9.38
+   },
+   {
+    "text": "Comenta: ¿le meto gol o lo ataja?",
+    "start": 9.7,
+    "end": 11.89
+   },
+   {
+    "text": "Si llegamos a mil, juega en un estadio.",
+    "start": 12.21,
+    "end": 14.83
+   },
+   {
+    "text": "Síguenos. En la parte dos tiro el penal.",
+    "start": 15.16,
+    "end": 17.48
+   }
+  ],
+  "bpm": 128,
+  "voice": "piper"
+ },
+ "e297": {
+  "dur": 18.67,
+  "segs": [
+   {
+    "text": "Mi abuela de ochenta años quiere ser mariscal de campo.",
+    "start": 0.23,
+    "end": 3.41
+   },
+   {
+    "text": "Nunca ha lanzado un balón ovalado.",
+    "start": 3.73,
+    "end": 6.05
+   },
+   {
+    "text": "Cada like es un pase que practica.",
+    "start": 6.37,
+    "end": 8.94
+   },
+   {
+    "text": "Comenta: ¿lanza más de diez yardas?",
+    "start": 9.27,
+    "end": 11.55
+   },
+   {
+    "text": "Si llegamos a mil, juega un partido de verdad.",
+    "start": 11.87,
+    "end": 15.16
+   },
+   {
+    "text": "Síguenos. En la parte dos lanza su primer pase.",
+    "start": 15.48,
+    "end": 18.34
+   }
+  ],
+  "bpm": 128,
+  "voice": "piper"
+ },
+ "e298": {
+  "dur": 18.01,
+  "segs": [
+   {
+    "text": "Mi amigo dice que le gana solo a un equipo completo.",
+    "start": 0.23,
+    "end": 3.57
+   },
+   {
+    "text": "Él solo contra once jugadores.",
+    "start": 3.9,
+    "end": 5.83
+   },
+   {
+    "text": "Cada like es un minuto que juega.",
+    "start": 6.16,
+    "end": 8.61
+   },
+   {
+    "text": "Comenta cuántos goles le meten.",
+    "start": 8.94,
+    "end": 11.17
+   },
+   {
+    "text": "Si llegamos a mil, jugamos los noventa minutos.",
+    "start": 11.49,
+    "end": 14.56
+   },
+   {
+    "text": "Síguenos. En la parte dos empieza el partido.",
+    "start": 14.88,
+    "end": 17.69
+   }
+  ],
+  "bpm": 128,
+  "voice": "piper"
+ },
+ "e299": {
+  "dur": 17.62,
+  "segs": [
+   {
+    "text": "Mi papá va a jugar la final… con zapatos de vestir.",
+    "start": 0.23,
+    "end": 3.39
+   },
+   {
+    "text": "Se le olvidaron los tacos en la casa.",
+    "start": 3.71,
+    "end": 5.73
+   },
+   {
+    "text": "Cada like es un gol que tiene que meter.",
+    "start": 6.06,
+    "end": 8.44
+   },
+   {
+    "text": "Comenta: ¿se resbala o mete gol?",
+    "start": 8.76,
+    "end": 10.88
+   },
+   {
+    "text": "Si llegamos a mil, juega con traje completo.",
+    "start": 11.2,
+    "end": 14.36
+   },
+   {
+    "text": "Síguenos. En la parte dos empieza la final.",
+    "start": 14.69,
+    "end": 17.3
+   }
+  ],
+  "bpm": 128,
+  "voice": "piper"
+ },
+ "e301": {
+  "dur": 17.46,
+  "segs": [
+   {
+    "text": "Compré un equipo de futbol por cien pesos.",
+    "start": 0.23,
+    "end": 2.78
+   },
+   {
+    "text": "No tiene cancha, ni balón, ni jugadores.",
+    "start": 3.1,
+    "end": 5.94
+   },
+   {
+    "text": "Cada like es un peso para el equipo.",
+    "start": 6.26,
+    "end": 8.81
+   },
+   {
+    "text": "Comenta el nombre del equipo.",
+    "start": 9.14,
+    "end": 10.69
+   },
+   {
+    "text": "Si llegamos a mil, jugamos el primer partido.",
+    "start": 11.01,
+    "end": 14.02
+   },
+   {
+    "text": "Síguenos. En la parte dos buscamos jugadores.",
+    "start": 14.34,
+    "end": 17.14
+   }
+  ],
+  "bpm": 128,
+  "voice": "piper"
+ },
+ "e302": {
+  "dur": 17.31,
+  "segs": [
+   {
+    "text": "Mi hermano dice que patea un gol de campo de setenta yardas.",
+    "start": 0.23,
+    "end": 3.87
+   },
+   {
+    "text": "El récord de la liga es de sesenta y seis.",
+    "start": 4.19,
+    "end": 6.51
+   },
+   {
+    "text": "Cada like es una patada de práctica.",
+    "start": 6.83,
+    "end": 9.32
+   },
+   {
+    "text": "Comenta: ¿rompe el récord?",
+    "start": 9.65,
+    "end": 11.48
+   },
+   {
+    "text": "Si llegamos a mil, lo intenta en un estadio.",
+    "start": 11.81,
+    "end": 14.69
+   },
+   {
+    "text": "Síguenos. En la parte dos patea.",
+    "start": 15.02,
+    "end": 16.99
+   }
+  ],
+  "bpm": 128,
+  "voice": "piper"
+ },
+ "e303": {
+  "dur": 16.64,
+  "segs": [
+   {
+    "text": "El portero de mi equipo mide un metro cincuenta.",
+    "start": 0.23,
+    "end": 3.19
+   },
+   {
+    "text": "La portería mide más del doble.",
+    "start": 3.51,
+    "end": 5.31
+   },
+   {
+    "text": "Cada like es un centímetro que salta.",
+    "start": 5.64,
+    "end": 8.33
+   },
+   {
+    "text": "Comenta: ¿llega al ángulo?",
+    "start": 8.66,
+    "end": 10.53
+   },
+   {
+    "text": "Si llegamos a mil, ataja contra profesionales.",
+    "start": 10.85,
+    "end": 13.98
+   },
+   {
+    "text": "Síguenos. En la parte dos ataja.",
+    "start": 14.31,
+    "end": 16.31
+   }
+  ],
+  "bpm": 128,
+  "voice": "piper"
+ },
+ "e304": {
+  "dur": 17.93,
+  "segs": [
+   {
+    "text": "Vamos a jugar la final con una tormenta encima.",
+    "start": 0.23,
+    "end": 3.33
+   },
+   {
+    "text": "La cancha parece una alberca.",
+    "start": 3.66,
+    "end": 5.51
+   },
+   {
+    "text": "Cada like es una cubeta para sacar agua.",
+    "start": 5.83,
+    "end": 8.85
+   },
+   {
+    "text": "Comenta: ¿se suspende o se juega?",
+    "start": 9.18,
+    "end": 11.26
+   },
+   {
+    "text": "Si llegamos a mil, jugamos los noventa minutos.",
+    "start": 11.58,
+    "end": 14.57
+   },
+   {
+    "text": "Síguenos. En la parte dos empieza la final.",
+    "start": 14.9,
+    "end": 17.61
+   }
+  ],
+  "bpm": 128,
+  "voice": "piper"
+ },
+ "e305": {
+  "dur": 14.79,
+  "segs": [
+   {
+    "text": "Mi sobrino de seis años dice que hace cien dominadas.",
+    "start": 0.23,
+    "end": 3.18
+   },
+   {
+    "text": "Su récord hasta hoy es de tres.",
+    "start": 3.5,
+    "end": 5.06
+   },
+   {
+    "text": "Cada like es un día de práctica.",
+    "start": 5.39,
+    "end": 7.47
+   },
+   {
+    "text": "Comenta cuántas hace.",
+    "start": 7.8,
+    "end": 9.06
+   },
+   {
+    "text": "Si llegamos a mil, lo intenta en vivo.",
+    "start": 9.39,
+    "end": 11.9
+   },
+   {
+    "text": "Síguenos. En la parte dos lo intenta.",
+    "start": 12.22,
+    "end": 14.46
+   }
+  ],
+  "bpm": 128,
+  "voice": "piper"
+ },
+ "e306": {
+  "dur": 16.36,
+  "segs": [
+   {
+    "text": "Mi mamá me retó a un uno contra uno.",
+    "start": 0.23,
+    "end": 2.75
+   },
+   {
+    "text": "Dice que jugaba en la liga de su barrio.",
+    "start": 3.07,
+    "end": 5.24
+   },
+   {
+    "text": "Cada like es un gol para mi mamá.",
+    "start": 5.56,
+    "end": 8.22
+   },
+   {
+    "text": "Comenta quién gana.",
+    "start": 8.55,
+    "end": 9.78
+   },
+   {
+    "text": "Si llegamos a mil, juega toda la familia.",
+    "start": 10.1,
+    "end": 12.99
+   },
+   {
+    "text": "Síguenos. En la parte dos empieza el reto.",
+    "start": 13.31,
+    "end": 16.04
+   }
+  ],
+  "bpm": 128,
+  "voice": "piper"
+ },
+ "e307": {
+  "dur": 15.88,
+  "segs": [
+   {
+    "text": "Un equipo de niños de diez años contra adultos.",
+    "start": 0.23,
+    "end": 3.07
+   },
+   {
+    "text": "Los adultos pesan el triple.",
+    "start": 3.4,
+    "end": 5.11
+   },
+   {
+    "text": "Cada like es una yarda para los niños.",
+    "start": 5.44,
+    "end": 7.76
+   },
+   {
+    "text": "Comenta quién gana.",
+    "start": 8.08,
+    "end": 9.35
+   },
+   {
+    "text": "Si llegamos a mil, jugamos en un estadio.",
+    "start": 9.68,
+    "end": 12.41
+   },
+   {
+    "text": "Síguenos. En la parte dos empieza el partido.",
+    "start": 12.73,
+    "end": 15.56
+   }
+  ],
+  "bpm": 128,
+  "voice": "piper"
+ },
+ "e308": {
+  "dur": 16.31,
+  "segs": [
+   {
+    "text": "Solo puedo meter gol directo de tiro de esquina.",
+    "start": 0.23,
+    "end": 2.85
+   },
+   {
+    "text": "Si no lo logro, pierdo el partido.",
+    "start": 3.18,
+    "end": 5.31
+   },
+   {
+    "text": "Cada like es un tiro más.",
+    "start": 5.64,
+    "end": 7.73
+   },
+   {
+    "text": "Comenta en qué intento lo meto.",
+    "start": 8.06,
+    "end": 10.04
+   },
+   {
+    "text": "Si llegamos a mil, lo intento en un estadio.",
+    "start": 10.36,
+    "end": 13.18
+   },
+   {
+    "text": "Síguenos. En la parte dos tiro la esquina.",
+    "start": 13.5,
+    "end": 15.99
+   }
+  ],
+  "bpm": 128,
+  "voice": "piper"
+ },
+ "e309": {
+  "dur": 15.84,
+  "segs": [
+   {
+    "text": "Mi suegra va a arbitrar la final de mi equipo.",
+    "start": 0.23,
+    "end": 2.77
+   },
+   {
+    "text": "Y no me quiere nada.",
+    "start": 3.09,
+    "end": 4.29
+   },
+   {
+    "text": "Cada like es una tarjeta que no me saca.",
+    "start": 4.61,
+    "end": 7.52
+   },
+   {
+    "text": "Comenta: ¿me saca roja?",
+    "start": 7.84,
+    "end": 9.65
+   },
+   {
+    "text": "Si llegamos a mil, arbitra el clásico.",
+    "start": 9.97,
+    "end": 12.56
+   },
+   {
+    "text": "Síguenos. En la parte dos pita el inicio.",
+    "start": 12.89,
+    "end": 15.51
+   }
+  ],
+  "bpm": 128,
+  "voice": "piper"
+ },
+ "e310": {
+  "dur": 17.3,
+  "segs": [
+   {
+    "text": "Vamos a jugar un partido con un balón de diez kilos.",
+    "start": 0.23,
+    "end": 3.37
+   },
+   {
+    "text": "Uno normal pesa menos de medio kilo.",
+    "start": 3.69,
+    "end": 5.93
+   },
+   {
+    "text": "Cada like es una patada que damos.",
+    "start": 6.25,
+    "end": 8.74
+   },
+   {
+    "text": "Comenta: ¿alguien mete gol?",
+    "start": 9.06,
+    "end": 10.87
+   },
+   {
+    "text": "Si llegamos a mil, el balón pesa veinte.",
+    "start": 11.19,
+    "end": 13.86
+   },
+   {
+    "text": "Síguenos. En la parte dos empieza el partido.",
+    "start": 14.19,
+    "end": 16.97
+   }
+  ],
+  "bpm": 128,
+  "voice": "piper"
+ },
+ "e311": {
+  "dur": 16.66,
+  "segs": [
+   {
+    "text": "Soy derecho… y hoy solo puedo tirar con la izquierda.",
+    "start": 0.23,
+    "end": 3.42
+   },
+   {
+    "text": "Nunca he metido gol con esa pierna.",
+    "start": 3.74,
+    "end": 6.12
+   },
+   {
+    "text": "Cada like es un tiro de práctica.",
+    "start": 6.44,
+    "end": 8.63
+   },
+   {
+    "text": "Comenta: ¿al ángulo o a la tribuna?",
+    "start": 8.95,
+    "end": 11.11
+   },
+   {
+    "text": "Si llegamos a mil, lo tiro en un partido.",
+    "start": 11.44,
+    "end": 14.01
+   },
+   {
+    "text": "Síguenos. En la parte dos tiro.",
+    "start": 14.33,
+    "end": 16.33
+   }
+  ],
+  "bpm": 128,
+  "voice": "piper"
+ },
+ "e312": {
+  "dur": 16.15,
+  "segs": [
+   {
+    "text": "Mi amigo va a correr cien yardas contra once defensas.",
+    "start": 0.23,
+    "end": 3.62
+   },
+   {
+    "text": "Nadie lo ha logrado en nuestra liga.",
+    "start": 3.94,
+    "end": 5.92
+   },
+   {
+    "text": "Cada like es una yarda más.",
+    "start": 6.24,
+    "end": 8.47
+   },
+   {
+    "text": "Comenta en qué yarda lo tumban.",
+    "start": 8.8,
+    "end": 10.54
+   },
+   {
+    "text": "Si llegamos a mil, corre en un estadio.",
+    "start": 10.86,
+    "end": 13.31
+   },
+   {
+    "text": "Síguenos. En la parte dos arranca.",
+    "start": 13.63,
+    "end": 15.82
+   }
+  ],
+  "bpm": 128,
+  "voice": "piper"
+ },
+ "e313": {
+  "dur": 17.6,
+  "segs": [
+   {
+    "text": "Un equipo de once gemelos contra otro de once gemelos.",
+    "start": 0.23,
+    "end": 3.47
+   },
+   {
+    "text": "El árbitro no sabe quién es quién.",
+    "start": 3.8,
+    "end": 5.7
+   },
+   {
+    "text": "Cada like es una tarjeta al gemelo equivocado.",
+    "start": 6.03,
+    "end": 9.73
+   },
+   {
+    "text": "Comenta quién gana.",
+    "start": 10.06,
+    "end": 11.31
+   },
+   {
+    "text": "Si llegamos a mil, jugamos en un estadio.",
+    "start": 11.64,
+    "end": 14.32
+   },
+   {
+    "text": "Síguenos. En la parte dos empieza el caos.",
+    "start": 14.65,
+    "end": 17.28
+   }
+  ],
+  "bpm": 128,
+  "voice": "piper"
+ },
+ "e314": {
+  "dur": 15.93,
+  "segs": [
+   {
+    "text": "Se fue la luz en plena final.",
+    "start": 0.23,
+    "end": 1.98
+   },
+   {
+    "text": "Vamos cero a cero y quedan cinco minutos.",
+    "start": 2.31,
+    "end": 5.05
+   },
+   {
+    "text": "Cada like es una linterna en la tribuna.",
+    "start": 5.37,
+    "end": 7.8
+   },
+   {
+    "text": "Comenta: ¿se sigue jugando?",
+    "start": 8.12,
+    "end": 10.05
+   },
+   {
+    "text": "Si llegamos a mil, prendemos el estadio.",
+    "start": 10.37,
+    "end": 12.72
+   },
+   {
+    "text": "Síguenos. En la parte dos regresa la luz.",
+    "start": 13.05,
+    "end": 15.6
+   }
+  ],
+  "bpm": 128,
+  "voice": "piper"
+ },
+ "e315": {
+  "dur": 15.76,
+  "segs": [
+   {
+    "text": "El conserje del estadio va a jugar de delantero.",
+    "start": 0.23,
+    "end": 2.84
+   },
+   {
+    "text": "Dice que lleva veinte años viendo partidos.",
+    "start": 3.17,
+    "end": 5.68
+   },
+   {
+    "text": "Cada like es un minuto en la cancha.",
+    "start": 6.0,
+    "end": 8.57
+   },
+   {
+    "text": "Comenta: ¿mete gol?",
+    "start": 8.9,
+    "end": 10.39
+   },
+   {
+    "text": "Si llegamos a mil, juega la final.",
+    "start": 10.71,
+    "end": 13.06
+   },
+   {
+    "text": "Síguenos. En la parte dos debuta.",
+    "start": 13.39,
+    "end": 15.44
+   }
+  ],
+  "bpm": 128,
+  "voice": "piper"
+ },
+ "e316": {
+  "dur": 15.85,
+  "segs": [
+   {
+    "text": "Hoy solo puedo tirar los penales con la cabeza.",
+    "start": 0.23,
+    "end": 2.86
+   },
+   {
+    "text": "El portero es el mejor de la liga.",
+    "start": 3.19,
+    "end": 4.97
+   },
+   {
+    "text": "Cada like es un penal más.",
+    "start": 5.3,
+    "end": 7.52
+   },
+   {
+    "text": "Comenta cuántos meto de diez.",
+    "start": 7.84,
+    "end": 9.5
+   },
+   {
+    "text": "Si llegamos a mil, lo hago en un estadio.",
+    "start": 9.82,
+    "end": 12.5
+   },
+   {
+    "text": "Síguenos. En la parte dos empiezan los penales.",
+    "start": 12.82,
+    "end": 15.53
+   }
+  ],
+  "bpm": 128,
+  "voice": "piper"
+ },
+ "e317": {
+  "dur": 15.52,
+  "segs": [
+   {
+    "text": "Nuestro pateador se lesionó y entra mi mamá.",
+    "start": 0.23,
+    "end": 2.82
+   },
+   {
+    "text": "Falta un gol de campo para ganar.",
+    "start": 3.15,
+    "end": 5.36
+   },
+   {
+    "text": "Cada like es una yarda más cerca.",
+    "start": 5.69,
+    "end": 8.24
+   },
+   {
+    "text": "Comenta: ¿lo mete?",
+    "start": 8.56,
+    "end": 9.94
+   },
+   {
+    "text": "Si llegamos a mil, patea en un estadio.",
+    "start": 10.27,
+    "end": 12.93
+   },
+   {
+    "text": "Síguenos. En la parte dos patea.",
+    "start": 13.25,
+    "end": 15.2
+   }
+  ],
+  "bpm": 128,
+  "voice": "piper"
+ },
+ "e318": {
+  "dur": 16.94,
+  "segs": [
+   {
+    "text": "Vamos a jugar un partido con cinco balones al mismo tiempo.",
+    "start": 0.23,
+    "end": 3.98
+   },
+   {
+    "text": "Nadie sabe a cuál patear.",
+    "start": 4.31,
+    "end": 5.95
+   },
+   {
+    "text": "Cada like es un balón más.",
+    "start": 6.28,
+    "end": 8.45
+   },
+   {
+    "text": "Comenta cuántos goles hay.",
+    "start": 8.78,
+    "end": 10.36
+   },
+   {
+    "text": "Si llegamos a mil, jugamos con cien balones.",
+    "start": 10.69,
+    "end": 13.62
+   },
+   {
+    "text": "Síguenos. En la parte dos empieza el caos.",
+    "start": 13.94,
+    "end": 16.62
+   }
+  ],
+  "bpm": 128,
+  "voice": "piper"
+ },
+ "e319": {
+  "dur": 16.51,
+  "segs": [
+   {
+    "text": "Mi primo dice que nunca ha fallado un penal.",
+    "start": 0.23,
+    "end": 3.29
+   },
+   {
+    "text": "Lleva doscientos seguidos.",
+    "start": 3.61,
+    "end": 5.09
+   },
+   {
+    "text": "Cada like es un portero más difícil.",
+    "start": 5.42,
+    "end": 7.8
+   },
+   {
+    "text": "Comenta: ¿falla el doscientos uno?",
+    "start": 8.12,
+    "end": 10.77
+   },
+   {
+    "text": "Si llegamos a mil, tira contra un profesional.",
+    "start": 11.09,
+    "end": 13.88
+   },
+   {
+    "text": "Síguenos. En la parte dos tira.",
+    "start": 14.2,
+    "end": 16.19
+   }
+  ],
+  "bpm": 128,
+  "voice": "piper"
+ },
+ "e320": {
+  "dur": 19.03,
+  "segs": [
+   {
+    "text": "Mi abuelo de ochenta años dice que le mete gol a un portero profesional.",
+    "start": 0.23,
+    "end": 4.27
+   },
+   {
+    "text": "El portero no ha recibido gol en todo el año.",
+    "start": 4.59,
+    "end": 7.3
+   },
+   {
+    "text": "Cada like es un tiro más.",
+    "start": 7.62,
+    "end": 9.72
+   },
+   {
+    "text": "Comenta: ¿Le mete gol o se la atajan?",
+    "start": 10.05,
+    "end": 12.34
+   },
+   {
+    "text": "Si llegamos a mil, lo intenta en un estadio.",
+    "start": 12.67,
+    "end": 15.56
+   },
+   {
+    "text": "Síguenos. En la parte dos tira el primer penal.",
+    "start": 15.89,
+    "end": 18.7
+   }
+  ],
+  "bpm": 128,
+  "voice": "piper"
+ },
+ "e321": {
+  "dur": 19.24,
+  "segs": [
+   {
+    "text": "Mi hermanita de siete años dice que le mete gol a un portero profesional.",
+    "start": 0.23,
+    "end": 4.57
+   },
+   {
+    "text": "El portero no ha recibido gol en todo el año.",
+    "start": 4.9,
+    "end": 7.55
+   },
+   {
+    "text": "Cada like es un tiro más.",
+    "start": 7.87,
+    "end": 9.98
+   },
+   {
+    "text": "Comenta: ¿Le mete gol o se la atajan?",
+    "start": 10.31,
+    "end": 12.56
+   },
+   {
+    "text": "Si llegamos a mil, lo intenta en un estadio.",
+    "start": 12.89,
+    "end": 15.79
+   },
+   {
+    "text": "Síguenos. En la parte dos tira el primer penal.",
+    "start": 16.11,
+    "end": 18.92
+   }
+  ],
+  "bpm": 128,
+  "voice": "piper"
+ },
+ "e322": {
+  "dur": 19.02,
+  "segs": [
+   {
+    "text": "Mi tía la de los tamales dice que le mete gol a un portero profesional.",
+    "start": 0.23,
+    "end": 4.39
+   },
+   {
+    "text": "El portero no ha recibido gol en todo el año.",
+    "start": 4.71,
+    "end": 7.31
+   },
+   {
+    "text": "Cada like es un tiro más.",
+    "start": 7.63,
+    "end": 9.71
+   },
+   {
+    "text": "Comenta: ¿Le mete gol o se la atajan?",
+    "start": 10.04,
+    "end": 12.27
+   },
+   {
+    "text": "Si llegamos a mil, lo intenta en un estadio.",
+    "start": 12.59,
+    "end": 15.49
+   },
+   {
+    "text": "Síguenos. En la parte dos tira el primer penal.",
+    "start": 15.81,
+    "end": 18.69
+   }
+  ],
+  "bpm": 128,
+  "voice": "piper"
+ },
+ "e323": {
+  "dur": 18.61,
+  "segs": [
+   {
+    "text": "El chofer del camión dice que le mete gol a un portero profesional.",
+    "start": 0.23,
+    "end": 3.82
+   },
+   {
+    "text": "El portero no ha recibido gol en todo el año.",
+    "start": 4.15,
+    "end": 6.81
+   },
+   {
+    "text": "Cada like es un tiro más.",
+    "start": 7.14,
+    "end": 9.3
+   },
+   {
+    "text": "Comenta: ¿Le mete gol o se la atajan?",
+    "start": 9.62,
+    "end": 11.91
+   },
+   {
+    "text": "Si llegamos a mil, lo intenta en un estadio.",
+    "start": 12.23,
+    "end": 15.17
+   },
+   {
+    "text": "Síguenos. En la parte dos tira el primer penal.",
+    "start": 15.49,
+    "end": 18.29
+   }
+  ],
+  "bpm": 128,
+  "voice": "piper"
+ },
+ "e324": {
+  "dur": 19.01,
+  "segs": [
+   {
+    "text": "Mi maestro de matemáticas dice que le mete gol a un portero profesional.",
+    "start": 0.23,
+    "end": 4.25
+   },
+   {
+    "text": "El portero no ha recibido gol en todo el año.",
+    "start": 4.57,
+    "end": 7.22
+   },
+   {
+    "text": "Cada like es un tiro más.",
+    "start": 7.55,
+    "end": 9.7
+   },
+   {
+    "text": "Comenta: ¿Le mete gol o se la atajan?",
+    "start": 10.03,
+    "end": 12.31
+   },
+   {
+    "text": "Si llegamos a mil, lo intenta en un estadio.",
+    "start": 12.63,
+    "end": 15.56
+   },
+   {
+    "text": "Síguenos. En la parte dos tira el primer penal.",
+    "start": 15.88,
+    "end": 18.69
+   }
+  ],
+  "bpm": 128,
+  "voice": "piper"
+ },
+ "e325": {
+  "dur": 19.08,
+  "segs": [
+   {
+    "text": "El vecino que mide dos metros dice que le mete gol a un portero profesional.",
+    "start": 0.23,
+    "end": 4.41
+   },
+   {
+    "text": "El portero no ha recibido gol en todo el año.",
+    "start": 4.73,
+    "end": 7.39
+   },
+   {
+    "text": "Cada like es un tiro más.",
+    "start": 7.71,
+    "end": 9.83
+   },
+   {
+    "text": "Comenta: ¿Le mete gol o se la atajan?",
+    "start": 10.16,
+    "end": 12.4
+   },
+   {
+    "text": "Si llegamos a mil, lo intenta en un estadio.",
+    "start": 12.72,
+    "end": 15.64
+   },
+   {
+    "text": "Síguenos. En la parte dos tira el primer penal.",
+    "start": 15.96,
+    "end": 18.75
+   }
+  ],
+  "bpm": 128,
+  "voice": "piper"
+ },
+ "e326": {
+  "dur": 18.34,
+  "segs": [
+   {
+    "text": "Mi papá dice que le mete gol a un portero profesional.",
+    "start": 0.23,
+    "end": 3.53
+   },
+   {
+    "text": "El portero no ha recibido gol en todo el año.",
+    "start": 3.85,
+    "end": 6.56
+   },
+   {
+    "text": "Cada like es un tiro más.",
+    "start": 6.88,
+    "end": 9.03
+   },
+   {
+    "text": "Comenta: ¿Le mete gol o se la atajan?",
+    "start": 9.35,
+    "end": 11.67
+   },
+   {
+    "text": "Si llegamos a mil, lo intenta en un estadio.",
+    "start": 11.99,
+    "end": 14.87
+   },
+   {
+    "text": "Síguenos. En la parte dos tira el primer penal.",
+    "start": 15.19,
+    "end": 18.02
+   }
+  ],
+  "bpm": 128,
+  "voice": "piper"
+ },
+ "e327": {
+  "dur": 18.67,
+  "segs": [
+   {
+    "text": "El panadero de la esquina dice que le mete gol a un portero profesional.",
+    "start": 0.23,
+    "end": 4.15
+   },
+   {
+    "text": "El portero no ha recibido gol en todo el año.",
+    "start": 4.47,
+    "end": 7.13
+   },
+   {
+    "text": "Cada like es un tiro más.",
+    "start": 7.45,
+    "end": 9.59
+   },
+   {
+    "text": "Comenta: ¿Le mete gol o se la atajan?",
+    "start": 9.92,
+    "end": 12.21
+   },
+   {
+    "text": "Si llegamos a mil, lo intenta en un estadio.",
+    "start": 12.54,
+    "end": 15.28
+   },
+   {
+    "text": "Síguenos. En la parte dos tira el primer penal.",
+    "start": 15.6,
+    "end": 18.35
+   }
+  ],
+  "bpm": 128,
+  "voice": "piper"
+ },
+ "e328": {
+  "dur": 18.6,
+  "segs": [
+   {
+    "text": "Mi primo el gamer dice que le mete gol a un portero profesional.",
+    "start": 0.23,
+    "end": 4.02
+   },
+   {
+    "text": "El portero no ha recibido gol en todo el año.",
+    "start": 4.34,
+    "end": 6.99
+   },
+   {
+    "text": "Cada like es un tiro más.",
+    "start": 7.31,
+    "end": 9.42
+   },
+   {
+    "text": "Comenta: ¿Le mete gol o se la atajan?",
+    "start": 9.74,
+    "end": 12.0
+   },
+   {
+    "text": "Si llegamos a mil, lo intenta en un estadio.",
+    "start": 12.32,
+    "end": 15.15
+   },
+   {
+    "text": "Síguenos. En la parte dos tira el primer penal.",
+    "start": 15.47,
+    "end": 18.27
+   }
+  ],
+  "bpm": 128,
+  "voice": "piper"
+ },
+ "e329": {
+  "dur": 18.18,
+  "segs": [
+   {
+    "text": "Mi abuela dice que le mete gol a un portero profesional.",
+    "start": 0.23,
+    "end": 3.46
+   },
+   {
+    "text": "El portero no ha recibido gol en todo el año.",
+    "start": 3.79,
+    "end": 6.43
+   },
+   {
+    "text": "Cada like es un tiro más.",
+    "start": 6.75,
+    "end": 8.9
+   },
+   {
+    "text": "Comenta: ¿Le mete gol o se la atajan?",
+    "start": 9.22,
+    "end": 11.52
+   },
+   {
+    "text": "Si llegamos a mil, lo intenta en un estadio.",
+    "start": 11.84,
+    "end": 14.71
+   },
+   {
+    "text": "Síguenos. En la parte dos tira el primer penal.",
+    "start": 15.04,
+    "end": 17.86
+   }
+  ],
+  "bpm": 128,
+  "voice": "piper"
+ },
+ "e330": {
+  "dur": 17.12,
+  "segs": [
+   {
+    "text": "Mi hermanita de siete años dice que hace cincuenta dominadas sin que caiga el balón.",
+    "start": 0.23,
+    "end": 4.61
+   },
+   {
+    "text": "Su récord hasta hoy es de cuatro.",
+    "start": 4.94,
+    "end": 6.71
+   },
+   {
+    "text": "Cada like es un día de práctica.",
+    "start": 7.04,
+    "end": 9.27
+   },
+   {
+    "text": "Comenta: ¿Cuántas hace?",
+    "start": 9.59,
+    "end": 11.43
+   },
+   {
+    "text": "Si llegamos a mil, lo intenta en vivo.",
+    "start": 11.75,
+    "end": 14.25
+   },
+   {
+    "text": "Síguenos. En la parte dos lo intenta.",
+    "start": 14.57,
+    "end": 16.8
+   }
+  ],
+  "bpm": 128,
+  "voice": "piper"
+ },
+ "e331": {
+  "dur": 16.75,
+  "segs": [
+   {
+    "text": "Mi tía la de los tamales dice que hace cincuenta dominadas sin que caiga el balón.",
+    "start": 0.23,
+    "end": 4.47
+   },
+   {
+    "text": "Su récord hasta hoy es de cuatro.",
+    "start": 4.8,
+    "end": 6.56
+   },
+   {
+    "text": "Cada like es un día de práctica.",
+    "start": 6.88,
+    "end": 8.98
+   },
+   {
+    "text": "Comenta: ¿Cuántas hace?",
+    "start": 9.31,
+    "end": 11.02
+   },
+   {
+    "text": "Si llegamos a mil, lo intenta en vivo.",
+    "start": 11.34,
+    "end": 13.85
+   },
+   {
+    "text": "Síguenos. En la parte dos lo intenta.",
+    "start": 14.18,
+    "end": 16.43
+   }
+  ],
+  "bpm": 128,
+  "voice": "piper"
+ },
+ "e332": {
+  "dur": 16.67,
+  "segs": [
+   {
+    "text": "El chofer del camión dice que hace cincuenta dominadas sin que caiga el balón.",
+    "start": 0.23,
+    "end": 4.3
+   },
+   {
+    "text": "Su récord hasta hoy es de cuatro.",
+    "start": 4.62,
+    "end": 6.38
+   },
+   {
+    "text": "Cada like es un día de práctica.",
+    "start": 6.7,
+    "end": 8.82
+   },
+   {
+    "text": "Comenta: ¿Cuántas hace?",
+    "start": 9.15,
+    "end": 10.94
+   },
+   {
+    "text": "Si llegamos a mil, lo intenta en vivo.",
+    "start": 11.26,
+    "end": 13.74
+   },
+   {
+    "text": "Síguenos. En la parte dos lo intenta.",
+    "start": 14.06,
+    "end": 16.34
+   }
+  ],
+  "bpm": 128,
+  "voice": "piper"
+ },
+ "e333": {
+  "dur": 17.0,
+  "segs": [
+   {
+    "text": "Mi maestro de matemáticas dice que hace cincuenta dominadas sin que caiga el balón.",
+    "start": 0.23,
+    "end": 4.56
+   },
+   {
+    "text": "Su récord hasta hoy es de cuatro.",
+    "start": 4.89,
+    "end": 6.61
+   },
+   {
+    "text": "Cada like es un día de práctica.",
+    "start": 6.94,
+    "end": 9.1
+   },
+   {
+    "text": "Comenta: ¿Cuántas hace?",
+    "start": 9.43,
+    "end": 11.24
+   },
+   {
+    "text": "Si llegamos a mil, lo intenta en vivo.",
+    "start": 11.56,
+    "end": 14.11
+   },
+   {
+    "text": "Síguenos. En la parte dos lo intenta.",
+    "start": 14.44,
+    "end": 16.68
+   }
+  ],
+  "bpm": 128,
+  "voice": "piper"
+ },
+ "e334": {
+  "dur": 17.12,
+  "segs": [
+   {
+    "text": "El vecino que mide dos metros dice que hace cincuenta dominadas sin que caiga el balón.",
+    "start": 0.23,
+    "end": 4.73
+   },
+   {
+    "text": "Su récord hasta hoy es de cuatro.",
+    "start": 5.06,
+    "end": 6.73
+   },
+   {
+    "text": "Cada like es un día de práctica.",
+    "start": 7.06,
+    "end": 9.21
+   },
+   {
+    "text": "Comenta: ¿Cuántas hace?",
+    "start": 9.54,
+    "end": 11.3
+   },
+   {
+    "text": "Si llegamos a mil, lo intenta en vivo.",
+    "start": 11.62,
+    "end": 14.19
+   },
+   {
+    "text": "Síguenos. En la parte dos lo intenta.",
+    "start": 14.51,
+    "end": 16.8
+   }
+  ],
+  "bpm": 128,
+  "voice": "piper"
+ },
+ "e335": {
+  "dur": 15.87,
+  "segs": [
+   {
+    "text": "Mi papá dice que hace cincuenta dominadas sin que caiga el balón.",
+    "start": 0.23,
+    "end": 3.56
+   },
+   {
+    "text": "Su récord hasta hoy es de cuatro.",
+    "start": 3.89,
+    "end": 5.65
+   },
+   {
+    "text": "Cada like es un día de práctica.",
+    "start": 5.97,
+    "end": 8.06
+   },
+   {
+    "text": "Comenta: ¿Cuántas hace?",
+    "start": 8.38,
+    "end": 10.16
+   },
+   {
+    "text": "Si llegamos a mil, lo intenta en vivo.",
+    "start": 10.48,
+    "end": 13.0
+   },
+   {
+    "text": "Síguenos. En la parte dos lo intenta.",
+    "start": 13.32,
+    "end": 15.55
+   }
+  ],
+  "bpm": 128,
+  "voice": "piper"
+ },
+ "e336": {
+  "dur": 16.66,
+  "segs": [
+   {
+    "text": "El panadero de la esquina dice que hace cincuenta dominadas sin que caiga el balón.",
+    "start": 0.23,
+    "end": 4.36
+   },
+   {
+    "text": "Su récord hasta hoy es de cuatro.",
+    "start": 4.69,
+    "end": 6.44
+   },
+   {
+    "text": "Cada like es un día de práctica.",
+    "start": 6.77,
+    "end": 8.92
+   },
+   {
+    "text": "Comenta: ¿Cuántas hace?",
+    "start": 9.24,
+    "end": 11.04
+   },
+   {
+    "text": "Si llegamos a mil, lo intenta en vivo.",
+    "start": 11.36,
+    "end": 13.86
+   },
+   {
+    "text": "Síguenos. En la parte dos lo intenta.",
+    "start": 14.19,
+    "end": 16.33
+   }
+  ],
+  "bpm": 128,
+  "voice": "piper"
+ },
+ "e337": {
+  "dur": 16.37,
+  "segs": [
+   {
+    "text": "Mi primo el gamer dice que hace cincuenta dominadas sin que caiga el balón.",
+    "start": 0.23,
+    "end": 3.94
+   },
+   {
+    "text": "Su récord hasta hoy es de cuatro.",
+    "start": 4.26,
+    "end": 5.98
+   },
+   {
+    "text": "Cada like es un día de práctica.",
+    "start": 6.31,
+    "end": 8.44
+   },
+   {
+    "text": "Comenta: ¿Cuántas hace?",
+    "start": 8.76,
+    "end": 10.57
+   },
+   {
+    "text": "Si llegamos a mil, lo intenta en vivo.",
+    "start": 10.9,
+    "end": 13.46
+   },
+   {
+    "text": "Síguenos. En la parte dos lo intenta.",
+    "start": 13.79,
+    "end": 16.05
+   }
+  ],
+  "bpm": 128,
+  "voice": "piper"
+ },
+ "e338": {
+  "dur": 16.05,
+  "segs": [
+   {
+    "text": "Mi abuela dice que hace cincuenta dominadas sin que caiga el balón.",
+    "start": 0.23,
+    "end": 3.68
+   },
+   {
+    "text": "Su récord hasta hoy es de cuatro.",
+    "start": 4.0,
+    "end": 5.74
+   },
+   {
+    "text": "Cada like es un día de práctica.",
+    "start": 6.06,
+    "end": 8.17
+   },
+   {
+    "text": "Comenta: ¿Cuántas hace?",
+    "start": 8.49,
+    "end": 10.3
+   },
+   {
+    "text": "Si llegamos a mil, lo intenta en vivo.",
+    "start": 10.62,
+    "end": 13.18
+   },
+   {
+    "text": "Síguenos. En la parte dos lo intenta.",
+    "start": 13.5,
+    "end": 15.73
+   }
+  ],
+  "bpm": 128,
+  "voice": "piper"
+ },
+ "e339": {
+  "dur": 17.08,
+  "segs": [
+   {
+    "text": "Mi abuelo de ochenta años dice que hace cincuenta dominadas sin que caiga el balón.",
+    "start": 0.23,
+    "end": 4.63
+   },
+   {
+    "text": "Su récord hasta hoy es de cuatro.",
+    "start": 4.95,
+    "end": 6.73
+   },
+   {
+    "text": "Cada like es un día de práctica.",
+    "start": 7.06,
+    "end": 9.26
+   },
+   {
+    "text": "Comenta: ¿Cuántas hace?",
+    "start": 9.58,
+    "end": 11.4
+   },
+   {
+    "text": "Si llegamos a mil, lo intenta en vivo.",
+    "start": 11.72,
+    "end": 14.23
+   },
+   {
+    "text": "Síguenos. En la parte dos lo intenta.",
+    "start": 14.56,
+    "end": 16.76
+   }
+  ],
+  "bpm": 128,
+  "voice": "piper"
+ },
+ "e340": {
+  "dur": 17.04,
+  "segs": [
+   {
+    "text": "Mi tía la de los tamales dice que mete gol de media cancha.",
+    "start": 0.23,
+    "end": 3.5
+   },
+   {
+    "text": "Son cincuenta metros hasta la portería.",
+    "start": 3.82,
+    "end": 6.0
+   },
+   {
+    "text": "Cada like es un intento más.",
+    "start": 6.32,
+    "end": 8.14
+   },
+   {
+    "text": "Comenta: ¿En qué intento lo mete?",
+    "start": 8.46,
+    "end": 10.73
+   },
+   {
+    "text": "Si llegamos a mil, lo intenta en un partido.",
+    "start": 11.06,
+    "end": 14.41
+   },
+   {
+    "text": "Síguenos. En la parte dos tira.",
+    "start": 14.73,
+    "end": 16.71
+   }
+  ],
+  "bpm": 128,
+  "voice": "piper"
+ },
+ "e341": {
+  "dur": 16.39,
+  "segs": [
+   {
+    "text": "El chofer del camión dice que mete gol de media cancha.",
+    "start": 0.23,
+    "end": 3.2
+   },
+   {
+    "text": "Son cincuenta metros hasta la portería.",
+    "start": 3.53,
+    "end": 5.68
+   },
+   {
+    "text": "Cada like es un intento más.",
+    "start": 6.0,
+    "end": 7.78
+   },
+   {
+    "text": "Comenta: ¿En qué intento lo mete?",
+    "start": 8.1,
+    "end": 10.27
+   },
+   {
+    "text": "Si llegamos a mil, lo intenta en un partido.",
+    "start": 10.59,
+    "end": 13.8
+   },
+   {
+    "text": "Síguenos. En la parte dos tira.",
+    "start": 14.12,
+    "end": 16.07
+   }
+  ],
+  "bpm": 128,
+  "voice": "piper"
+ },
+ "e342": {
+  "dur": 16.9,
+  "segs": [
+   {
+    "text": "Mi maestro de matemáticas dice que mete gol de media cancha.",
+    "start": 0.23,
+    "end": 3.54
+   },
+   {
+    "text": "Son cincuenta metros hasta la portería.",
+    "start": 3.86,
+    "end": 5.95
+   },
+   {
+    "text": "Cada like es un intento más.",
+    "start": 6.28,
+    "end": 8.08
+   },
+   {
+    "text": "Comenta: ¿En qué intento lo mete?",
+    "start": 8.41,
+    "end": 10.73
+   },
+   {
+    "text": "Si llegamos a mil, lo intenta en un partido.",
+    "start": 11.06,
+    "end": 14.31
+   },
+   {
+    "text": "Síguenos. En la parte dos tira.",
+    "start": 14.64,
+    "end": 16.57
+   }
+  ],
+  "bpm": 128,
+  "voice": "piper"
+ },
+ "e343": {
+  "dur": 16.95,
+  "segs": [
+   {
+    "text": "El vecino que mide dos metros dice que mete gol de media cancha.",
+    "start": 0.23,
+    "end": 3.74
+   },
+   {
+    "text": "Son cincuenta metros hasta la portería.",
+    "start": 4.06,
+    "end": 6.22
+   },
+   {
+    "text": "Cada like es un intento más.",
+    "start": 6.55,
+    "end": 8.35
+   },
+   {
+    "text": "Comenta: ¿En qué intento lo mete?",
+    "start": 8.68,
+    "end": 10.79
+   },
+   {
+    "text": "Si llegamos a mil, lo intenta en un partido.",
+    "start": 11.11,
+    "end": 14.35
+   },
+   {
+    "text": "Síguenos. En la parte dos tira.",
+    "start": 14.68,
+    "end": 16.62
+   }
+  ],
+  "bpm": 128,
+  "voice": "piper"
+ },
+ "e344": {
+  "dur": 15.84,
+  "segs": [
+   {
+    "text": "Mi papá dice que mete gol de media cancha.",
+    "start": 0.23,
+    "end": 2.56
+   },
+   {
+    "text": "Son cincuenta metros hasta la portería.",
+    "start": 2.88,
+    "end": 4.96
+   },
+   {
+    "text": "Cada like es un intento más.",
+    "start": 5.29,
+    "end": 7.12
+   },
+   {
+    "text": "Comenta: ¿En qué intento lo mete?",
+    "start": 7.44,
+    "end": 9.63
+   },
+   {
+    "text": "Si llegamos a mil, lo intenta en un partido.",
+    "start": 9.95,
+    "end": 13.21
+   },
+   {
+    "text": "Síguenos. En la parte dos tira.",
+    "start": 13.54,
+    "end": 15.52
+   }
+  ],
+  "bpm": 128,
+  "voice": "piper"
+ },
+ "e345": {
+  "dur": 16.67,
+  "segs": [
+   {
+    "text": "El panadero de la esquina dice que mete gol de media cancha.",
+    "start": 0.23,
+    "end": 3.43
+   },
+   {
+    "text": "Son cincuenta metros hasta la portería.",
+    "start": 3.75,
+    "end": 5.93
+   },
+   {
+    "text": "Cada like es un intento más.",
+    "start": 6.25,
+    "end": 8.06
+   },
+   {
+    "text": "Comenta: ¿En qué intento lo mete?",
+    "start": 8.38,
+    "end": 10.53
+   },
+   {
+    "text": "Si llegamos a mil, lo intenta en un partido.",
+    "start": 10.85,
+    "end": 14.07
+   },
+   {
+    "text": "Síguenos. En la parte dos tira.",
+    "start": 14.4,
+    "end": 16.35
+   }
+  ],
+  "bpm": 128,
+  "voice": "piper"
+ },
+ "e346": {
+  "dur": 16.49,
+  "segs": [
+   {
+    "text": "Mi primo el gamer dice que mete gol de media cancha.",
+    "start": 0.23,
+    "end": 3.25
+   },
+   {
+    "text": "Son cincuenta metros hasta la portería.",
+    "start": 3.57,
+    "end": 5.73
+   },
+   {
+    "text": "Cada like es un intento más.",
+    "start": 6.06,
+    "end": 7.83
+   },
+   {
+    "text": "Comenta: ¿En qué intento lo mete?",
+    "start": 8.16,
+    "end": 10.26
+   },
+   {
+    "text": "Si llegamos a mil, lo intenta en un partido.",
+    "start": 10.58,
+    "end": 13.82
+   },
+   {
+    "text": "Síguenos. En la parte dos tira.",
+    "start": 14.15,
+    "end": 16.17
+   }
+  ],
+  "bpm": 128,
+  "voice": "piper"
+ },
+ "e347": {
+  "dur": 15.87,
+  "segs": [
+   {
+    "text": "Mi abuela dice que mete gol de media cancha.",
+    "start": 0.23,
+    "end": 2.65
+   },
+   {
+    "text": "Son cincuenta metros hasta la portería.",
+    "start": 2.97,
+    "end": 5.14
+   },
+   {
+    "text": "Cada like es un intento más.",
+    "start": 5.46,
+    "end": 7.28
+   },
+   {
+    "text": "Comenta: ¿En qué intento lo mete?",
+    "start": 7.6,
+    "end": 9.72
+   },
+   {
+    "text": "Si llegamos a mil, lo intenta en un partido.",
+    "start": 10.05,
+    "end": 13.26
+   },
+   {
+    "text": "Síguenos. En la parte dos tira.",
+    "start": 13.58,
+    "end": 15.54
+   }
+  ],
+  "bpm": 128,
+  "voice": "piper"
+ },
+ "e348": {
+  "dur": 16.97,
+  "segs": [
+   {
+    "text": "Mi abuelo de ochenta años dice que mete gol de media cancha.",
+    "start": 0.23,
+    "end": 3.73
+   },
+   {
+    "text": "Son cincuenta metros hasta la portería.",
+    "start": 4.06,
+    "end": 6.19
+   },
+   {
+    "text": "Cada like es un intento más.",
+    "start": 6.51,
+    "end": 8.32
+   },
+   {
+    "text": "Comenta: ¿En qué intento lo mete?",
+    "start": 8.65,
+    "end": 10.92
+   },
+   {
+    "text": "Si llegamos a mil, lo intenta en un partido.",
+    "start": 11.24,
+    "end": 14.42
+   },
+   {
+    "text": "Síguenos. En la parte dos tira.",
+    "start": 14.74,
+    "end": 16.64
+   }
+  ],
+  "bpm": 128,
+  "voice": "piper"
+ },
+ "e349": {
+  "dur": 17.08,
+  "segs": [
+   {
+    "text": "Mi hermanita de siete años dice que mete gol de media cancha.",
+    "start": 0.23,
+    "end": 3.69
+   },
+   {
+    "text": "Son cincuenta metros hasta la portería.",
+    "start": 4.02,
+    "end": 6.19
+   },
+   {
+    "text": "Cada like es un intento más.",
+    "start": 6.51,
+    "end": 8.31
+   },
+   {
+    "text": "Comenta: ¿En qué intento lo mete?",
+    "start": 8.63,
+    "end": 10.81
+   },
+   {
+    "text": "Si llegamos a mil, lo intenta en un partido.",
+    "start": 11.14,
+    "end": 14.37
+   },
+   {
+    "text": "Síguenos. En la parte dos tira.",
+    "start": 14.69,
+    "end": 16.76
+   }
+  ],
+  "bpm": 128,
+  "voice": "piper"
  }
 }

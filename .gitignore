@@ -32,3 +32,4 @@ videos/motor/voz/
 videos/motor/out/
 videos/motor/audio/*.wav
 videos/motor/log_*.txt
+videos/motor/audio/
