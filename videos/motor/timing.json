@@ -6657,5 +6657,412 @@
   ],
   "bpm": 128,
   "voice": "piper"
+ },
+ "e350": {
+  "dur": 17.94,
+  "segs": [
+   {
+    "text": "El chofer del camión dice que corre más rápido que el delantero del equipo.",
+    "start": 0.23,
+    "end": 4.29
+   },
+   {
+    "text": "El delantero corre cien metros en once segundos.",
+    "start": 4.61,
+    "end": 7.18
+   },
+   {
+    "text": "Cada like es un metro de ventaja.",
+    "start": 7.5,
+    "end": 9.97
+   },
+   {
+    "text": "Comenta: ¿Quién gana la carrera?",
+    "start": 10.3,
+    "end": 12.42
+   },
+   {
+    "text": "Si llegamos a mil, corren en una pista.",
+    "start": 12.74,
+    "end": 15.22
+   },
+   {
+    "text": "Síguenos. En la parte dos corren.",
+    "start": 15.55,
+    "end": 17.61
+   }
+  ],
+  "bpm": 128,
+  "voice": "piper"
+ },
+ "e351": {
+  "dur": 18.28,
+  "segs": [
+   {
+    "text": "Mi maestro de matemáticas dice que corre más rápido que el delantero del equipo.",
+    "start": 0.23,
+    "end": 4.59
+   },
+   {
+    "text": "El delantero corre cien metros en once segundos.",
+    "start": 4.92,
+    "end": 7.5
+   },
+   {
+    "text": "Cada like es un metro de ventaja.",
+    "start": 7.82,
+    "end": 10.36
+   },
+   {
+    "text": "Comenta: ¿Quién gana la carrera?",
+    "start": 10.69,
+    "end": 12.77
+   },
+   {
+    "text": "Si llegamos a mil, corren en una pista.",
+    "start": 13.09,
+    "end": 15.57
+   },
+   {
+    "text": "Síguenos. En la parte dos corren.",
+    "start": 15.9,
+    "end": 17.95
+   }
+  ],
+  "bpm": 128,
+  "voice": "piper"
+ },
+ "e352": {
+  "dur": 18.8,
+  "segs": [
+   {
+    "text": "El vecino que mide dos metros dice que corre más rápido que el delantero del equipo.",
+    "start": 0.23,
+    "end": 5.15
+   },
+   {
+    "text": "El delantero corre cien metros en once segundos.",
+    "start": 5.47,
+    "end": 8.13
+   },
+   {
+    "text": "Cada like es un metro de ventaja.",
+    "start": 8.45,
+    "end": 10.95
+   },
+   {
+    "text": "Comenta: ¿Quién gana la carrera?",
+    "start": 11.28,
+    "end": 13.36
+   },
+   {
+    "text": "Si llegamos a mil, corren en una pista.",
+    "start": 13.69,
+    "end": 16.11
+   },
+   {
+    "text": "Síguenos. En la parte dos corren.",
+    "start": 16.44,
+    "end": 18.48
+   }
+  ],
+  "bpm": 128,
+  "voice": "piper"
+ },
+ "e353": {
+  "dur": 17.25,
+  "segs": [
+   {
+    "text": "Mi papá dice que corre más rápido que el delantero del equipo.",
+    "start": 0.23,
+    "end": 3.6
+   },
+   {
+    "text": "El delantero corre cien metros en once segundos.",
+    "start": 3.93,
+    "end": 6.53
+   },
+   {
+    "text": "Cada like es un metro de ventaja.",
+    "start": 6.85,
+    "end": 9.31
+   },
+   {
+    "text": "Comenta: ¿Quién gana la carrera?",
+    "start": 9.64,
+    "end": 11.7
+   },
+   {
+    "text": "Si llegamos a mil, corren en una pista.",
+    "start": 12.03,
+    "end": 14.53
+   },
+   {
+    "text": "Síguenos. En la parte dos corren.",
+    "start": 14.85,
+    "end": 16.93
+   }
+  ],
+  "bpm": 128,
+  "voice": "piper"
+ },
+ "e354": {
+  "dur": 18.2,
+  "segs": [
+   {
+    "text": "El panadero de la esquina dice que corre más rápido que el delantero del equipo.",
+    "start": 0.23,
+    "end": 4.62
+   },
+   {
+    "text": "El delantero corre cien metros en once segundos.",
+    "start": 4.94,
+    "end": 7.57
+   },
+   {
+    "text": "Cada like es un metro de ventaja.",
+    "start": 7.9,
+    "end": 10.34
+   },
+   {
+    "text": "Comenta: ¿Quién gana la carrera?",
+    "start": 10.67,
+    "end": 12.82
+   },
+   {
+    "text": "Si llegamos a mil, corren en una pista.",
+    "start": 13.15,
+    "end": 15.52
+   },
+   {
+    "text": "Síguenos. En la parte dos corren.",
+    "start": 15.84,
+    "end": 17.87
+   }
+  ],
+  "bpm": 128,
+  "voice": "piper"
+ },
+ "e355": {
+  "dur": 18.04,
+  "segs": [
+   {
+    "text": "Mi primo el gamer dice que corre más rápido que el delantero del equipo.",
+    "start": 0.23,
+    "end": 4.33
+   },
+   {
+    "text": "El delantero corre cien metros en once segundos.",
+    "start": 4.66,
+    "end": 7.33
+   },
+   {
+    "text": "Cada like es un metro de ventaja.",
+    "start": 7.66,
+    "end": 10.14
+   },
+   {
+    "text": "Comenta: ¿Quién gana la carrera?",
+    "start": 10.46,
+    "end": 12.56
+   },
+   {
+    "text": "Si llegamos a mil, corren en una pista.",
+    "start": 12.89,
+    "end": 15.31
+   },
+   {
+    "text": "Síguenos. En la parte dos corren.",
+    "start": 15.63,
+    "end": 17.72
+   }
+  ],
+  "bpm": 128,
+  "voice": "piper"
+ },
+ "e356": {
+  "dur": 17.24,
+  "segs": [
+   {
+    "text": "Mi abuela dice que corre más rápido que el delantero del equipo.",
+    "start": 0.23,
+    "end": 3.73
+   },
+   {
+    "text": "El delantero corre cien metros en once segundos.",
+    "start": 4.06,
+    "end": 6.65
+   },
+   {
+    "text": "Cada like es un metro de ventaja.",
+    "start": 6.97,
+    "end": 9.42
+   },
+   {
+    "text": "Comenta: ¿Quién gana la carrera?",
+    "start": 9.74,
+    "end": 11.79
+   },
+   {
+    "text": "Si llegamos a mil, corren en una pista.",
+    "start": 12.11,
+    "end": 14.56
+   },
+   {
+    "text": "Síguenos. En la parte dos corren.",
+    "start": 14.88,
+    "end": 16.92
+   }
+  ],
+  "bpm": 128,
+  "voice": "piper"
+ },
+ "e357": {
+  "dur": 18.32,
+  "segs": [
+   {
+    "text": "Mi abuelo de ochenta años dice que corre más rápido que el delantero del equipo.",
+    "start": 0.23,
+    "end": 4.84
+   },
+   {
+    "text": "El delantero corre cien metros en once segundos.",
+    "start": 5.17,
+    "end": 7.69
+   },
+   {
+    "text": "Cada like es un metro de ventaja.",
+    "start": 8.02,
+    "end": 10.52
+   },
+   {
+    "text": "Comenta: ¿Quién gana la carrera?",
+    "start": 10.84,
+    "end": 12.96
+   },
+   {
+    "text": "Si llegamos a mil, corren en una pista.",
+    "start": 13.29,
+    "end": 15.66
+   },
+   {
+    "text": "Síguenos. En la parte dos corren.",
+    "start": 15.98,
+    "end": 18.0
+   }
+  ],
+  "bpm": 128,
+  "voice": "piper"
+ },
+ "e358": {
+  "dur": 18.48,
+  "segs": [
+   {
+    "text": "Mi hermanita de siete años dice que corre más rápido que el delantero del equipo.",
+    "start": 0.23,
+    "end": 4.81
+   },
+   {
+    "text": "El delantero corre cien metros en once segundos.",
+    "start": 5.14,
+    "end": 7.75
+   },
+   {
+    "text": "Cada like es un metro de ventaja.",
+    "start": 8.07,
+    "end": 10.55
+   },
+   {
+    "text": "Comenta: ¿Quién gana la carrera?",
+    "start": 10.87,
+    "end": 12.94
+   },
+   {
+    "text": "Si llegamos a mil, corren en una pista.",
+    "start": 13.27,
+    "end": 15.77
+   },
+   {
+    "text": "Síguenos. En la parte dos corren.",
+    "start": 16.09,
+    "end": 18.15
+   }
+  ],
+  "bpm": 128,
+  "voice": "piper"
+ },
+ "e359": {
+  "dur": 18.76,
+  "segs": [
+   {
+    "text": "Mi tía la de los tamales dice que corre más rápido que el delantero del equipo.",
+    "start": 0.23,
+    "end": 5.06
+   },
+   {
+    "text": "El delantero corre cien metros en once segundos.",
+    "start": 5.39,
+    "end": 8.06
+   },
+   {
+    "text": "Cada like es un metro de ventaja.",
+    "start": 8.38,
+    "end": 10.91
+   },
+   {
+    "text": "Comenta: ¿Quién gana la carrera?",
+    "start": 11.23,
+    "end": 13.34
+   },
+   {
+    "text": "Si llegamos a mil, corren en una pista.",
+    "start": 13.67,
+    "end": 16.1
+   },
+   {
+    "text": "Síguenos. En la parte dos corren.",
+    "start": 16.43,
+    "end": 18.44
+   }
+  ],
+  "bpm": 128,
+  "voice": "piper"
+ },
+ "e360": {
+  "dur": 17.48,
+  "segs": [
+   {
+    "text": "Mi maestro de matemáticas dice que ataja diez penales seguidos.",
+    "start": 0.23,
+    "end": 3.63
+   },
+   {
+    "text": "Nunca ha jugado de portero.",
+    "start": 3.95,
+    "end": 5.88
+   },
+   {
+    "text": "Cada like es un penal más.",
+    "start": 6.2,
+    "end": 8.39
+   },
+   {
+    "text": "Comenta: ¿Cuántos ataja de diez?",
+    "start": 8.71,
+    "end": 10.86
+   },
+   {
+    "text": "Si llegamos a mil, ataja contra profesionales.",
+    "start": 11.19,
+    "end": 14.23
+   },
+   {
+    "text": "Síguenos. En la parte dos ataja el primero.",
+    "start": 14.56,
+    "end": 17.16
+   }
+  ],
+  "bpm": 128,
+  "voice": "piper"
  }
 }
