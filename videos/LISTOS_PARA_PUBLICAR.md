@@ -180,5 +180,8 @@ Meta: 120. Fábrica: `videos/motor/p1new.sh <ids>` (voz Piper es_MX, render 3D, 
 | 171 | e460 | ¿Mi novia pase de 60 yardas? | dc169365-1ba5-4d35-addc-c5159e360fae |
 | 172 | e461 | ¿El conserje pase de 60 yardas? | 3f00db37-5a39-4bbf-9b01-c160089c0e31 |
 | 173 | e462 | ¿Mi hermano flojo pase de 60 yardas? | da7e3778-a0ca-495f-aed1-cd278ff8157f |
+| 174 | e463 | ¿El doctor pase de 60 yardas? | 6ec20097-3950-4a37-abbf-4ccde0ee27db |
+| 175 | e464 | ¿Mi mamá pase de 60 yardas? | d428cf42-df17-4e01-b88b-6ff4e470e916 |
+| 176 | e465 | ¿Mi bisabuelo pase de 60 yardas? | 57ef1e7e-d94b-4a4c-bd53-c1bbc5fb231f |
 
 > Video de prueba vidIQ IA (aprobado, 104 créditos): "El penal del abuelo" → videos/vidiq_ai/abuelo_penal.mp4 · https://assets.vidiq.com/compositions/ee22fcc7-43b9-4d5e-a9d1-61d66ed34a23/k16r93afbsmk3oy26kp7nk48.mp4
