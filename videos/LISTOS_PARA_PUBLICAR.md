@@ -156,5 +156,8 @@ Meta: 120. Fábrica: `videos/motor/p1new.sh <ids>` (voz Piper es_MX, render 3D, 
 | 147 | e436 | ¿El doctor gol de media cancha? | 4a6f36b4-2383-4c77-8b33-e83f311556b4 |
 | 148 | e437 | ¿Mi mamá gol de media cancha? | 83e9fd74-296e-4e7e-a05e-d77cfce7f377 |
 | 149 | e438 | ¿Mi bisabuelo gol de media cancha? | faa03a86-f76d-49b0-9912-1979d844f8a9 |
+| 150 | e439 | ¿Mi sobrino gol de media cancha? | b076f7fd-c1b9-479b-8b52-fa7a23518c1c |
+| 151 | e440 | ¿El elotero vs el más rápido? | 3f14846f-d6fa-424c-afe1-73272ca4242c |
+| 152 | e441 | ¿El padre vs el más rápido? | 8fbdf3ca-61ed-4794-a703-8090c2e06041 |
 
 > Video de prueba vidIQ IA (aprobado, 104 créditos): "El penal del abuelo" → videos/vidiq_ai/abuelo_penal.mp4 · https://assets.vidiq.com/compositions/ee22fcc7-43b9-4d5e-a9d1-61d66ed34a23/k16r93afbsmk3oy26kp7nk48.mp4
