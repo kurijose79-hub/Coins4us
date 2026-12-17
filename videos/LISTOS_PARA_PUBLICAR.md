@@ -159,5 +159,8 @@ Meta: 120. Fábrica: `videos/motor/p1new.sh <ids>` (voz Piper es_MX, render 3D, 
 | 150 | e439 | ¿Mi sobrino gol de media cancha? | b076f7fd-c1b9-479b-8b52-fa7a23518c1c |
 | 151 | e440 | ¿El elotero vs el más rápido? | 3f14846f-d6fa-424c-afe1-73272ca4242c |
 | 152 | e441 | ¿El padre vs el más rápido? | 8fbdf3ca-61ed-4794-a703-8090c2e06041 |
+| 153 | e442 | ¿Mi novia vs el más rápido? | 70321955-cb83-403f-8f93-d3a96f86ef0f |
+| 154 | e443 | ¿El conserje vs el más rápido? | 3e1c9edd-1ef5-4c6b-9e18-6071eb83a905 |
+| 155 | e444 | ¿Mi hermano flojo vs el más rápido? | 5a9c3a97-5013-4039-871e-43f2ece24d55 |
 
 > Video de prueba vidIQ IA (aprobado, 104 créditos): "El penal del abuelo" → videos/vidiq_ai/abuelo_penal.mp4 · https://assets.vidiq.com/compositions/ee22fcc7-43b9-4d5e-a9d1-61d66ed34a23/k16r93afbsmk3oy26kp7nk48.mp4
