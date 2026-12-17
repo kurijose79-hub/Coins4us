@@ -207,5 +207,8 @@ Meta: 120. Fábrica: `videos/motor/p1new.sh <ids>` (voz Piper es_MX, render 3D, 
 | 198 | e487 | ¿El padre tiro libre al ángulo? | 844adb6f-3179-4010-9367-2a1fe52fc2b9 |
 | 199 | e488 | ¿Mi novia tiro libre al ángulo? | d24155f4-d5e9-42ed-bbd6-ea165a4c295c |
 | 200 | e489 | ¿El conserje tiro libre al ángulo? | 0764196a-98be-4015-84e9-d0c300e848da |
+| 201 | e490 | ¿El doctor 90 minutos sin parar? | 6a9e2d87-e04c-4b57-970e-26b8606bd3fa |
+| 202 | e491 | ¿Mi mamá 90 minutos sin parar? | 9e703769-2878-45d9-866a-14333b50869f |
+| 203 | e492 | ¿Mi bisabuelo 90 minutos sin parar? | d17d4dad-d312-4910-8960-833264025075 |
 
 > Video de prueba vidIQ IA (aprobado, 104 créditos): "El penal del abuelo" → videos/vidiq_ai/abuelo_penal.mp4 · https://assets.vidiq.com/compositions/ee22fcc7-43b9-4d5e-a9d1-61d66ed34a23/k16r93afbsmk3oy26kp7nk48.mp4
