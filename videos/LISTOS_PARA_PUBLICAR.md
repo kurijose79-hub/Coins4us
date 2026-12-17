@@ -147,5 +147,8 @@ Meta: 120. Fábrica: `videos/motor/p1new.sh <ids>` (voz Piper es_MX, render 3D, 
 | 138 | e427 | ¿El doctor 50 dominadas? | b366d792-4c89-4110-9eb3-3c7eb1f66356 |
 | 139 | e428 | ¿Mi mamá 50 dominadas? | 4636f56b-e10d-475c-8947-460dbe241597 |
 | 140 | e429 | ¿Mi bisabuelo 50 dominadas? | 6efc0afe-a61a-4553-a50e-61a9b8a3f414 |
+| 141 | e430 | ¿Mi suegra gol de media cancha? | 318feb0e-fa6d-4b21-b48a-fb2fb18978b7 |
+| 142 | e431 | ¿El elotero gol de media cancha? | cda0f27a-07f9-42ff-857a-45a9a5d0e562 |
+| 143 | e432 | ¿El padre gol de media cancha? | b5efae33-2f77-4a80-8d1f-b37d88d403fb |
 
 > Video de prueba vidIQ IA (aprobado, 104 créditos): "El penal del abuelo" → videos/vidiq_ai/abuelo_penal.mp4 · https://assets.vidiq.com/compositions/ee22fcc7-43b9-4d5e-a9d1-61d66ed34a23/k16r93afbsmk3oy26kp7nk48.mp4
