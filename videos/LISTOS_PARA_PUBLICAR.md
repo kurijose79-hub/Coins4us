@@ -201,5 +201,8 @@ Meta: 120. Fábrica: `videos/motor/p1new.sh <ids>` (voz Piper es_MX, render 3D, 
 | 192 | e481 | ¿El doctor tiro libre al ángulo? | e9953e2f-e354-4571-a197-d6bf6f87dadf |
 | 193 | e482 | ¿Mi mamá tiro libre al ángulo? | 29d96b00-d443-4764-b741-afb8dd4f84a2 |
 | 194 | e483 | ¿Mi bisabuelo tiro libre al ángulo? | 8a921a32-a0ba-4a10-886b-bb5621cc50a6 |
+| 195 | e484 | ¿Mi sobrino tiro libre al ángulo? | 8e605e47-02d6-45ef-a028-75a6c627f6e9 |
+| 196 | e485 | ¿Mi suegra tiro libre al ángulo? | cbdfee0d-537d-41c3-92a1-a7ae80812b49 |
+| 197 | e486 | ¿El elotero tiro libre al ángulo? | f9e442ac-856b-4eb9-9a72-1d9cc4639ffd |
 
 > Video de prueba vidIQ IA (aprobado, 104 créditos): "El penal del abuelo" → videos/vidiq_ai/abuelo_penal.mp4 · https://assets.vidiq.com/compositions/ee22fcc7-43b9-4d5e-a9d1-61d66ed34a23/k16r93afbsmk3oy26kp7nk48.mp4
