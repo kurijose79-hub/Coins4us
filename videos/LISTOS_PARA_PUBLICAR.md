@@ -246,5 +246,8 @@ Meta: 120. Fábrica: `videos/motor/p1new.sh <ids>` (voz Piper es_MX, render 3D, 
 | 237 | e526 | ¿Mi hermano flojo 11 caños? | 216ccd58-50ce-4f2e-a5b1-dc37e58e0de7 |
 | 238 | e527 | ¿El doctor 11 caños? | f976b221-458b-4d02-bc38-1bac37e8728a |
 | 239 | e528 | ¿Mi mamá 11 caños? | 557d830f-6e26-457f-895d-013d27be5490 |
+| 240 | e529 | ¿Mi bisabuelo 11 caños? | 5e06de88-e935-4f11-ae3b-02c6b50762d6 |
+| 241 | e530 | ¿Mi suegra patada de 50 yardas? | 9f5182d1-2300-425b-91a5-e3d5c0853736 |
+| 242 | e531 | ¿El elotero patada de 50 yardas? | 73a3529d-6144-4bb5-a8ac-eae48e8e65c0 |
 
 > Video de prueba vidIQ IA (aprobado, 104 créditos): "El penal del abuelo" → videos/vidiq_ai/abuelo_penal.mp4 · https://assets.vidiq.com/compositions/ee22fcc7-43b9-4d5e-a9d1-61d66ed34a23/k16r93afbsmk3oy26kp7nk48.mp4
