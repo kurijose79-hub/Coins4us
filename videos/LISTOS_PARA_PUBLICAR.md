@@ -228,5 +228,8 @@ Meta: 120. Fábrica: `videos/motor/p1new.sh <ids>` (voz Piper es_MX, render 3D, 
 | 219 | e508 | ¿Mi hermano flojo vs niño de 10 años? | 3210b3f4-ec0e-443e-b424-8ed647eade2b |
 | 220 | e509 | ¿El doctor vs niño de 10 años? | ff82ca9a-4d92-498f-9581-2806f7d5cb07 |
 | 221 | e510 | ¿Mi bisabuelo gol de chilena? | 538640a6-91d2-4e1b-a96c-e0b01961be23 |
+| 222 | e511 | ¿Mi sobrino gol de chilena? | bb911ae8-fc71-4145-9a51-4a4f0d11c609 |
+| 223 | e512 | ¿Mi suegra gol de chilena? | 0352f6f7-bb45-4b06-8ea3-52d391c51d35 |
+| 224 | e513 | ¿El elotero gol de chilena? | df7902ff-04be-4b7b-bfa1-2175c2bb18fd |
 
 > Video de prueba vidIQ IA (aprobado, 104 créditos): "El penal del abuelo" → videos/vidiq_ai/abuelo_penal.mp4 · https://assets.vidiq.com/compositions/ee22fcc7-43b9-4d5e-a9d1-61d66ed34a23/k16r93afbsmk3oy26kp7nk48.mp4
