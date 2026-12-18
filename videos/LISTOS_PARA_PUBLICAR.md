@@ -219,5 +219,8 @@ Meta: 120. Fábrica: `videos/motor/p1new.sh <ids>` (voz Piper es_MX, render 3D, 
 | 210 | e499 | ¿Mi hermano flojo 90 minutos sin parar? | afcd21e3-3415-443a-91c8-f0c65c080bf8 |
 | 211 | e500 | ¿Mi mamá vs niño de 10 años? | 5ca22060-e155-4266-a98e-7cf0971b487f |
 | 212 | e501 | ¿Mi bisabuelo vs niño de 10 años? | 590078e9-1d2c-4cde-b23b-b805468711f9 |
+| 213 | e502 | ¿Mi sobrino vs niño de 10 años? | 226f5dbf-7776-4a5e-b15e-a76511281110 |
+| 214 | e503 | ¿Mi suegra vs niño de 10 años? | 5e1b29ea-fdf2-4357-9a66-8c35cccd2656 |
+| 215 | e504 | ¿El elotero vs niño de 10 años? | 0c2782a6-64ca-4e3b-916e-c8f93fe3dbf6 |
 
 > Video de prueba vidIQ IA (aprobado, 104 créditos): "El penal del abuelo" → videos/vidiq_ai/abuelo_penal.mp4 · https://assets.vidiq.com/compositions/ee22fcc7-43b9-4d5e-a9d1-61d66ed34a23/k16r93afbsmk3oy26kp7nk48.mp4
