@@ -255,5 +255,8 @@ Meta: 120. Fábrica: `videos/motor/p1new.sh <ids>` (voz Piper es_MX, render 3D, 
 | 246 | e535 | ¿Mi hermano flojo patada de 50 yardas? | ae513eca-c8f4-40ae-b036-6559bc99d207 |
 | 247 | e536 | ¿El doctor patada de 50 yardas? | a8d81e5f-c665-45f3-bb32-0c54e94532b4 |
 | 248 | e537 | ¿Mi mamá patada de 50 yardas? | b48587dd-7dec-43e0-bed2-43057d04ecee |
+| 249 | e538 | ¿Mi bisabuelo patada de 50 yardas? | 9c218bd7-2017-4d83-928d-2bee890a002f |
+| 250 | e539 | ¿Mi sobrino patada de 50 yardas? | 211b0ad6-6120-4e34-ae1e-ff259fb20364 |
+| 251 | e540 | ¿El elotero vs su nieto? | 4e758aed-751b-4220-8501-2f7687dabe44 |
 
 > Video de prueba vidIQ IA (aprobado, 104 créditos): "El penal del abuelo" → videos/vidiq_ai/abuelo_penal.mp4 · https://assets.vidiq.com/compositions/ee22fcc7-43b9-4d5e-a9d1-61d66ed34a23/k16r93afbsmk3oy26kp7nk48.mp4
