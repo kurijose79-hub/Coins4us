@@ -285,5 +285,8 @@ Meta: 120. Fábrica: `videos/motor/p1new.sh <ids>` (voz Piper es_MX, render 3D, 
 | 276 | e565 | ¿Mi bisabuelo ataja a un pro? | 66196f4f-05ea-4510-8071-26e0a812fa49 |
 | 277 | e566 | ¿Mi sobrino ataja a un pro? | 8224f944-f0f8-4e23-b71c-d8634a37c8c6 |
 | 278 | e567 | ¿Mi suegra ataja a un pro? | 4980e8f6-dc6a-4ca0-9ecd-d9dd417aed87 |
+| 279 | e568 | ¿El elotero ataja a un pro? | 10806bff-7ddd-4b3a-94f0-b2a40138b855 |
+| 280 | e569 | ¿El padre ataja a un pro? | 70b8691f-b445-4e02-8f4b-fe3d54f43b4f |
+| 281 | e570 | ¿El conserje 40 yardas vs receptor? | f1496ebd-04ca-4710-804a-1f7f9077e864 |
 
 > Video de prueba vidIQ IA (aprobado, 104 créditos): "El penal del abuelo" → videos/vidiq_ai/abuelo_penal.mp4 · https://assets.vidiq.com/compositions/ee22fcc7-43b9-4d5e-a9d1-61d66ed34a23/k16r93afbsmk3oy26kp7nk48.mp4
