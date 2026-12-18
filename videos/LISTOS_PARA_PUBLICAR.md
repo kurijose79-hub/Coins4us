@@ -273,5 +273,8 @@ Meta: 120. Fábrica: `videos/motor/p1new.sh <ids>` (voz Piper es_MX, render 3D, 
 | 264 | e553 | ¿Mi hermano flojo gol olímpico? | 104aa42f-d018-453c-be78-19551aecae89 |
 | 265 | e554 | ¿El doctor gol olímpico? | 99e6bc86-ba3d-4999-9d30-2c1da5b701f0 |
 | 266 | e555 | ¿Mi mamá gol olímpico? | c209be05-5c92-404a-a0e5-c240ced0a105 |
+| 267 | e556 | ¿Mi bisabuelo gol olímpico? | ddf25474-25c4-4e3b-8946-c5a724364a10 |
+| 268 | e557 | ¿Mi sobrino gol olímpico? | 488e0b47-7049-4347-a6ee-bf0c4a58fec5 |
+| 269 | e558 | ¿Mi suegra gol olímpico? | 0a3f7845-c4fd-4de2-a9d3-e6c4d8f88973 |
 
 > Video de prueba vidIQ IA (aprobado, 104 créditos): "El penal del abuelo" → videos/vidiq_ai/abuelo_penal.mp4 · https://assets.vidiq.com/compositions/ee22fcc7-43b9-4d5e-a9d1-61d66ed34a23/k16r93afbsmk3oy26kp7nk48.mp4
