@@ -312,5 +312,8 @@ Meta: 120. Fábrica: `videos/motor/p1new.sh <ids>` (voz Piper es_MX, render 3D, 
 | 303 | e592 | ¿Mi prima vs portero pro? | b2f4e483-5b4b-4f7b-a13d-aab76ae5c564 |
 | 304 | e593 | ¿El taquero vs portero pro? | 020174e6-86c7-4558-a8c3-4ecaf86d874a |
 | 305 | e594 | ¿Mi jefe vs portero pro? | ebf4b91f-4375-4101-99f2-90da4d4adf9f |
+| 306 | e595 | ¿El luchador vs portero pro? | a8bb891d-ec02-4927-886a-73ea46467c09 |
+| 307 | e596 | ¿Mi tío vs portero pro? | 1466ac91-bb7f-492b-9127-7d12bfa11bf2 |
+| 308 | e597 | ¿El cartero vs portero pro? | 62e4a198-87e6-46af-91c2-c6d50074dd4c |
 
 > Video de prueba vidIQ IA (aprobado, 104 créditos): "El penal del abuelo" → videos/vidiq_ai/abuelo_penal.mp4 · https://assets.vidiq.com/compositions/ee22fcc7-43b9-4d5e-a9d1-61d66ed34a23/k16r93afbsmk3oy26kp7nk48.mp4
