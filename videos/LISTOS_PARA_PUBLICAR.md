@@ -342,5 +342,8 @@ Meta: 120. Fábrica: `videos/motor/p1new.sh <ids>` (voz Piper es_MX, render 3D, 
 | 333 | e622 | ¿El luchador vs el más rápido? | 95f8181b-d998-4062-b0fb-96000297d433 |
 | 334 | e623 | ¿Mi tío vs el más rápido? | b92f4455-2992-46b4-bf27-3b544251a73a |
 | 335 | e624 | ¿El cartero vs el más rápido? | a0d1d8ce-e634-4c29-a68e-1d87a3ffede6 |
+| 336 | e625 | ¿Mi gemelo vs el más rápido? | ea1b6fb7-be5a-4a52-8784-fdf28e93982a |
+| 337 | e626 | ¿El abuelo del parque vs el más rápido? | 04e05318-aaa0-4fbe-93c2-2a6fd921fb43 |
+| 338 | e627 | ¿Mi abuelita vs el más rápido? | 47c7eafc-e6e3-4a13-b3c6-b0a27102eb5b |
 
 > Video de prueba vidIQ IA (aprobado, 104 créditos): "El penal del abuelo" → videos/vidiq_ai/abuelo_penal.mp4 · https://assets.vidiq.com/compositions/ee22fcc7-43b9-4d5e-a9d1-61d66ed34a23/k16r93afbsmk3oy26kp7nk48.mp4
