@@ -291,5 +291,8 @@ Meta: 120. Fábrica: `videos/motor/p1new.sh <ids>` (voz Piper es_MX, render 3D, 
 | 282 | e571 | ¿Mi hermano flojo 40 yardas vs receptor? | cae8c194-9771-4218-a5f5-6332adb57689 |
 | 283 | e572 | ¿El doctor 40 yardas vs receptor? | edcb48c0-0e60-4cbc-8146-891146c255a5 |
 | 284 | e573 | ¿Mi mamá 40 yardas vs receptor? | 5770afaf-e8ac-4c47-9ea5-87f299e59afd |
+| 285 | e574 | ¿Mi bisabuelo 40 yardas vs receptor? | a7ef047b-14c8-4592-b3be-4f87b39d869c |
+| 286 | e575 | ¿Mi sobrino 40 yardas vs receptor? | 3584feff-3bf3-491f-a61a-97a670188595 |
+| 287 | e576 | ¿Mi suegra 40 yardas vs receptor? | 1fd0d4b1-362a-45cf-8f5e-a8bf484c1548 |
 
 > Video de prueba vidIQ IA (aprobado, 104 créditos): "El penal del abuelo" → videos/vidiq_ai/abuelo_penal.mp4 · https://assets.vidiq.com/compositions/ee22fcc7-43b9-4d5e-a9d1-61d66ed34a23/k16r93afbsmk3oy26kp7nk48.mp4
