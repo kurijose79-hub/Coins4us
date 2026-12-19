@@ -357,5 +357,8 @@ Meta: 120. Fábrica: `videos/motor/p1new.sh <ids>` (voz Piper es_MX, render 3D, 
 | 348 | e637 | ¿El policía 10 penales seguidos? | f34adea2-c035-449e-80a7-4532681ab0de |
 | 349 | e638 | ¿Mi prima 10 penales seguidos? | 99eb2d50-d3d5-4a7b-a523-0a326b011782 |
 | 350 | e639 | ¿El taquero 10 penales seguidos? | c35e64f6-d7a7-4019-8345-91bc272ab66f |
+| 351 | e640 | ¿El luchador pase de 60 yardas? | ede6eb82-38c1-4ece-b060-92238f200111 |
+| 352 | e641 | ¿Mi tío pase de 60 yardas? | 0a08fb52-4ba1-45c7-90a3-01edcbb22758 |
+| 353 | e642 | ¿El cartero pase de 60 yardas? | cd8b1d58-a9f2-4736-a89b-a38f7b215390 |
 
 > Video de prueba vidIQ IA (aprobado, 104 créditos): "El penal del abuelo" → videos/vidiq_ai/abuelo_penal.mp4 · https://assets.vidiq.com/compositions/ee22fcc7-43b9-4d5e-a9d1-61d66ed34a23/k16r93afbsmk3oy26kp7nk48.mp4
