@@ -300,5 +300,8 @@ Meta: 120. Fábrica: `videos/motor/p1new.sh <ids>` (voz Piper es_MX, render 3D, 
 | 291 | e580 | ¿Mi hermano flojo atrapada a una mano? | dac80750-02e0-48ab-aad9-965e3992dc46 |
 | 292 | e581 | ¿El doctor atrapada a una mano? | 814030ef-18e3-4c72-a619-b74899f9cc96 |
 | 293 | e582 | ¿Mi mamá atrapada a una mano? | dac58957-8845-488e-a55f-743d2e028969 |
+| 294 | e583 | ¿Mi bisabuelo atrapada a una mano? | cf92520e-02a0-4b59-a3d1-2d08964026d8 |
+| 295 | e584 | ¿Mi sobrino atrapada a una mano? | ee162485-9166-4fbb-a39c-c5680e1759c9 |
+| 296 | e585 | ¿Mi suegra atrapada a una mano? | 370aa07d-9d66-4b6d-8cdf-189055ee134f |
 
 > Video de prueba vidIQ IA (aprobado, 104 créditos): "El penal del abuelo" → videos/vidiq_ai/abuelo_penal.mp4 · https://assets.vidiq.com/compositions/ee22fcc7-43b9-4d5e-a9d1-61d66ed34a23/k16r93afbsmk3oy26kp7nk48.mp4
