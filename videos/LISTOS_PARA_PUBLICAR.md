@@ -324,5 +324,8 @@ Meta: 120. Fábrica: `videos/motor/p1new.sh <ids>` (voz Piper es_MX, render 3D, 
 | 315 | e604 | ¿El luchador 50 dominadas? | a9e51ec5-dac4-4756-b67b-6e1482cfeb07 |
 | 316 | e605 | ¿Mi tío 50 dominadas? | 93d759b5-f8be-4cee-b559-00e17f5bf85b |
 | 317 | e606 | ¿El cartero 50 dominadas? | 5c51ccae-763c-463d-a169-f695e73f31f5 |
+| 318 | e607 | ¿Mi gemelo 50 dominadas? | 2e1b6fcd-a02f-4387-85a4-6565e2038519 |
+| 319 | e608 | ¿El abuelo del parque 50 dominadas? | f8ac22c3-a475-4df8-9352-cff9d2eb1845 |
+| 320 | e609 | ¿Mi abuelita 50 dominadas? | 144bc46a-ea42-4437-b45e-29a742dda8fb |
 
 > Video de prueba vidIQ IA (aprobado, 104 créditos): "El penal del abuelo" → videos/vidiq_ai/abuelo_penal.mp4 · https://assets.vidiq.com/compositions/ee22fcc7-43b9-4d5e-a9d1-61d66ed34a23/k16r93afbsmk3oy26kp7nk48.mp4
