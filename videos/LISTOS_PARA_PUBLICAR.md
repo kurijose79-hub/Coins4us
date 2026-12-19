@@ -288,5 +288,8 @@ Meta: 120. Fábrica: `videos/motor/p1new.sh <ids>` (voz Piper es_MX, render 3D, 
 | 279 | e568 | ¿El elotero ataja a un pro? | 10806bff-7ddd-4b3a-94f0-b2a40138b855 |
 | 280 | e569 | ¿El padre ataja a un pro? | 70b8691f-b445-4e02-8f4b-fe3d54f43b4f |
 | 281 | e570 | ¿El conserje 40 yardas vs receptor? | f1496ebd-04ca-4710-804a-1f7f9077e864 |
+| 282 | e571 | ¿Mi hermano flojo 40 yardas vs receptor? | cae8c194-9771-4218-a5f5-6332adb57689 |
+| 283 | e572 | ¿El doctor 40 yardas vs receptor? | edcb48c0-0e60-4cbc-8146-891146c255a5 |
+| 284 | e573 | ¿Mi mamá 40 yardas vs receptor? | 5770afaf-e8ac-4c47-9ea5-87f299e59afd |
 
 > Video de prueba vidIQ IA (aprobado, 104 créditos): "El penal del abuelo" → videos/vidiq_ai/abuelo_penal.mp4 · https://assets.vidiq.com/compositions/ee22fcc7-43b9-4d5e-a9d1-61d66ed34a23/k16r93afbsmk3oy26kp7nk48.mp4
