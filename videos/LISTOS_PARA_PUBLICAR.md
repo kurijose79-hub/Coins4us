@@ -339,5 +339,8 @@ Meta: 120. Fábrica: `videos/motor/p1new.sh <ids>` (voz Piper es_MX, render 3D, 
 | 330 | e619 | ¿El policía gol de media cancha? | a73c4326-d1fc-4bbb-b035-79abfe07d7c9 |
 | 331 | e620 | ¿El taquero vs el más rápido? | 5de47c87-56e3-4d5d-b3fe-dcbf2f2ac589 |
 | 332 | e621 | ¿Mi jefe vs el más rápido? | 2448ef21-014b-4885-ac9b-58f379a154fc |
+| 333 | e622 | ¿El luchador vs el más rápido? | 95f8181b-d998-4062-b0fb-96000297d433 |
+| 334 | e623 | ¿Mi tío vs el más rápido? | b92f4455-2992-46b4-bf27-3b544251a73a |
+| 335 | e624 | ¿El cartero vs el más rápido? | a0d1d8ce-e634-4c29-a68e-1d87a3ffede6 |
 
 > Video de prueba vidIQ IA (aprobado, 104 créditos): "El penal del abuelo" → videos/vidiq_ai/abuelo_penal.mp4 · https://assets.vidiq.com/compositions/ee22fcc7-43b9-4d5e-a9d1-61d66ed34a23/k16r93afbsmk3oy26kp7nk48.mp4
