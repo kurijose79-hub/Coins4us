@@ -297,5 +297,8 @@ Meta: 120. Fábrica: `videos/motor/p1new.sh <ids>` (voz Piper es_MX, render 3D, 
 | 288 | e577 | ¿El elotero 40 yardas vs receptor? | ef3d9d03-9aa7-4fc0-ae27-46d1ab152233 |
 | 289 | e578 | ¿El padre 40 yardas vs receptor? | fabf9b45-9444-4cba-81ef-7d6b9efee968 |
 | 290 | e579 | ¿Mi novia 40 yardas vs receptor? | 2007d11d-7b23-4838-b56d-db5d40b3faab |
+| 291 | e580 | ¿Mi hermano flojo atrapada a una mano? | dac80750-02e0-48ab-aad9-965e3992dc46 |
+| 292 | e581 | ¿El doctor atrapada a una mano? | 814030ef-18e3-4c72-a619-b74899f9cc96 |
+| 293 | e582 | ¿Mi mamá atrapada a una mano? | dac58957-8845-488e-a55f-743d2e028969 |
 
 > Video de prueba vidIQ IA (aprobado, 104 créditos): "El penal del abuelo" → videos/vidiq_ai/abuelo_penal.mp4 · https://assets.vidiq.com/compositions/ee22fcc7-43b9-4d5e-a9d1-61d66ed34a23/k16r93afbsmk3oy26kp7nk48.mp4
