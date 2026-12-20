@@ -408,5 +408,8 @@ Meta: 120. Fábrica: `videos/motor/p1new.sh <ids>` (voz Piper es_MX, render 3D, 
 | 399 | e688 | ¿El cartero vs niño de 10 años? | 0d72ffbe-d13c-40cc-b508-d965b32b8c67 |
 | 400 | e689 | ¿Mi gemelo vs niño de 10 años? | 484fbd9b-faf5-4beb-a405-50576d5310f1 |
 | 401 | e690 | ¿Mi abuelita gol de chilena? | 46f94ca8-7fbe-40e0-8bb4-73df27435120 |
+| 402 | e691 | ¿El policía gol de chilena? | 2a5e0b59-9db6-4fce-a4f8-642d1a5869a6 |
+| 403 | e692 | ¿Mi prima gol de chilena? | 1439f769-ddfe-4ec6-a2eb-e2434b95ba94 |
+| 404 | e693 | ¿El taquero gol de chilena? | 8f6541d0-0086-4e88-b1a1-f9b070695440 |
 
 > Video de prueba vidIQ IA (aprobado, 104 créditos): "El penal del abuelo" → videos/vidiq_ai/abuelo_penal.mp4 · https://assets.vidiq.com/compositions/ee22fcc7-43b9-4d5e-a9d1-61d66ed34a23/k16r93afbsmk3oy26kp7nk48.mp4
