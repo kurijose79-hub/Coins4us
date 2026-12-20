@@ -402,5 +402,8 @@ Meta: 120. Fábrica: `videos/motor/p1new.sh <ids>` (voz Piper es_MX, render 3D, 
 | 393 | e682 | ¿El policía vs niño de 10 años? | 64e78cc0-e65c-4fba-b989-b7dc00bb106b |
 | 394 | e683 | ¿Mi prima vs niño de 10 años? | fd83b8de-8e93-48c0-a337-4abfc7a972ef |
 | 395 | e684 | ¿El taquero vs niño de 10 años? | fa99d48d-2626-40ae-a662-e7bf0717c75d |
+| 396 | e685 | ¿Mi jefe vs niño de 10 años? | 5c10c2d7-66f0-4cd6-bb11-b528c51a5588 |
+| 397 | e686 | ¿El luchador vs niño de 10 años? | 27d03a50-3d3e-46be-a1f1-4377a0cfad67 |
+| 398 | e687 | ¿Mi tío vs niño de 10 años? | 0eb0d9b0-c3ba-44c3-b500-073245710473 |
 
 > Video de prueba vidIQ IA (aprobado, 104 créditos): "El penal del abuelo" → videos/vidiq_ai/abuelo_penal.mp4 · https://assets.vidiq.com/compositions/ee22fcc7-43b9-4d5e-a9d1-61d66ed34a23/k16r93afbsmk3oy26kp7nk48.mp4
