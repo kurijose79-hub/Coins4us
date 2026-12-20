@@ -399,5 +399,8 @@ Meta: 120. Fábrica: `videos/motor/p1new.sh <ids>` (voz Piper es_MX, render 3D, 
 | 390 | e679 | ¿El cartero 90 minutos sin parar? | feab1062-208e-46b7-ad96-43eca6355a22 |
 | 391 | e680 | ¿El abuelo del parque vs niño de 10 años? | 7145fc88-7567-4f9f-85ec-73054a457a5f |
 | 392 | e681 | ¿Mi abuelita vs niño de 10 años? | 1b6ce3d3-b70b-40d1-b3d3-0e74e0210732 |
+| 393 | e682 | ¿El policía vs niño de 10 años? | 64e78cc0-e65c-4fba-b989-b7dc00bb106b |
+| 394 | e683 | ¿Mi prima vs niño de 10 años? | fd83b8de-8e93-48c0-a337-4abfc7a972ef |
+| 395 | e684 | ¿El taquero vs niño de 10 años? | fa99d48d-2626-40ae-a662-e7bf0717c75d |
 
 > Video de prueba vidIQ IA (aprobado, 104 créditos): "El penal del abuelo" → videos/vidiq_ai/abuelo_penal.mp4 · https://assets.vidiq.com/compositions/ee22fcc7-43b9-4d5e-a9d1-61d66ed34a23/k16r93afbsmk3oy26kp7nk48.mp4
