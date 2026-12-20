@@ -378,5 +378,8 @@ Meta: 120. Fábrica: `videos/motor/p1new.sh <ids>` (voz Piper es_MX, render 3D, 
 | 369 | e658 | ¿Mi jefe vs liniero de 150 kg? | 5780f75e-fed2-41e0-9386-27010bea6ba4 |
 | 370 | e659 | ¿El luchador vs liniero de 150 kg? | a155ba4f-c108-4607-bc1e-9787c8816b2c |
 | 371 | e660 | ¿El cartero tiro libre al ángulo? | 7f1c9d75-3d4d-40a8-b732-a48eac4c8aaa |
+| 372 | e661 | ¿Mi gemelo tiro libre al ángulo? | 8794e442-93ed-4c30-b02f-d67c8aca6adb |
+| 373 | e662 | ¿El abuelo del parque tiro libre al ángulo? | 89335d5f-6fe3-48c5-8363-14fd0ca6877e |
+| 374 | e663 | ¿Mi abuelita tiro libre al ángulo? | 5060c93a-40a7-4d32-aa9f-e627ff780d48 |
 
 > Video de prueba vidIQ IA (aprobado, 104 créditos): "El penal del abuelo" → videos/vidiq_ai/abuelo_penal.mp4 · https://assets.vidiq.com/compositions/ee22fcc7-43b9-4d5e-a9d1-61d66ed34a23/k16r93afbsmk3oy26kp7nk48.mp4
