@@ -23862,5 +23862,486 @@
   ],
   "bpm": 128,
   "voice": "piper"
+ },
+ "e815": {
+  "dur": 16.55,
+  "segs": [
+   {
+    "text": "El velador de la escuela dice que mete gol de media cancha.",
+    "start": 0.23,
+    "end": 3.31
+   },
+   {
+    "text": "Son cincuenta metros hasta la portería.",
+    "start": 3.63,
+    "end": 5.78
+   },
+   {
+    "text": "Cada like es un intento más.",
+    "start": 6.1,
+    "end": 7.95
+   },
+   {
+    "text": "Comenta: ¿En qué intento lo mete?",
+    "start": 8.28,
+    "end": 10.4
+   },
+   {
+    "text": "Si llegamos a mil, lo intenta en un partido.",
+    "start": 10.72,
+    "end": 13.95
+   },
+   {
+    "text": "Síguenos. En la parte dos tira.",
+    "start": 14.28,
+    "end": 16.23
+   }
+  ],
+  "bpm": 128,
+  "voice": "piper"
+ },
+ "e816": {
+  "dur": 16.51,
+  "segs": [
+   {
+    "text": "Mi papá el contador dice que mete gol de media cancha.",
+    "start": 0.23,
+    "end": 3.26
+   },
+   {
+    "text": "Son cincuenta metros hasta la portería.",
+    "start": 3.58,
+    "end": 5.74
+   },
+   {
+    "text": "Cada like es un intento más.",
+    "start": 6.06,
+    "end": 7.92
+   },
+   {
+    "text": "Comenta: ¿En qué intento lo mete?",
+    "start": 8.24,
+    "end": 10.33
+   },
+   {
+    "text": "Si llegamos a mil, lo intenta en un partido.",
+    "start": 10.66,
+    "end": 13.93
+   },
+   {
+    "text": "Síguenos. En la parte dos tira.",
+    "start": 14.25,
+    "end": 16.19
+   }
+  ],
+  "bpm": 128,
+  "voice": "piper"
+ },
+ "e817": {
+  "dur": 16.37,
+  "segs": [
+   {
+    "text": "El abuelo del dominó dice que mete gol de media cancha.",
+    "start": 0.23,
+    "end": 3.14
+   },
+   {
+    "text": "Son cincuenta metros hasta la portería.",
+    "start": 3.46,
+    "end": 5.54
+   },
+   {
+    "text": "Cada like es un intento más.",
+    "start": 5.86,
+    "end": 7.67
+   },
+   {
+    "text": "Comenta: ¿En qué intento lo mete?",
+    "start": 7.99,
+    "end": 10.22
+   },
+   {
+    "text": "Si llegamos a mil, lo intenta en un partido.",
+    "start": 10.55,
+    "end": 13.75
+   },
+   {
+    "text": "Síguenos. En la parte dos tira.",
+    "start": 14.07,
+    "end": 16.05
+   }
+  ],
+  "bpm": 128,
+  "voice": "piper"
+ },
+ "e818": {
+  "dur": 16.62,
+  "segs": [
+   {
+    "text": "Mi abuelo el mecánico dice que mete gol de media cancha.",
+    "start": 0.23,
+    "end": 3.34
+   },
+   {
+    "text": "Son cincuenta metros hasta la portería.",
+    "start": 3.67,
+    "end": 5.78
+   },
+   {
+    "text": "Cada like es un intento más.",
+    "start": 6.1,
+    "end": 7.88
+   },
+   {
+    "text": "Comenta: ¿En qué intento lo mete?",
+    "start": 8.2,
+    "end": 10.4
+   },
+   {
+    "text": "Si llegamos a mil, lo intenta en un partido.",
+    "start": 10.72,
+    "end": 13.96
+   },
+   {
+    "text": "Síguenos. En la parte dos tira.",
+    "start": 14.29,
+    "end": 16.3
+   }
+  ],
+  "bpm": 128,
+  "voice": "piper"
+ },
+ "e819": {
+  "dur": 16.8,
+  "segs": [
+   {
+    "text": "La maestra de matemáticas dice que mete gol de media cancha.",
+    "start": 0.23,
+    "end": 3.59
+   },
+   {
+    "text": "Son cincuenta metros hasta la portería.",
+    "start": 3.92,
+    "end": 6.0
+   },
+   {
+    "text": "Cada like es un intento más.",
+    "start": 6.32,
+    "end": 8.12
+   },
+   {
+    "text": "Comenta: ¿En qué intento lo mete?",
+    "start": 8.44,
+    "end": 10.62
+   },
+   {
+    "text": "Si llegamos a mil, lo intenta en un partido.",
+    "start": 10.94,
+    "end": 14.17
+   },
+   {
+    "text": "Síguenos. En la parte dos tira.",
+    "start": 14.49,
+    "end": 16.47
+   }
+  ],
+  "bpm": 128,
+  "voice": "piper"
+ },
+ "e820": {
+  "dur": 17.94,
+  "segs": [
+   {
+    "text": "El señor de los elotes dice que corre más rápido que el delantero del equipo.",
+    "start": 0.23,
+    "end": 4.32
+   },
+   {
+    "text": "El delantero corre cien metros en once segundos.",
+    "start": 4.65,
+    "end": 7.3
+   },
+   {
+    "text": "Cada like es un metro de ventaja.",
+    "start": 7.62,
+    "end": 10.14
+   },
+   {
+    "text": "Comenta: ¿Quién gana la carrera?",
+    "start": 10.46,
+    "end": 12.49
+   },
+   {
+    "text": "Si llegamos a mil, corren en una pista.",
+    "start": 12.81,
+    "end": 15.29
+   },
+   {
+    "text": "Síguenos. En la parte dos corren.",
+    "start": 15.61,
+    "end": 17.61
+   }
+  ],
+  "bpm": 128,
+  "voice": "piper"
+ },
+ "e821": {
+  "dur": 18.45,
+  "segs": [
+   {
+    "text": "Mi hermano el gamer dice que corre más rápido que el delantero del equipo.",
+    "start": 0.23,
+    "end": 4.61
+   },
+   {
+    "text": "El delantero corre cien metros en once segundos.",
+    "start": 4.94,
+    "end": 7.58
+   },
+   {
+    "text": "Cada like es un metro de ventaja.",
+    "start": 7.91,
+    "end": 10.47
+   },
+   {
+    "text": "Comenta: ¿Quién gana la carrera?",
+    "start": 10.8,
+    "end": 12.94
+   },
+   {
+    "text": "Si llegamos a mil, corren en una pista.",
+    "start": 13.27,
+    "end": 15.77
+   },
+   {
+    "text": "Síguenos. En la parte dos corren.",
+    "start": 16.09,
+    "end": 18.12
+   }
+  ],
+  "bpm": 128,
+  "voice": "piper"
+ },
+ "e822": {
+  "dur": 17.99,
+  "segs": [
+   {
+    "text": "El chef del restaurante dice que corre más rápido que el delantero del equipo.",
+    "start": 0.23,
+    "end": 4.31
+   },
+   {
+    "text": "El delantero corre cien metros en once segundos.",
+    "start": 4.64,
+    "end": 7.22
+   },
+   {
+    "text": "Cada like es un metro de ventaja.",
+    "start": 7.55,
+    "end": 10.06
+   },
+   {
+    "text": "Comenta: ¿Quién gana la carrera?",
+    "start": 10.38,
+    "end": 12.52
+   },
+   {
+    "text": "Si llegamos a mil, corren en una pista.",
+    "start": 12.84,
+    "end": 15.31
+   },
+   {
+    "text": "Síguenos. En la parte dos corren.",
+    "start": 15.64,
+    "end": 17.67
+   }
+  ],
+  "bpm": 128,
+  "voice": "piper"
+ },
+ "e823": {
+  "dur": 17.88,
+  "segs": [
+   {
+    "text": "Mi tía la enfermera dice que corre más rápido que el delantero del equipo.",
+    "start": 0.23,
+    "end": 4.26
+   },
+   {
+    "text": "El delantero corre cien metros en once segundos.",
+    "start": 4.58,
+    "end": 7.19
+   },
+   {
+    "text": "Cada like es un metro de ventaja.",
+    "start": 7.51,
+    "end": 10.0
+   },
+   {
+    "text": "Comenta: ¿Quién gana la carrera?",
+    "start": 10.32,
+    "end": 12.38
+   },
+   {
+    "text": "Si llegamos a mil, corren en una pista.",
+    "start": 12.7,
+    "end": 15.15
+   },
+   {
+    "text": "Síguenos. En la parte dos corren.",
+    "start": 15.47,
+    "end": 17.56
+   }
+  ],
+  "bpm": 128,
+  "voice": "piper"
+ },
+ "e824": {
+  "dur": 17.87,
+  "segs": [
+   {
+    "text": "El velador de la escuela dice que corre más rápido que el delantero del equipo.",
+    "start": 0.23,
+    "end": 4.3
+   },
+   {
+    "text": "El delantero corre cien metros en once segundos.",
+    "start": 4.62,
+    "end": 7.28
+   },
+   {
+    "text": "Cada like es un metro de ventaja.",
+    "start": 7.6,
+    "end": 10.06
+   },
+   {
+    "text": "Comenta: ¿Quién gana la carrera?",
+    "start": 10.38,
+    "end": 12.45
+   },
+   {
+    "text": "Si llegamos a mil, corren en una pista.",
+    "start": 12.78,
+    "end": 15.19
+   },
+   {
+    "text": "Síguenos. En la parte dos corren.",
+    "start": 15.52,
+    "end": 17.55
+   }
+  ],
+  "bpm": 128,
+  "voice": "piper"
+ },
+ "e825": {
+  "dur": 18.01,
+  "segs": [
+   {
+    "text": "Mi papá el contador dice que corre más rápido que el delantero del equipo.",
+    "start": 0.23,
+    "end": 4.31
+   },
+   {
+    "text": "El delantero corre cien metros en once segundos.",
+    "start": 4.64,
+    "end": 7.26
+   },
+   {
+    "text": "Cada like es un metro de ventaja.",
+    "start": 7.58,
+    "end": 10.15
+   },
+   {
+    "text": "Comenta: ¿Quién gana la carrera?",
+    "start": 10.47,
+    "end": 12.54
+   },
+   {
+    "text": "Si llegamos a mil, corren en una pista.",
+    "start": 12.86,
+    "end": 15.31
+   },
+   {
+    "text": "Síguenos. En la parte dos corren.",
+    "start": 15.63,
+    "end": 17.69
+   }
+  ],
+  "bpm": 128,
+  "voice": "piper"
+ },
+ "e826": {
+  "dur": 17.63,
+  "segs": [
+   {
+    "text": "El abuelo del dominó dice que corre más rápido que el delantero del equipo.",
+    "start": 0.23,
+    "end": 4.01
+   },
+   {
+    "text": "El delantero corre cien metros en once segundos.",
+    "start": 4.33,
+    "end": 7.07
+   },
+   {
+    "text": "Cada like es un metro de ventaja.",
+    "start": 7.4,
+    "end": 9.86
+   },
+   {
+    "text": "Comenta: ¿Quién gana la carrera?",
+    "start": 10.19,
+    "end": 12.19
+   },
+   {
+    "text": "Si llegamos a mil, corren en una pista.",
+    "start": 12.52,
+    "end": 14.93
+   },
+   {
+    "text": "Síguenos. En la parte dos corren.",
+    "start": 15.25,
+    "end": 17.31
+   }
+  ],
+  "bpm": 128,
+  "voice": "piper"
+ },
+ "e827": {
+  "dur": 18.53,
+  "segs": [
+   {
+    "text": "Mi abuelo el mecánico dice que corre más rápido que el delantero del equipo.",
+    "start": 0.23,
+    "end": 4.72
+   },
+   {
+    "text": "El delantero corre cien metros en once segundos.",
+    "start": 5.05,
+    "end": 7.68
+   },
+   {
+    "text": "Cada like es un metro de ventaja.",
+    "start": 8.0,
+    "end": 10.49
+   },
+   {
+    "text": "Comenta: ¿Quién gana la carrera?",
+    "start": 10.81,
+    "end": 12.95
+   },
+   {
+    "text": "Si llegamos a mil, corren en una pista.",
+    "start": 13.28,
+    "end": 15.81
+   },
+   {
+    "text": "Síguenos. En la parte dos corren.",
+    "start": 16.14,
+    "end": 18.21
+   }
+  ],
+  "bpm": 128,
+  "voice": "piper"
  }
 }
