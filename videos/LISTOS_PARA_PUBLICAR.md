@@ -486,5 +486,8 @@ Meta: 120. Fábrica: `videos/motor/p1new.sh <ids>` (voz Piper es_MX, render 3D, 
 | 477 | e766 | ¿El taquero atrapada a una mano? | db988dde-4129-4d5f-b653-587011599f98 |
 | 478 | e767 | ¿Mi jefe atrapada a una mano? | 7a7666ce-dfff-4d0e-8d40-9b0cb803c4cb |
 | 479 | e768 | ¿El luchador atrapada a una mano? | 92849cd6-aebc-409d-b6a1-c560ef2930d9 |
+| 480 | e769 | ¿Mi tío atrapada a una mano? | 76cff6ac-aff4-46bf-80a3-99d7339a69c7 |
+| 481 | e770 | ¿Mi gemelo gol con ojos vendados? | a68938bb-5889-4531-b092-d9f58f6ba51d |
+| 482 | e771 | ¿El abuelo del parque gol con ojos vendados? | 01e32cca-bca5-4bff-8764-b16b0b6e275e |
 
 > Video de prueba vidIQ IA (aprobado, 104 créditos): "El penal del abuelo" → videos/vidiq_ai/abuelo_penal.mp4 · https://assets.vidiq.com/compositions/ee22fcc7-43b9-4d5e-a9d1-61d66ed34a23/k16r93afbsmk3oy26kp7nk48.mp4
