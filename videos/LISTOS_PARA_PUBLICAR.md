@@ -492,5 +492,8 @@ Meta: 120. Fábrica: `videos/motor/p1new.sh <ids>` (voz Piper es_MX, render 3D, 
 | 483 | e772 | ¿Mi abuelita gol con ojos vendados? | 0e1b76b2-127e-44fe-bf5f-cd71f3f9f700 |
 | 484 | e773 | ¿El policía gol con ojos vendados? | 876bdba7-69bc-4f24-b0d8-70286bb4e606 |
 | 485 | e774 | ¿Mi prima gol con ojos vendados? | 2aea6faa-0a97-42f6-bf41-48d5e6727ca4 |
+| 486 | e775 | ¿El taquero gol con ojos vendados? | 9fd70600-cc6d-4dfe-901f-9f2599a9b567 |
+| 487 | e776 | ¿Mi jefe gol con ojos vendados? | 8cb202cd-bbc1-46bd-9b8e-49260e381bdf |
+| 488 | e777 | ¿El luchador gol con ojos vendados? | 702ef9af-ad8e-4a84-be79-5a9adfa40e32 |
 
 > Video de prueba vidIQ IA (aprobado, 104 créditos): "El penal del abuelo" → videos/vidiq_ai/abuelo_penal.mp4 · https://assets.vidiq.com/compositions/ee22fcc7-43b9-4d5e-a9d1-61d66ed34a23/k16r93afbsmk3oy26kp7nk48.mp4
