@@ -438,5 +438,8 @@ Meta: 120. Fábrica: `videos/motor/p1new.sh <ids>` (voz Piper es_MX, render 3D, 
 | 429 | e718 | ¿Mi abuelita patada de 50 yardas? | 6b879a61-66fb-42a5-b2e5-d6e7975c120e |
 | 430 | e719 | ¿El policía patada de 50 yardas? | 3a3b0784-3863-4da6-9a1a-1befc8816465 |
 | 431 | e720 | ¿El taquero vs su nieto? | 26657c08-5baa-4de6-a9a9-623f5e522b46 |
+| 432 | e721 | ¿Mi jefe vs su nieto? | f9ce417a-23e2-4e90-babd-1f86ed5042be |
+| 433 | e722 | ¿El luchador vs su nieto? | 41111bb2-8235-464f-b403-2344dbe1b2cd |
+| 434 | e723 | ¿Mi tío vs su nieto? | 23d775f9-29dc-40c3-bb75-de248de11a9e |
 
 > Video de prueba vidIQ IA (aprobado, 104 créditos): "El penal del abuelo" → videos/vidiq_ai/abuelo_penal.mp4 · https://assets.vidiq.com/compositions/ee22fcc7-43b9-4d5e-a9d1-61d66ed34a23/k16r93afbsmk3oy26kp7nk48.mp4
