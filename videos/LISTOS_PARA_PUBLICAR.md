@@ -453,5 +453,8 @@ Meta: 120. Fábrica: `videos/motor/p1new.sh <ids>` (voz Piper es_MX, render 3D, 
 | 444 | e733 | ¿El cartero gol olímpico? | f6731cec-b441-411e-b42d-8f0370535a77 |
 | 445 | e734 | ¿Mi gemelo gol olímpico? | 90722031-9c77-4219-8341-812e5ccb3640 |
 | 446 | e735 | ¿El abuelo del parque gol olímpico? | c086bba5-39db-4aab-b44d-d834bdae3b3e |
+| 447 | e736 | ¿Mi abuelita gol olímpico? | 089e24c1-b727-487c-be8a-0f0baecc80ac |
+| 448 | e737 | ¿El policía gol olímpico? | d20edb2e-c2de-4769-b2e6-586bec45afc4 |
+| 449 | e738 | ¿Mi prima gol olímpico? | a1113bda-8939-44e9-88bb-e9c7234808a5 |
 
 > Video de prueba vidIQ IA (aprobado, 104 créditos): "El penal del abuelo" → videos/vidiq_ai/abuelo_penal.mp4 · https://assets.vidiq.com/compositions/ee22fcc7-43b9-4d5e-a9d1-61d66ed34a23/k16r93afbsmk3oy26kp7nk48.mp4
