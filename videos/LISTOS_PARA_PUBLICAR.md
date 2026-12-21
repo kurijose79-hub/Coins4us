@@ -477,5 +477,8 @@ Meta: 120. Fábrica: `videos/motor/p1new.sh <ids>` (voz Piper es_MX, render 3D, 
 | 468 | e757 | ¿El taquero 40 yardas vs receptor? | f3975bb1-a0b3-4861-8c49-4d2451dbdf33 |
 | 469 | e758 | ¿Mi jefe 40 yardas vs receptor? | a03bdaf1-dd55-4751-a59b-dbd00950ccd2 |
 | 470 | e759 | ¿El luchador 40 yardas vs receptor? | 59c203f3-82e3-4c04-a502-615d3b4022cd |
+| 471 | e760 | ¿El cartero atrapada a una mano? | a4805e67-dfe1-42c0-b860-6ec97a723987 |
+| 472 | e761 | ¿Mi gemelo atrapada a una mano? | aa1801f3-2553-4488-8255-f66ae3abc893 |
+| 473 | e762 | ¿El abuelo del parque atrapada a una mano? | c829519c-abf7-4ece-96fa-411b8841872c |
 
 > Video de prueba vidIQ IA (aprobado, 104 créditos): "El penal del abuelo" → videos/vidiq_ai/abuelo_penal.mp4 · https://assets.vidiq.com/compositions/ee22fcc7-43b9-4d5e-a9d1-61d66ed34a23/k16r93afbsmk3oy26kp7nk48.mp4
