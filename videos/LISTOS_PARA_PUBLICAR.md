@@ -462,5 +462,8 @@ Meta: 120. Fábrica: `videos/motor/p1new.sh <ids>` (voz Piper es_MX, render 3D, 
 | 453 | e742 | ¿El cartero ataja a un pro? | a01d0fd1-167e-4631-9932-43e9523acf7a |
 | 454 | e743 | ¿Mi gemelo ataja a un pro? | 12886c65-748c-42fd-a449-bea9a7d4f061 |
 | 455 | e744 | ¿El abuelo del parque ataja a un pro? | f8d17fb4-035d-41e3-814b-adc2f1236135 |
+| 456 | e745 | ¿Mi abuelita ataja a un pro? | 1fa83a8d-434d-4c89-a84e-843edade14fa |
+| 457 | e746 | ¿El policía ataja a un pro? | 428eabed-4936-4d94-82cb-5af07e8c0a76 |
+| 458 | e747 | ¿Mi prima ataja a un pro? | 3e40c91c-4695-407f-aee8-0581336cf32c |
 
 > Video de prueba vidIQ IA (aprobado, 104 créditos): "El penal del abuelo" → videos/vidiq_ai/abuelo_penal.mp4 · https://assets.vidiq.com/compositions/ee22fcc7-43b9-4d5e-a9d1-61d66ed34a23/k16r93afbsmk3oy26kp7nk48.mp4
