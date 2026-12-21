@@ -468,5 +468,8 @@ Meta: 120. Fábrica: `videos/motor/p1new.sh <ids>` (voz Piper es_MX, render 3D, 
 | 459 | e748 | ¿El taquero ataja a un pro? | b3d32cb7-a536-4158-8b6a-468603a66d0d |
 | 460 | e749 | ¿Mi jefe ataja a un pro? | 98bf5342-6d2c-4ac5-a306-2baf5d73a8d6 |
 | 461 | e750 | ¿Mi tío 40 yardas vs receptor? | 0ad8369a-69cb-4823-868e-0c2cfeefc5ce |
+| 462 | e751 | ¿El cartero 40 yardas vs receptor? | dbe14771-a303-4449-9a09-02b487d7916b |
+| 463 | e752 | ¿Mi gemelo 40 yardas vs receptor? | 75adcf08-4fd5-40b1-8bd6-671922281a13 |
+| 464 | e753 | ¿El abuelo del parque 40 yardas vs receptor? | 86b21770-1612-491a-82d5-15ac053bb963 |
 
 > Video de prueba vidIQ IA (aprobado, 104 créditos): "El penal del abuelo" → videos/vidiq_ai/abuelo_penal.mp4 · https://assets.vidiq.com/compositions/ee22fcc7-43b9-4d5e-a9d1-61d66ed34a23/k16r93afbsmk3oy26kp7nk48.mp4
