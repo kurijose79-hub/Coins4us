@@ -505,5 +505,8 @@ Meta: 120. Fábrica: `videos/motor/p1new.sh <ids>` (voz Piper es_MX, render 3D, 
 | 496 | e785 | ¿Mi jefe le roba el balón a un pro? | c1ecd4c6-656f-48cf-a9d1-a084d9ed9c58 |
 | 497 | e786 | ¿El luchador le roba el balón a un pro? | 908891f3-f032-4bfb-84e0-bfb3f64eb405 |
 | 498 | e787 | ¿Mi tío le roba el balón a un pro? | ef3803db-9011-4966-a56d-9f22a7d8e865 |
+| 499 | e788 | ¿El cartero le roba el balón a un pro? | b67fcdeb-7472-47b2-870e-a4b54474b2e7 |
+| 500 | e789 | ¿Mi gemelo le roba el balón a un pro? | c2a1f6cd-ffd2-412b-aadf-fbf3f5db3a8e |
+| 501 | e790 | ¿Mi abuelo vs portero pro? | 8e5f199f-3c94-4045-afbe-350cbccfeac0 |
 
 > Video de prueba vidIQ IA (aprobado, 104 créditos): "El penal del abuelo" → videos/vidiq_ai/abuelo_penal.mp4 · https://assets.vidiq.com/compositions/ee22fcc7-43b9-4d5e-a9d1-61d66ed34a23/k16r93afbsmk3oy26kp7nk48.mp4
