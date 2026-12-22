@@ -17,3 +17,25 @@
 - e313 18:00Z · post e77a78cc-898e-44a6-9b08-25185938ba30 rev c5741f57-ff5a1631 (YT 10c04aa3-24a5-48e4-ab84-e69b2557652d, IG 4f3f8d8d-44a7-4d77-ae0a-a228af3890bb)
 - e314 22:30Z · post 46def5a4-c777-49d6-a9c5-c5c4b8e92341 rev 49fb12f2-698c0adf (YT 8ea46eb9-9497-47d5-b951-8667e264f5fd, IG b5a89530-ab27-4dc1-9fc7-e9d8524fab42)
 - e315 27 dic 00:00Z · post b3fbc6ae-db2d-49fe-b018-bf6b27d162bb rev 5cb04563-f978172f (YT 21052cd6-2870-4653-b9e9-81ded90f5177, IG 90bd9303-ea16-45bb-87a3-602ef65f80f7)
+
+## 26 dic — PUBLICADO (22 dic 13:20Z, tras "Sigue")
+e312 15:00Z · e313 18:00Z · e990 Club P6 21:00Z · e314 22:30Z · e315 27dic 00:00Z — YT enviados (privados hasta su hora) + IG programado
+
+## 27 dic — PUBLICADO
+| Video | Hora | postId |
+|---|---|---|
+| e316 Penal de cabeza | 15:00Z | d3f14238-c0ae-41c1-94a2-029e263e754f |
+| e317 Pateador es mi mamá | 18:00Z | 0467c926-8851-495c-b395-189f7494dfa2 |
+| e992 Árbitro más temido | 21:00Z | fb9dfad1-2f95-43b1-8581-7bcd5281ef82 |
+| e318 5 balones | 22:30Z | 65d728f8-8025-4c84-8c95-0465c8eb98af |
+| e319 Primo que nunca falla | 28dic 00:00Z | fccb7111-71e4-4332-8487-b40595064c58 |
+
+## 28 dic — cola mezclada (motor/mezcla.py → COLA_MEZCLADA.txt)
+| Video | Hora | postId | revision | YT pubId | IG pubId | Estado |
+|---|---|---|---|---|---|---|
+| e320 abuelo vs portero pro | 21:00Z | 3cbe755f-de1f-4f5f-a6eb-d42551abc31d | 3b34493d-7aed0a82 | df5e398a-9676-43bc-9357-93e540f79a4d | 0c3884bb-5d65-4a2a-8c46-cde00781ab38 | PUBLICADO |
+| e330 hermanita 50 dominadas | 15:00Z | e4e0410a-280e-4803-baa3-75094b5707f0 | 9f375a44-f173b94e | acb63531-b2a3-4783-a60b-ce58fa468d43 | dab8bc73-e487-45dc-8885-2f0bd2fd98ba | borrador, falta publicar |
+| e340 tía media cancha | 18:00Z | 8c81d260-5a9a-46dc-b262-893d0438dbe6 | 18b3db34-c1162705 | 9b9f20c2-2706-4be6-b02f-766fdfad25eb | 359aea5c-7bdc-4c70-a494-22a7bf69176f | borrador, falta publicar |
+| e350 chofer vs el más rápido | 22:30Z | 6c96fa0d-8bf5-48eb-af2d-106c1e0c1d6e | ab72453a-f8f39131 | 5bea8c49-a172-4147-9460-f13372fddc96 | 112e65a8-f5ee-4e87-ac42-ae172911a52c | borrador, falta publicar |
+| e360 maestro 10 penales | 29dic 00:00Z | a1bd0176-ef4f-431e-b0c1-8935178a3817 | 8f1ddf5b-f84d47a1 | e4bf6f2d-d009-4d4e-b8b2-8ea20a4224e2 | 0cbd0c4c-2e9f-4875-8a62-9e28a7956048 | borrador, falta publicar |
+Nota: Augusta (e993) aún no hecho; el 28 lleva e320 a las 21:00Z. Siguientes de la cola: e370 e380 e390 e400 e500…
