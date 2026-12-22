@@ -7,6 +7,8 @@ for line in open('../LISTOS_PARA_PUBLICAR.md'):
     m = re.match(r'\|\s*\d+\s*\|\s*(e\d+)\s*\|\s*(.*?)\s*\|\s*([0-9a-f-]{36})\s*\|', line)
     if m: up[m.group(1)] = (m.group(2), m.group(3))
 def cap(k):
+    if k in globals().get('SERIE_CAPS', {}):
+        return dict(uploadId=up.get(k, ('', ''))[1], **SERIE_CAPS[k])
     v = IDEAS[k]; kind, beats = v[0], v[3]
     lines = [b[0] for b in beats]
     tags = '#NFL #futbolamericano #reto #shorts' if kind == 'nfl' else '#futbol #reto #golazo #shorts'

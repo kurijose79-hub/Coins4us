@@ -16,3 +16,12 @@ YT['e991']=dict(kind='soccer',part='PARTE 5',series='SERIE 🏟️ MI ESTADIO VA
      ('Y Pixeles Pro dice que merecemos llegar a la gloria. ¡Gracias!', SK([(0,10,0,'p')],cam='front',stamp='¡GRACIAS!')),
      ('Faltan cuatrocientos diecinueve fans para llenar la meta de mil.', SK([(0,10,0,'f')],cam='wide',stamp='FALTAN 419')),
      ('Suscríbete para sentarte en la grada. Comenta tu canto. Parte seis: el estadio de noche.', dict(type='outro'))])
+# Títulos y textos para publicar (captions.py los usa si existen)
+SERIE_CAPS={
+ 'e990':dict(title='¿Compré un club por $1? ⚽ PARTE 6: ¡ya tiene nombre! #shorts',
+   text='¿Compré un club por $1? ⚽ PARTE 6: ¡ya tiene nombre!\nGanó PERUANISMO FC (gracias María) · Caja: $350 · Fans: 581 · Jugadores: 44\n🧤 René Higuita a la portería (gracias Samuel) · ⚽ Fali Pelé al ataque (gracias Fabrizio)\nQuedan 6 lugares: comenta tu nombre y posición 👇\n❤️ Like = $1 · 🔔 Suscriptor = fan · Parte 7: el partido contra el líder\n#futbol #serie #club #deportes #shorts',
+   tags=['club de 1 dolar','como deportes','futbol','serie','shorts']),
+ 'e991':dict(title='Mi estadio vacío 🏟️ PARTE 5: ¡ya somos 581! #shorts',
+   text='Mi estadio vacío 🏟️ PARTE 5: ¡ya somos 581 aficionados!\n💡 Con $258 prendimos la tercera torre de luces\n📣 Canto: "¡Vamos, sí podemos!" (gracias Omar, Kimberly y Tavo) · Gracias Pixeles Pro 🙌\nFaltan 419 para la meta de 1,000\n🔔 Suscriptor = fan · ❤️ Like = $1 · 💬 Comenta tu canto · Parte 6: el estadio de noche\n#futbol #serie #estadio #deportes #shorts',
+   tags=['como deportes','estadio','futbol','serie','shorts']),
+}
