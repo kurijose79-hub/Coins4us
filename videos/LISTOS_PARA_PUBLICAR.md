@@ -557,5 +557,8 @@ Meta: 120. Fábrica: `videos/motor/p1new.sh <ids>` (voz Piper es_MX, render 3D, 
 | 548 | e834 | ¿Mi papá 10 penales seguidos? | 63f08a4f-5e35-43a1-9a22-94604d6a0c15 |
 | 549 | e835 | ¿El abuelo del dominó 10 penales seguidos? | bc9def2c-1494-4b6b-a91e-ccec5a964590 |
 | 550 | e836 | ¿Mi abuelo 10 penales seguidos? | 2a5c1521-c0a0-4f0e-a947-3c055b907ae8 |
+| 551 | e837 | ¿La maestra 10 penales seguidos? | c636d336-52a6-42a7-a50b-0b9f38919fab |
+| 552 | e838 | ¿El bombero 10 penales seguidos? | 403752d3-3919-4fe9-90f2-5cbbb1874ed3 |
+| 553 | e839 | ¿El elotero 10 penales seguidos? | d6e6375c-03e8-4487-a98c-fd1de78a5f1c |
 
 > Video de prueba vidIQ IA (aprobado, 104 créditos): "El penal del abuelo" → videos/vidiq_ai/abuelo_penal.mp4 · https://assets.vidiq.com/compositions/ee22fcc7-43b9-4d5e-a9d1-61d66ed34a23/k16r93afbsmk3oy26kp7nk48.mp4
