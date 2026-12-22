@@ -11,3 +11,4 @@ def P1(k, kind, poses, big, beats, fin, idx=10):
 exec(open('p1lista.py').read()); exec(open('p1lista2.py').read()); exec(open('p1lista3.py').read()); exec(open('p1lista4.py').read()); exec(open('p1lista5.py').read())
 for k, v in IDEAS.items(): P1(k, *v)
 exec(open('serie6.py').read())
+exec(open('blueprints.py').read())
