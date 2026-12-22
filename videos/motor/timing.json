@@ -30416,5 +30416,42 @@
   ],
   "bpm": 128,
   "voice": "piper"
+ },
+ "e992": {
+  "dur": 28.29,
+  "segs": [
+   {
+    "text": "Expulsiones, rojas y caos: la historia del árbitro más temido del futbol.",
+    "start": 0.23,
+    "end": 5.14
+   },
+   {
+    "text": "Pierluigi Collina. Calvo, ojos enormes… y una mirada que paralizaba estadios.",
+    "start": 5.46,
+    "end": 10.84
+   },
+   {
+    "text": "Pitó la final del Mundial dos mil dos, Brasil contra Alemania.",
+    "start": 11.17,
+    "end": 14.8
+   },
+   {
+    "text": "Los jugadores más famosos del mundo bajaban la cabeza cuando él los miraba.",
+    "start": 15.12,
+    "end": 19.62
+   },
+   {
+    "text": "La FIFA lo eligió el mejor árbitro del mundo seis años seguidos.",
+    "start": 19.94,
+    "end": 23.64
+   },
+   {
+    "text": "¿Quién es el árbitro que más odias? Comenta y síguenos para más historias.",
+    "start": 23.96,
+    "end": 27.97
+   }
+  ],
+  "bpm": 128,
+  "voice": "piper"
  }
 }

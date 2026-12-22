@@ -9,7 +9,7 @@ YT['e990']=dict(kind='soccer',part='PARTE 6',series='SERIE ⚽ CLUB DE $1',label
      ('Y Fali Pelé al ataque, gracias Fabrizio.', G('¡FALI PELÉ!',[[0,[0,0]],[0.6,[1,0]]],team=0,idx=9,dist=16,sz=2)),
      ('Quedan solo seis lugares en la plantilla. Comenta tu nombre y posición. Parte siete: el partido contra el líder.', dict(type='outro'))])
 YT['e991']=dict(kind='soccer',part='PARTE 5',series='SERIE 🏟️ MI ESTADIO VACÍO',label='MI ESTADIO VACÍO · PARTE 5',
-   hud={'labels':['🔔 SUSCRIPTOR = FAN','❤️ LIKE = $1','💬 COMENTARIO = CANTO'],'like':'$258','fan':'581','jug':'18'},outro='PARTE 6 → SUSCRÍBETE',
+   hud={'labels':['🔔 SUSCRIPTOR = FAN','❤️ LIKE = $1','💬 COMENTARIO = CANTO'],'like':'581','fan':'$258','jug':'18'},outro='PARTE 6 → SUSCRÍBETE',
    beats=[('Mi estadio vacío ya tiene quinientos ochenta y un aficionados.', dict(type='crowd',scarf='#ffd400',score=[0,0],big='¡581 FANS!',bigSize=170)),
      ('Con doscientos cincuenta y ocho dólares prendimos la tercera torre de luces.', SK([(0,10,0,'c')],cam='wide',stamp='3 TORRES DE LUZ')),
      ('Omar, Kimberly y Tavo trajeron el canto: ¡Vamos, sí podemos!', SK([(0,10,0,'x')],cam='close',stamp='¡SÍ PODEMOS!')),

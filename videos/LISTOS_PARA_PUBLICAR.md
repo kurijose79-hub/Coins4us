@@ -511,5 +511,10 @@ Meta: 120. Fábrica: `videos/motor/p1new.sh <ids>` (voz Piper es_MX, render 3D, 
 | 502 | e791 | ¿La maestra vs portero pro? | afc7fe8a-50f3-4d49-abb2-8a88ab49439f |
 | 503 | e792 | ¿El bombero vs portero pro? | 0af4385b-0393-4f16-8fb7-cbb6792a48a4 |
 | 504 | e793 | ¿El elotero vs portero pro? | 02c0208f-2b30-43fc-933d-cd16d50fad0f |
+| 505 | e990 | CLub de $1 · parte 6: ¡ya tiene nombre! | d277494e-dfe7-4c3f-827e-cc0423afe038 |
+| 506 | e794 | ¿Mi hermano vs portero pro? | 0f512e9e-708c-43b4-b22d-a374ea807db6 |
+| 507 | e795 | ¿El chef vs portero pro? | d0824c8c-23bb-444b-8655-713893b1d822 |
+| 508 | e796 | ¿Mi tía vs portero pro? | 8fccbbd5-1089-4a95-91b2-10233691f747 |
+| 509 | e797 | ¿El velador vs portero pro? | 2d2c9c23-c3f6-4710-b9ea-d6ef18c6485b |
 
 > Video de prueba vidIQ IA (aprobado, 104 créditos): "El penal del abuelo" → videos/vidiq_ai/abuelo_penal.mp4 · https://assets.vidiq.com/compositions/ee22fcc7-43b9-4d5e-a9d1-61d66ed34a23/k16r93afbsmk3oy26kp7nk48.mp4
