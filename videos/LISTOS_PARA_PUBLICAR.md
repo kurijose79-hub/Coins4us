@@ -545,5 +545,8 @@ Meta: 120. Fábrica: `videos/motor/p1new.sh <ids>` (voz Piper es_MX, render 3D, 
 | 536 | e822 | ¿El chef vs el más rápido? | f94ac5e7-0247-4a36-a545-7168a13352f2 |
 | 537 | e823 | ¿Mi tía vs el más rápido? | c7aae6e1-3971-4d68-9c8a-c19b5d5237a6 |
 | 538 | e824 | ¿El velador vs el más rápido? | 63e78713-61fb-480f-9512-240a725ce1e1 |
+| 539 | e825 | ¿Mi papá vs el más rápido? | e9ede4be-97ac-4b63-8c8a-f55f88a1ba64 |
+| 540 | e826 | ¿El abuelo del dominó vs el más rápido? | 85a09873-e1c7-4c1b-8795-6648f4410fc4 |
+| 541 | e827 | ¿Mi abuelo vs el más rápido? | aa9572ef-91c5-4d1c-91ee-1eb0cf170627 |
 
 > Video de prueba vidIQ IA (aprobado, 104 créditos): "El penal del abuelo" → videos/vidiq_ai/abuelo_penal.mp4 · https://assets.vidiq.com/compositions/ee22fcc7-43b9-4d5e-a9d1-61d66ed34a23/k16r93afbsmk3oy26kp7nk48.mp4
