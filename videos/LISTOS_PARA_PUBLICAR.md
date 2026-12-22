@@ -499,5 +499,8 @@ Meta: 120. Fábrica: `videos/motor/p1new.sh <ids>` (voz Piper es_MX, render 3D, 
 | 490 | e778 | ¿Mi tío gol con ojos vendados? | ac011023-cc6b-440b-9749-39ff380da78c |
 | 491 | e780 | ¿El abuelo del parque le roba el balón a un pro? | 3e6379a5-83ef-4a33-bc15-547d81998750 |
 | 492 | e781 | ¿Mi abuelita le roba el balón a un pro? | dd2cbf99-d3ff-46c5-bf09-588a95a2c753 |
+| 493 | e782 | ¿El policía le roba el balón a un pro? | b2383f5e-0969-489f-84bc-106f331b3e62 |
+| 494 | e783 | ¿Mi prima le roba el balón a un pro? | 00ff3cd9-abaf-4c5c-b88a-bfb206bea54b |
+| 495 | e784 | ¿El taquero le roba el balón a un pro? | 1373fbc9-07ac-4da4-ba48-8f309c790bb2 |
 
 > Video de prueba vidIQ IA (aprobado, 104 créditos): "El penal del abuelo" → videos/vidiq_ai/abuelo_penal.mp4 · https://assets.vidiq.com/compositions/ee22fcc7-43b9-4d5e-a9d1-61d66ed34a23/k16r93afbsmk3oy26kp7nk48.mp4
