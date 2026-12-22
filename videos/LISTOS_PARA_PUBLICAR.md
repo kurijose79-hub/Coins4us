@@ -518,5 +518,11 @@ Meta: 120. Fábrica: `videos/motor/p1new.sh <ids>` (voz Piper es_MX, render 3D, 
 | 509 | e797 | ¿El velador vs portero pro? | 2d2c9c23-c3f6-4710-b9ea-d6ef18c6485b |
 | 510 | e991 | MI estadio vacío · parte 5: ¡ya somos 581! | a654d944-b3bb-4794-b217-cbd6806d8b2a |
 | 511 | e992 | ¡El árbitro más temido del futbol! | e726e5f4-a959-4b51-9b42-90d6349f199e |
+| 512 | e798 | ¿Mi papá vs portero pro? | 254f6f48-61e0-49bc-a5f6-ed295970f7b9 |
+| 513 | e799 | ¿El abuelo del dominó vs portero pro? | c792d14e-c43c-4491-9606-b9d78c547896 |
+| 514 | e800 | ¿La maestra 50 dominadas? | f7540b54-adba-4c3d-915f-700284ebc974 |
+| 515 | e801 | ¿El bombero 50 dominadas? | 9da5d2bb-62bb-462c-90f7-96ed769606e2 |
+| 516 | e802 | ¿El elotero 50 dominadas? | e92b5a4e-5534-4207-80de-31a0d286a95d |
+| 517 | e803 | ¿Mi hermano 50 dominadas? | 8bae32f7-23ef-4db4-bd4d-1ff710e0da73 |
 
 > Video de prueba vidIQ IA (aprobado, 104 créditos): "El penal del abuelo" → videos/vidiq_ai/abuelo_penal.mp4 · https://assets.vidiq.com/compositions/ee22fcc7-43b9-4d5e-a9d1-61d66ed34a23/k16r93afbsmk3oy26kp7nk48.mp4
