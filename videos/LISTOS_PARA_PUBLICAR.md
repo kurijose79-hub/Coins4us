@@ -516,5 +516,7 @@ Meta: 120. Fábrica: `videos/motor/p1new.sh <ids>` (voz Piper es_MX, render 3D, 
 | 507 | e795 | ¿El chef vs portero pro? | d0824c8c-23bb-444b-8655-713893b1d822 |
 | 508 | e796 | ¿Mi tía vs portero pro? | 8fccbbd5-1089-4a95-91b2-10233691f747 |
 | 509 | e797 | ¿El velador vs portero pro? | 2d2c9c23-c3f6-4710-b9ea-d6ef18c6485b |
+| 510 | e991 | MI estadio vacío · parte 5: ¡ya somos 581! | a654d944-b3bb-4794-b217-cbd6806d8b2a |
+| 511 | e992 | ¡El árbitro más temido del futbol! | e726e5f4-a959-4b51-9b42-90d6349f199e |
 
 > Video de prueba vidIQ IA (aprobado, 104 créditos): "El penal del abuelo" → videos/vidiq_ai/abuelo_penal.mp4 · https://assets.vidiq.com/compositions/ee22fcc7-43b9-4d5e-a9d1-61d66ed34a23/k16r93afbsmk3oy26kp7nk48.mp4
