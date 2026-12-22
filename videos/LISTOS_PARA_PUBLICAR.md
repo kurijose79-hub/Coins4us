@@ -527,5 +527,8 @@ Meta: 120. Fábrica: `videos/motor/p1new.sh <ids>` (voz Piper es_MX, render 3D, 
 | 518 | e804 | ¿El chef 50 dominadas? | 20d106f8-a10d-4817-8bf6-1f74b6f460d9 |
 | 519 | e805 | ¿Mi tía 50 dominadas? | 201c10da-eb2f-4eb4-bd08-c2b182dac566 |
 | 520 | e806 | ¿El velador 50 dominadas? | 45d5d959-b505-41d5-9301-026532985c68 |
+| 521 | e807 | ¿Mi papá 50 dominadas? | 600ade57-9c9b-4abe-8785-ba82de1d4f69 |
+| 522 | e808 | ¿El abuelo del dominó 50 dominadas? | a86aa4b2-8afa-4869-89f3-dd2229b5b1c0 |
+| 523 | e809 | ¿Mi abuelo 50 dominadas? | cc08c2eb-3c1c-4dc9-a431-ed4663307b12 |
 
 > Video de prueba vidIQ IA (aprobado, 104 créditos): "El penal del abuelo" → videos/vidiq_ai/abuelo_penal.mp4 · https://assets.vidiq.com/compositions/ee22fcc7-43b9-4d5e-a9d1-61d66ed34a23/k16r93afbsmk3oy26kp7nk48.mp4
