@@ -614,5 +614,8 @@ Meta: 120. Fábrica: `videos/motor/p1new.sh <ids>` (voz Piper es_MX, render 3D, 
 | 605 | e891 | ¿La maestra gol de chilena? | 4cbf7d25-d851-43c4-a67c-c50dfb44cf9f |
 | 606 | e892 | ¿El bombero gol de chilena? | da12ccba-f69b-4416-9737-3e3e9063f141 |
 | 607 | e893 | ¿El elotero gol de chilena? | 5a72a3ef-6d80-4e64-99f3-f69e3426ad0e |
+| 608 | e894 | ¿Mi hermano gol de chilena? | 9738d786-9830-45e1-9c0f-9eefdbd28689 |
+| 609 | e895 | ¿El chef gol de chilena? | 44c67fdc-0656-4a22-8727-d8fa2986ac82 |
+| 610 | e896 | ¿Mi tía gol de chilena? | cf3e4d07-6335-45dd-bdfb-deb9059d3a35 |
 
 > Video de prueba vidIQ IA (aprobado, 104 créditos): "El penal del abuelo" → videos/vidiq_ai/abuelo_penal.mp4 · https://assets.vidiq.com/compositions/ee22fcc7-43b9-4d5e-a9d1-61d66ed34a23/k16r93afbsmk3oy26kp7nk48.mp4
