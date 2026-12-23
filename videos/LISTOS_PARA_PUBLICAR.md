@@ -578,5 +578,8 @@ Meta: 120. Fábrica: `videos/motor/p1new.sh <ids>` (voz Piper es_MX, render 3D, 
 | 569 | e855 | ¿La maestra vs liniero de 150 kg? | 3fe8b972-53c9-43fc-8c94-cfbca2faeab2 |
 | 570 | e856 | ¿El bombero vs liniero de 150 kg? | 0a81601f-b08a-4308-8e50-c0d9f93e332d |
 | 571 | e857 | ¿El elotero vs liniero de 150 kg? | c1fb2679-e694-48ba-9fed-74d492b4c866 |
+| 572 | e858 | ¿Mi hermano vs liniero de 150 kg? | 0d5fdc89-c9a2-40e0-84d4-657e99d1b6fa |
+| 573 | e859 | ¿El chef vs liniero de 150 kg? | b9753a77-ffcc-4062-99e6-944fdd12b4e9 |
+| 574 | e860 | ¿El velador tiro libre al ángulo? | 05462bd0-dfbb-4f67-99cb-768ddd621a14 |
 
 > Video de prueba vidIQ IA (aprobado, 104 créditos): "El penal del abuelo" → videos/vidiq_ai/abuelo_penal.mp4 · https://assets.vidiq.com/compositions/ee22fcc7-43b9-4d5e-a9d1-61d66ed34a23/k16r93afbsmk3oy26kp7nk48.mp4
