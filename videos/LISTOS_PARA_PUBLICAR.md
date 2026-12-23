@@ -602,5 +602,8 @@ Meta: 120. Fábrica: `videos/motor/p1new.sh <ids>` (voz Piper es_MX, render 3D, 
 | 593 | e879 | ¿El velador 90 minutos sin parar? | d7400cff-f621-49b1-a996-e02881175aee |
 | 594 | e880 | ¿El abuelo del dominó vs niño de 10 años? | 0df29034-6c35-4b66-a300-b4aef707e74c |
 | 595 | e881 | ¿Mi abuelo vs niño de 10 años? | 80c72855-5f1f-4e3d-a2e2-a4465e0ca303 |
+| 596 | e882 | ¿La maestra vs niño de 10 años? | 9ed7673e-a3c5-423d-ae93-68a5a5d050ff |
+| 597 | e883 | ¿El bombero vs niño de 10 años? | bc32c231-5959-4c56-aaae-5a859e2da29e |
+| 598 | e884 | ¿El elotero vs niño de 10 años? | 35b988f5-1e8b-4ce2-923e-c4dbc979b08a |
 
 > Video de prueba vidIQ IA (aprobado, 104 créditos): "El penal del abuelo" → videos/vidiq_ai/abuelo_penal.mp4 · https://assets.vidiq.com/compositions/ee22fcc7-43b9-4d5e-a9d1-61d66ed34a23/k16r93afbsmk3oy26kp7nk48.mp4
