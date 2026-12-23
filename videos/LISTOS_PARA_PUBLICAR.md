@@ -623,5 +623,8 @@ Meta: 120. Fábrica: `videos/motor/p1new.sh <ids>` (voz Piper es_MX, render 3D, 
 | 614 | e900 | ¿La maestra 11 caños? | 9dece3e9-de39-4186-9e62-f102cd66e95a |
 | 615 | e901 | ¿El bombero 11 caños? | 78817f5d-8c81-49ec-810a-7c044bfa80f8 |
 | 616 | e902 | ¿El elotero 11 caños? | a1b480f5-cf89-43b0-af2b-5d01e92dab4c |
+| 617 | e903 | ¿Mi hermano 11 caños? | 60410f32-b93d-4b7d-bd5c-759e4addb53e |
+| 618 | e904 | ¿El chef 11 caños? | 14427bb9-240d-403c-8a9f-c5a4c540548d |
+| 619 | e905 | ¿Mi tía 11 caños? | 7c34aa23-de1e-41b3-ab6c-79975e056ecc |
 
 > Video de prueba vidIQ IA (aprobado, 104 créditos): "El penal del abuelo" → videos/vidiq_ai/abuelo_penal.mp4 · https://assets.vidiq.com/compositions/ee22fcc7-43b9-4d5e-a9d1-61d66ed34a23/k16r93afbsmk3oy26kp7nk48.mp4
