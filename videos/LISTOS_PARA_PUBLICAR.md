@@ -593,5 +593,8 @@ Meta: 120. Fábrica: `videos/motor/p1new.sh <ids>` (voz Piper es_MX, render 3D, 
 | 584 | e870 | ¿Mi papá 90 minutos sin parar? | 3defbd53-27b7-449d-8013-c43cd9e5e9d5 |
 | 585 | e871 | ¿El abuelo del dominó 90 minutos sin parar? | 57e8a09d-6b80-481d-b17a-a1db2b995677 |
 | 586 | e872 | ¿Mi abuelo 90 minutos sin parar? | d7f7d738-d80a-40c3-94a8-a791555ca6c4 |
+| 587 | e873 | ¿La maestra 90 minutos sin parar? | 66bb1ec5-eef5-4988-9c09-4b9c49044a6a |
+| 588 | e874 | ¿El bombero 90 minutos sin parar? | 27ef9f07-23d7-4945-8095-0489819f7702 |
+| 589 | e875 | ¿El elotero 90 minutos sin parar? | a2e57dfb-68c6-4a1a-8d58-7f8e41cf0d34 |
 
 > Video de prueba vidIQ IA (aprobado, 104 créditos): "El penal del abuelo" → videos/vidiq_ai/abuelo_penal.mp4 · https://assets.vidiq.com/compositions/ee22fcc7-43b9-4d5e-a9d1-61d66ed34a23/k16r93afbsmk3oy26kp7nk48.mp4
