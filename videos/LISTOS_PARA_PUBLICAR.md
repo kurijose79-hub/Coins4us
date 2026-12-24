@@ -695,5 +695,11 @@ Meta: 120. Fábrica: `videos/motor/p1new.sh <ids>` (voz Piper es_MX, render 3D, 
 | 686 | e972 | ¿Mi abuelo gol con ojos vendados? | 951901ac-aa6a-40de-9273-58b06bdc9c99 |
 | 687 | e973 | ¿La maestra gol con ojos vendados? | 3a7c3bc2-0986-494d-ae3c-2ce2358ce639 |
 | 688 | e974 | ¿El bombero gol con ojos vendados? | f490033b-de6d-4fdb-991a-3eed8a429a24 |
+| 689 | e975 | ¿El elotero gol con ojos vendados? | 1955212f-b30e-410d-be2a-09eeffdba1d8 |
+| 690 | e976 | ¿Mi hermano gol con ojos vendados? | 1c820a8f-6de2-4930-b840-c9b914049138 |
+| 691 | e977 | ¿El chef gol con ojos vendados? | 3cbe9bc6-9d8b-4339-9aaf-d0805c1781c2 |
+| 692 | e978 | ¿Mi tía gol con ojos vendados? | 407a1801-3805-42d9-a2f4-ea69e8be26d2 |
+| 693 | e979 | ¿El velador gol con ojos vendados? | a9281e92-8438-43ff-8469-cff1f60df2c4 |
+| 694 | e980 | ¿El abuelo del dominó le roba el balón a un pro? | aad41d21-5acd-4d53-a713-efd469e6a970 |
 
 > Video de prueba vidIQ IA (aprobado, 104 créditos): "El penal del abuelo" → videos/vidiq_ai/abuelo_penal.mp4 · https://assets.vidiq.com/compositions/ee22fcc7-43b9-4d5e-a9d1-61d66ed34a23/k16r93afbsmk3oy26kp7nk48.mp4
