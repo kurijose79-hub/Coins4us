@@ -674,5 +674,8 @@ Meta: 120. Fábrica: `videos/motor/p1new.sh <ids>` (voz Piper es_MX, render 3D, 
 | 665 | e951 | ¿El velador 40 yardas vs receptor? | bdbab02f-3088-4f08-9c09-69cdf5bed4f4 |
 | 666 | e952 | ¿Mi papá 40 yardas vs receptor? | 5a4cf06f-e083-4db2-9425-318e1f363468 |
 | 667 | e953 | ¿El abuelo del dominó 40 yardas vs receptor? | c2bcc066-dec7-4845-9992-85d98b51a3ad |
+| 668 | e954 | ¿Mi abuelo 40 yardas vs receptor? | 614ff506-de24-42c4-b160-fb99d81931cd |
+| 669 | e955 | ¿La maestra 40 yardas vs receptor? | cda103a0-6d4f-4a9e-a002-2d3cb3096d84 |
+| 670 | e956 | ¿El bombero 40 yardas vs receptor? | 60263b33-3cd5-48cb-acc9-9064cde43576 |
 
 > Video de prueba vidIQ IA (aprobado, 104 créditos): "El penal del abuelo" → videos/vidiq_ai/abuelo_penal.mp4 · https://assets.vidiq.com/compositions/ee22fcc7-43b9-4d5e-a9d1-61d66ed34a23/k16r93afbsmk3oy26kp7nk48.mp4
