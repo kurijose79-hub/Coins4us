@@ -677,5 +677,11 @@ Meta: 120. Fábrica: `videos/motor/p1new.sh <ids>` (voz Piper es_MX, render 3D, 
 | 668 | e954 | ¿Mi abuelo 40 yardas vs receptor? | 614ff506-de24-42c4-b160-fb99d81931cd |
 | 669 | e955 | ¿La maestra 40 yardas vs receptor? | cda103a0-6d4f-4a9e-a002-2d3cb3096d84 |
 | 670 | e956 | ¿El bombero 40 yardas vs receptor? | 60263b33-3cd5-48cb-acc9-9064cde43576 |
+| 671 | e957 | ¿El elotero 40 yardas vs receptor? | d43456ed-08ec-490f-a1f7-ccbad94adb43 |
+| 672 | e958 | ¿Mi hermano 40 yardas vs receptor? | e00adb84-2d5b-47fd-a892-fd8d51be672b |
+| 673 | e959 | ¿El chef 40 yardas vs receptor? | 1c6ea025-2d82-4cfc-8e66-1f84fd5ac2fc |
+| 674 | e960 | ¿El velador atrapada a una mano? | 2d21da41-2fc0-46a7-98c6-e905f69bd74f |
+| 675 | e961 | ¿Mi papá atrapada a una mano? | 930641fc-99e5-4f74-9b42-68a1992b6d3d |
+| 676 | e962 | ¿El abuelo del dominó atrapada a una mano? | fe722cbb-1c7c-4e12-b88c-9648bcf42d66 |
 
 > Video de prueba vidIQ IA (aprobado, 104 créditos): "El penal del abuelo" → videos/vidiq_ai/abuelo_penal.mp4 · https://assets.vidiq.com/compositions/ee22fcc7-43b9-4d5e-a9d1-61d66ed34a23/k16r93afbsmk3oy26kp7nk48.mp4
