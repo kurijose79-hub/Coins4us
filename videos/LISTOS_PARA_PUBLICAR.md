@@ -683,5 +683,11 @@ Meta: 120. Fábrica: `videos/motor/p1new.sh <ids>` (voz Piper es_MX, render 3D, 
 | 674 | e960 | ¿El velador atrapada a una mano? | 2d21da41-2fc0-46a7-98c6-e905f69bd74f |
 | 675 | e961 | ¿Mi papá atrapada a una mano? | 930641fc-99e5-4f74-9b42-68a1992b6d3d |
 | 676 | e962 | ¿El abuelo del dominó atrapada a una mano? | fe722cbb-1c7c-4e12-b88c-9648bcf42d66 |
+| 677 | e963 | ¿Mi abuelo atrapada a una mano? | 6c31950c-1077-4439-b772-b93c506c4896 |
+| 678 | e964 | ¿La maestra atrapada a una mano? | d279d4fa-1d1f-4aa3-b717-dceef6be493e |
+| 679 | e965 | ¿El bombero atrapada a una mano? | 53ed894a-39d3-4af7-8ed1-03816807e10b |
+| 680 | e966 | ¿El elotero atrapada a una mano? | 051fd3b4-9396-4812-925a-cc8dcd009924 |
+| 681 | e967 | ¿Mi hermano atrapada a una mano? | 33b499ec-3d73-440f-9a0b-3def711a0e97 |
+| 682 | e968 | ¿El chef atrapada a una mano? | fd3ba40b-9b90-4a62-ae5e-8c970121e0ff |
 
 > Video de prueba vidIQ IA (aprobado, 104 créditos): "El penal del abuelo" → videos/vidiq_ai/abuelo_penal.mp4 · https://assets.vidiq.com/compositions/ee22fcc7-43b9-4d5e-a9d1-61d66ed34a23/k16r93afbsmk3oy26kp7nk48.mp4
