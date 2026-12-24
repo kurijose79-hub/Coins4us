@@ -650,5 +650,8 @@ Meta: 120. Fábrica: `videos/motor/p1new.sh <ids>` (voz Piper es_MX, render 3D, 
 | 641 | e927 | ¿Mi abuelo vs su nieto? | e4423077-0707-4ffb-a138-cfc09e2ba88f |
 | 642 | e928 | ¿La maestra vs su nieto? | aafae14b-8577-47a3-ac1b-cfc7970411b1 |
 | 643 | e929 | ¿El bombero vs su nieto? | 83c13cfd-fa3f-43a1-a4bf-2c00ddd01ab5 |
+| 644 | e930 | ¿Mi hermano gol olímpico? | 5fbcceeb-caaa-48e3-93e4-1e2aa8038a6c |
+| 645 | e931 | ¿El chef gol olímpico? | 442e3e2f-582c-43f5-91f0-6435483c3a6a |
+| 646 | e932 | ¿Mi tía gol olímpico? | 8d20c1a7-7f13-4397-8d0f-1aceda66d95a |
 
 > Video de prueba vidIQ IA (aprobado, 104 créditos): "El penal del abuelo" → videos/vidiq_ai/abuelo_penal.mp4 · https://assets.vidiq.com/compositions/ee22fcc7-43b9-4d5e-a9d1-61d66ed34a23/k16r93afbsmk3oy26kp7nk48.mp4
