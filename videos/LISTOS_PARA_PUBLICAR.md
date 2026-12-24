@@ -689,5 +689,11 @@ Meta: 120. Fábrica: `videos/motor/p1new.sh <ids>` (voz Piper es_MX, render 3D, 
 | 680 | e966 | ¿El elotero atrapada a una mano? | 051fd3b4-9396-4812-925a-cc8dcd009924 |
 | 681 | e967 | ¿Mi hermano atrapada a una mano? | 33b499ec-3d73-440f-9a0b-3def711a0e97 |
 | 682 | e968 | ¿El chef atrapada a una mano? | fd3ba40b-9b90-4a62-ae5e-8c970121e0ff |
+| 683 | e969 | ¿Mi tía atrapada a una mano? | 2d3c312b-09fd-44f9-9bf7-cdf609562dae |
+| 684 | e970 | ¿Mi papá gol con ojos vendados? | 082bc4a8-c314-4a35-8800-6480d6c21fda |
+| 685 | e971 | ¿El abuelo del dominó gol con ojos vendados? | 21305469-88cf-4a83-abfe-fafc3b0593d4 |
+| 686 | e972 | ¿Mi abuelo gol con ojos vendados? | 951901ac-aa6a-40de-9273-58b06bdc9c99 |
+| 687 | e973 | ¿La maestra gol con ojos vendados? | 3a7c3bc2-0986-494d-ae3c-2ce2358ce639 |
+| 688 | e974 | ¿El bombero gol con ojos vendados? | f490033b-de6d-4fdb-991a-3eed8a429a24 |
 
 > Video de prueba vidIQ IA (aprobado, 104 créditos): "El penal del abuelo" → videos/vidiq_ai/abuelo_penal.mp4 · https://assets.vidiq.com/compositions/ee22fcc7-43b9-4d5e-a9d1-61d66ed34a23/k16r93afbsmk3oy26kp7nk48.mp4
