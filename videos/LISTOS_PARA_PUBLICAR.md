@@ -840,5 +840,11 @@ Meta: 120. Fábrica: `videos/motor/p1new.sh <ids>` (voz Piper es_MX, render 3D, 
 | 831 | e1227 | ¿El raspadero patada de 50 yardas? | 0bf4b4cf-55a6-4547-bf44-40b1c63546b4 |
 | 832 | e1228 | ¿Mi abuela patada de 50 yardas? | 55a74fcf-bbc9-496d-b71b-e783071b6679 |
 | 833 | e1229 | ¿El basurero patada de 50 yardas? | ddaf0821-1760-444b-afbd-62a748aafea7 |
+| 834 | e1230 | ¿La vecina vs su nieto? | 4bc88fe1-7d90-4907-98bf-61822d6e424e |
+| 835 | e1231 | ¿Mi primo vs su nieto? | d529e6df-cff7-4389-a57e-91d7cdfc7c82 |
+| 836 | e1232 | ¿El mariachi vs su nieto? | 4c0adeca-922f-4dbb-9ad0-8bbfc25243ac |
+| 837 | e1233 | ¿Mi mamá vs su nieto? | 38fab1d7-c983-427e-a3b3-4a6282584922 |
+| 838 | e1234 | ¿El dentista vs su nieto? | 0f0bd723-9a38-41f6-9447-ab8299e5b2f7 |
+| 839 | e1235 | ¿Mi hermanito vs su nieto? | 81e547ca-fcd4-454c-866e-2dc9ac50e5d2 |
 
 > Video de prueba vidIQ IA (aprobado, 104 créditos): "El penal del abuelo" → videos/vidiq_ai/abuelo_penal.mp4 · https://assets.vidiq.com/compositions/ee22fcc7-43b9-4d5e-a9d1-61d66ed34a23/k16r93afbsmk3oy26kp7nk48.mp4
