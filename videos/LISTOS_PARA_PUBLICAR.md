@@ -825,5 +825,11 @@ Meta: 120. Fábrica: `videos/motor/p1new.sh <ids>` (voz Piper es_MX, render 3D, 
 | 816 | e1212 | ¿La vecina 11 caños? | 8af0754e-b9c9-42d9-be16-e94eafe52176 |
 | 817 | e1213 | ¿Mi primo 11 caños? | f820beb0-1072-4a35-8dbb-5c391e23c8f4 |
 | 818 | e1214 | ¿El mariachi 11 caños? | e33535a6-ca49-45dc-83a0-63dac38a9d07 |
+| 819 | e1215 | ¿Mi mamá 11 caños? | c2cf7b9d-ca8c-4000-b447-3ea2022bfbdb |
+| 820 | e1216 | ¿El dentista 11 caños? | 3e33292b-5024-47ea-ae0d-c9aafb732d76 |
+| 821 | e1217 | ¿Mi hermanito 11 caños? | c93e756d-90b2-4d99-b7a7-a305a2e1a398 |
+| 822 | e1218 | ¿El raspadero 11 caños? | 364b738c-2fd6-4b71-bcdb-09d92d5a68c8 |
+| 823 | e1219 | ¿Mi abuela 11 caños? | bbf2c68b-d3a5-482e-9955-e3a4f0ee291c |
+| 824 | e1220 | ¿Mi cuñado patada de 50 yardas? | 8914c7a9-125e-4577-8f46-948dfdf282d8 |
 
 > Video de prueba vidIQ IA (aprobado, 104 créditos): "El penal del abuelo" → videos/vidiq_ai/abuelo_penal.mp4 · https://assets.vidiq.com/compositions/ee22fcc7-43b9-4d5e-a9d1-61d66ed34a23/k16r93afbsmk3oy26kp7nk48.mp4
