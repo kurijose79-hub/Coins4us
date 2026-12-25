@@ -749,5 +749,14 @@ Meta: 120. Fábrica: `videos/motor/p1new.sh <ids>` (voz Piper es_MX, render 3D, 
 | 740 | e1136 | ¿El raspadero vs el más rápido? | b140fdee-eb08-4fae-aaa7-cf636fb8c95b |
 | 741 | e1137 | ¿Mi abuela vs el más rápido? | c419f64c-de07-4507-b0c9-747b372b617e |
 | 742 | e1138 | ¿El basurero vs el más rápido? | 8a4d497f-2625-4496-9f83-5c825c777888 |
+| 743 | e1139 | ¿Mi cuñado vs el más rápido? | 514c1af7-853f-4d9e-a75f-cf4b8db3e9c3 |
+| 744 | e1140 | ¿Mi primo 10 penales seguidos? | a1709fbe-6b06-4fb1-a7b1-8bbe4b1df81d |
+| 745 | e1141 | ¿El mariachi 10 penales seguidos? | 20448730-242f-48d0-b463-c60d01cf903f |
+| 746 | e1142 | ¿Mi mamá 10 penales seguidos? | bcb465e2-b42b-4431-8bd3-365420b5631c |
+| 747 | e1143 | ¿El dentista 10 penales seguidos? | bbc56032-fc77-4925-8c25-2a69dc5ae28f |
+| 748 | e1144 | ¿Mi hermanito 10 penales seguidos? | 288035d7-2a6b-4407-ba8e-3a14d44e6e31 |
+| 749 | e1145 | ¿El raspadero 10 penales seguidos? | bc162e73-58c6-43f7-99d4-7fecf298c7fe |
+| 750 | e1146 | ¿Mi abuela 10 penales seguidos? | 057ea429-dab5-41bb-80f9-8dd12d18b992 |
+| 751 | e1147 | ¿El basurero 10 penales seguidos? | 9cb72486-5321-4845-a125-f926162df136 |
 
 > Video de prueba vidIQ IA (aprobado, 104 créditos): "El penal del abuelo" → videos/vidiq_ai/abuelo_penal.mp4 · https://assets.vidiq.com/compositions/ee22fcc7-43b9-4d5e-a9d1-61d66ed34a23/k16r93afbsmk3oy26kp7nk48.mp4
