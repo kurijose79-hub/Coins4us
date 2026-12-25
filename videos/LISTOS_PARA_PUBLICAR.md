@@ -831,5 +831,14 @@ Meta: 120. Fábrica: `videos/motor/p1new.sh <ids>` (voz Piper es_MX, render 3D, 
 | 822 | e1218 | ¿El raspadero 11 caños? | 364b738c-2fd6-4b71-bcdb-09d92d5a68c8 |
 | 823 | e1219 | ¿Mi abuela 11 caños? | bbf2c68b-d3a5-482e-9955-e3a4f0ee291c |
 | 824 | e1220 | ¿Mi cuñado patada de 50 yardas? | 8914c7a9-125e-4577-8f46-948dfdf282d8 |
+| 825 | e1221 | ¿La vecina patada de 50 yardas? | f901fa81-7ca8-4e99-ac34-4a0afda5b61d |
+| 826 | e1222 | ¿Mi primo patada de 50 yardas? | 7dbd5d7b-4eb8-4cb7-ab66-abb1619a8e60 |
+| 827 | e1223 | ¿El mariachi patada de 50 yardas? | 6f824c11-c268-47a1-a665-2b3b070898ee |
+| 828 | e1224 | ¿Mi mamá patada de 50 yardas? | 6ac04abc-aa3f-436e-a4c5-8afd2ca5c65e |
+| 829 | e1225 | ¿El dentista patada de 50 yardas? | 801127d7-892d-4a1f-b791-80cd1ca110ff |
+| 830 | e1226 | ¿Mi hermanito patada de 50 yardas? | 3213a68c-3a7b-44ab-93ab-cbfe846dc4d9 |
+| 831 | e1227 | ¿El raspadero patada de 50 yardas? | 0bf4b4cf-55a6-4547-bf44-40b1c63546b4 |
+| 832 | e1228 | ¿Mi abuela patada de 50 yardas? | 55a74fcf-bbc9-496d-b71b-e783071b6679 |
+| 833 | e1229 | ¿El basurero patada de 50 yardas? | ddaf0821-1760-444b-afbd-62a748aafea7 |
 
 > Video de prueba vidIQ IA (aprobado, 104 créditos): "El penal del abuelo" → videos/vidiq_ai/abuelo_penal.mp4 · https://assets.vidiq.com/compositions/ee22fcc7-43b9-4d5e-a9d1-61d66ed34a23/k16r93afbsmk3oy26kp7nk48.mp4
