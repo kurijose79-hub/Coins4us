@@ -777,5 +777,14 @@ Meta: 120. Fábrica: `videos/motor/p1new.sh <ids>` (voz Piper es_MX, render 3D, 
 | 768 | e1164 | ¿Mi abuela vs liniero de 150 kg? | 02faa605-922e-4613-ad72-6f40492027fb |
 | 769 | e1165 | ¿El basurero vs liniero de 150 kg? | 58513ebf-af24-41fa-bc35-a20b67c0eb98 |
 | 770 | e1166 | ¿Mi cuñado vs liniero de 150 kg? | ae4877f9-9cf6-4010-8ec7-b293e938e576 |
+| 771 | e1167 | ¿La vecina vs liniero de 150 kg? | 9c8c520e-64f1-4e91-a4ec-249e79e7aaf0 |
+| 772 | e1168 | ¿Mi primo vs liniero de 150 kg? | be9504f0-ee8d-4683-8d26-1b73fad68fd1 |
+| 773 | e1169 | ¿El mariachi vs liniero de 150 kg? | 63ac07cb-ab7d-4bd2-97b9-a37fe93704d2 |
+| 774 | e1170 | ¿El dentista tiro libre al ángulo? | 13a75b0c-418a-4a5e-b04f-50786c6e64df |
+| 775 | e1171 | ¿Mi hermanito tiro libre al ángulo? | 2d28ca4f-95c3-43c2-8ede-024997bf77d2 |
+| 776 | e1172 | ¿El raspadero tiro libre al ángulo? | 595ba024-c129-470d-91c2-e993d1cbd8bb |
+| 777 | e1173 | ¿Mi abuela tiro libre al ángulo? | 2b7d5833-8370-4be5-a1b6-6f0ae2d331fa |
+| 778 | e1174 | ¿El basurero tiro libre al ángulo? | 1fa64288-231c-4221-b65c-3b8178daca01 |
+| 779 | e1175 | ¿Mi cuñado tiro libre al ángulo? | 26da70fc-addf-4427-9a0d-3060f985e9fe |
 
 > Video de prueba vidIQ IA (aprobado, 104 créditos): "El penal del abuelo" → videos/vidiq_ai/abuelo_penal.mp4 · https://assets.vidiq.com/compositions/ee22fcc7-43b9-4d5e-a9d1-61d66ed34a23/k16r93afbsmk3oy26kp7nk48.mp4
