@@ -801,5 +801,11 @@ Meta: 120. Fábrica: `videos/motor/p1new.sh <ids>` (voz Piper es_MX, render 3D, 
 | 792 | e1188 | ¿Mi mamá 90 minutos sin parar? | b18fff1c-51ff-45c3-aa83-1cbc20304bd9 |
 | 793 | e1189 | ¿El dentista 90 minutos sin parar? | 4ad70211-3269-40f9-9a0f-db682e88df56 |
 | 794 | e1190 | ¿El raspadero vs niño de 10 años? | 02db7be2-d541-4c34-8aaf-82fbe21b678d |
+| 795 | e1191 | ¿Mi abuela vs niño de 10 años? | 2e8cebf9-87e9-4c8d-a593-25e08c60e36b |
+| 796 | e1192 | ¿El basurero vs niño de 10 años? | c3a9b7aa-8952-4b35-9457-28aa3ab44885 |
+| 797 | e1193 | ¿Mi cuñado vs niño de 10 años? | 2f6fd808-29fe-4e74-9aff-715b33de181b |
+| 798 | e1194 | ¿La vecina vs niño de 10 años? | bc668835-d176-48a0-9557-75ece7dadc26 |
+| 799 | e1195 | ¿Mi primo vs niño de 10 años? | 4ab60bb4-5632-436a-a5d9-72dbd6d67b9f |
+| 800 | e1196 | ¿El mariachi vs niño de 10 años? | 4c7542be-02bc-4987-baf3-adf3828b5096 |
 
 > Video de prueba vidIQ IA (aprobado, 104 créditos): "El penal del abuelo" → videos/vidiq_ai/abuelo_penal.mp4 · https://assets.vidiq.com/compositions/ee22fcc7-43b9-4d5e-a9d1-61d66ed34a23/k16r93afbsmk3oy26kp7nk48.mp4
