@@ -867,5 +867,11 @@ Meta: 120. Fábrica: `videos/motor/p1new.sh <ids>` (voz Piper es_MX, render 3D, 
 | 858 | e1254 | ¿El raspadero ataja a un pro? | cf5a6d8e-4bba-4621-be1c-0afb6389dd49 |
 | 859 | e1255 | ¿Mi abuela ataja a un pro? | 622f5c08-c33e-4bc3-9091-075cd297ebec |
 | 860 | e1256 | ¿El basurero ataja a un pro? | fb71e9db-978f-49d3-be93-701956ab2717 |
+| 861 | e1257 | ¿Mi cuñado ataja a un pro? | df6ec4b9-3398-4373-a496-a0868de0ff0a |
+| 862 | e1258 | ¿La vecina ataja a un pro? | 97463d10-4042-4afd-a2a3-43d5e8e02345 |
+| 863 | e1259 | ¿Mi primo ataja a un pro? | de9bae1e-dacb-4bd2-8afb-1932f4739d86 |
+| 864 | e1260 | ¿Mi mamá 40 yardas vs receptor? | f07fe748-12d2-4379-b858-6f332ec3e53b |
+| 865 | e1261 | ¿El dentista 40 yardas vs receptor? | 8fbd126a-a75e-4aea-8524-7417a2cba482 |
+| 866 | e1262 | ¿Mi hermanito 40 yardas vs receptor? | a5c1ad95-dd2f-4bd7-a5b1-e80d80e67c92 |
 
 > Video de prueba vidIQ IA (aprobado, 104 créditos): "El penal del abuelo" → videos/vidiq_ai/abuelo_penal.mp4 · https://assets.vidiq.com/compositions/ee22fcc7-43b9-4d5e-a9d1-61d66ed34a23/k16r93afbsmk3oy26kp7nk48.mp4
