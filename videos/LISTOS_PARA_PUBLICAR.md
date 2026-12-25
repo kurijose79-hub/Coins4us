@@ -758,5 +758,12 @@ Meta: 120. Fábrica: `videos/motor/p1new.sh <ids>` (voz Piper es_MX, render 3D, 
 | 749 | e1145 | ¿El raspadero 10 penales seguidos? | bc162e73-58c6-43f7-99d4-7fecf298c7fe |
 | 750 | e1146 | ¿Mi abuela 10 penales seguidos? | 057ea429-dab5-41bb-80f9-8dd12d18b992 |
 | 751 | e1147 | ¿El basurero 10 penales seguidos? | 9cb72486-5321-4845-a125-f926162df136 |
+| 752 | e1148 | ¿Mi cuñado 10 penales seguidos? | 0ef1b0c1-8ce4-43bf-ad11-481735e74c6e |
+| 753 | e1149 | ¿La vecina 10 penales seguidos? | db5eea21-5ed4-42d4-87b9-6972e15c58ca |
+| 754 | e1150 | ¿El mariachi pase de 60 yardas? | 69e35451-856e-46d8-bbc5-d916a7cc765b |
+| 755 | e1151 | ¿Mi mamá pase de 60 yardas? | 2a5b9585-eca6-454a-8cc3-0f8fe32e11b3 |
+| 756 | e1152 | ¿El dentista pase de 60 yardas? | 660add04-c9f9-4788-8ca2-3bc61e87b908 |
+| 757 | e1153 | ¿Mi hermanito pase de 60 yardas? | 50f995e6-41ab-4730-8af9-5d2103440775 |
+| 758 | e1154 | ¿El raspadero pase de 60 yardas? | 91c8c975-80c8-4458-9231-846b4a6e584b |
 
 > Video de prueba vidIQ IA (aprobado, 104 créditos): "El penal del abuelo" → videos/vidiq_ai/abuelo_penal.mp4 · https://assets.vidiq.com/compositions/ee22fcc7-43b9-4d5e-a9d1-61d66ed34a23/k16r93afbsmk3oy26kp7nk48.mp4
