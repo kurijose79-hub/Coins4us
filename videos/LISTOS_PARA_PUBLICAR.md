@@ -728,5 +728,14 @@ Meta: 120. Fábrica: `videos/motor/p1new.sh <ids>` (voz Piper es_MX, render 3D, 
 | 719 | e1115 | ¿Mi mamá 50 dominadas? | 60e56071-9914-441d-8b52-e732f6ed2b3d |
 | 720 | e1116 | ¿El dentista 50 dominadas? | 53a8d29d-b863-4816-8bb8-af939622727d |
 | 721 | e1117 | ¿Mi hermanito 50 dominadas? | 814ef8a3-dff6-43f4-a6f5-ea1e81bd2bcd |
+| 722 | e1118 | ¿El raspadero 50 dominadas? | bb7d0306-81b2-4455-bd49-afaf6d443e78 |
+| 723 | e1119 | ¿Mi abuela 50 dominadas? | b6c8954a-c205-4d2c-b579-03171396afa5 |
+| 724 | e1120 | ¿Mi cuñado gol de media cancha? | bea862cc-e8be-4828-bdba-a135174db078 |
+| 725 | e1121 | ¿La vecina gol de media cancha? | 669c2198-a3b7-41cf-b302-aa9b6833a489 |
+| 726 | e1122 | ¿Mi primo gol de media cancha? | 878d8cd1-811c-47e4-9f71-e3c61ee52695 |
+| 727 | e1123 | ¿El mariachi gol de media cancha? | 55f09766-2027-4c8e-ba0b-f863dc5c2454 |
+| 728 | e1124 | ¿Mi mamá gol de media cancha? | c005c743-9fa7-4703-a7d9-76ebe9106d2c |
+| 729 | e1125 | ¿El dentista gol de media cancha? | 01080a33-7c20-4a50-8856-359b68a6db65 |
+| 730 | e1126 | ¿Mi hermanito gol de media cancha? | 5a0fc0e4-fd8b-4f10-92dc-b43bb0957244 |
 
 > Video de prueba vidIQ IA (aprobado, 104 créditos): "El penal del abuelo" → videos/vidiq_ai/abuelo_penal.mp4 · https://assets.vidiq.com/compositions/ee22fcc7-43b9-4d5e-a9d1-61d66ed34a23/k16r93afbsmk3oy26kp7nk48.mp4
