@@ -707,5 +707,8 @@ Meta: 120. Fábrica: `videos/motor/p1new.sh <ids>` (voz Piper es_MX, render 3D, 
 | 698 | e984 | ¿El elotero le roba el balón a un pro? | 7fe14f5c-d31c-41dd-a032-2b111213fdd0 |
 | 699 | e985 | ¿Mi hermano le roba el balón a un pro? | 0dde0512-504e-471c-9544-6585947424dc |
 | 700 | e986 | ¿El chef le roba el balón a un pro? | 2ed67717-cc13-4ae7-a6ea-51fe56e8de76 |
+| 701 | e987 | ¿Mi tía le roba el balón a un pro? | 77238949-834a-4ac6-8d83-413f249eba01 |
+| 702 | e988 | ¿El velador le roba el balón a un pro? | c0e123a2-479e-4864-acac-f94d4a793f28 |
+| 703 | e989 | ¿Mi papá le roba el balón a un pro? | 88bc2950-7061-49a6-865d-9658c34472db |
 
 > Video de prueba vidIQ IA (aprobado, 104 créditos): "El penal del abuelo" → videos/vidiq_ai/abuelo_penal.mp4 · https://assets.vidiq.com/compositions/ee22fcc7-43b9-4d5e-a9d1-61d66ed34a23/k16r93afbsmk3oy26kp7nk48.mp4
