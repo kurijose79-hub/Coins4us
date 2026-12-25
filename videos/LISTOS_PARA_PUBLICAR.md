@@ -719,5 +719,14 @@ Meta: 120. Fábrica: `videos/motor/p1new.sh <ids>` (voz Piper es_MX, render 3D, 
 | 710 | e1106 | ¿Mi mamá vs portero pro? | 6c507b90-0c18-4df7-b572-d8f07d2dc92c |
 | 711 | e1107 | ¿El dentista vs portero pro? | 20f1037f-35ca-40bc-8bcd-b2e094239001 |
 | 712 | e1108 | ¿Mi hermanito vs portero pro? | 6c9f469c-d6d9-49b5-911e-310784b7a701 |
+| 713 | e1109 | ¿El raspadero vs portero pro? | 24e7f6c3-dfea-4103-bb4b-97d4583aecf0 |
+| 714 | e1110 | ¿El basurero 50 dominadas? | b4e4f471-f161-482e-a622-d90c694a9571 |
+| 715 | e1111 | ¿Mi cuñado 50 dominadas? | f87ce613-a395-40c5-baec-a1cbe63165a2 |
+| 716 | e1112 | ¿La vecina 50 dominadas? | 680c5057-66ee-426f-b53f-92bd0a79ddae |
+| 717 | e1113 | ¿Mi primo 50 dominadas? | edb486c1-23f1-4804-bdd4-33c42fc323dc |
+| 718 | e1114 | ¿El mariachi 50 dominadas? | 52204862-eab7-4fba-8bc7-e6ba393a21c0 |
+| 719 | e1115 | ¿Mi mamá 50 dominadas? | 60e56071-9914-441d-8b52-e732f6ed2b3d |
+| 720 | e1116 | ¿El dentista 50 dominadas? | 53a8d29d-b863-4816-8bb8-af939622727d |
+| 721 | e1117 | ¿Mi hermanito 50 dominadas? | 814ef8a3-dff6-43f4-a6f5-ea1e81bd2bcd |
 
 > Video de prueba vidIQ IA (aprobado, 104 créditos): "El penal del abuelo" → videos/vidiq_ai/abuelo_penal.mp4 · https://assets.vidiq.com/compositions/ee22fcc7-43b9-4d5e-a9d1-61d66ed34a23/k16r93afbsmk3oy26kp7nk48.mp4
