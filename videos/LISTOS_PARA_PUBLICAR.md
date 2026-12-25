@@ -807,5 +807,14 @@ Meta: 120. Fábrica: `videos/motor/p1new.sh <ids>` (voz Piper es_MX, render 3D, 
 | 798 | e1194 | ¿La vecina vs niño de 10 años? | bc668835-d176-48a0-9557-75ece7dadc26 |
 | 799 | e1195 | ¿Mi primo vs niño de 10 años? | 4ab60bb4-5632-436a-a5d9-72dbd6d67b9f |
 | 800 | e1196 | ¿El mariachi vs niño de 10 años? | 4c7542be-02bc-4987-baf3-adf3828b5096 |
+| 801 | e1197 | ¿Mi mamá vs niño de 10 años? | 055de849-64a3-4c33-9d85-d2edac731e7f |
+| 802 | e1198 | ¿El dentista vs niño de 10 años? | 3e4b2e46-da40-424b-8ba0-d094ed90ac46 |
+| 803 | e1199 | ¿Mi hermanito vs niño de 10 años? | 0337d220-6f30-405e-9572-17e9c3784988 |
+| 804 | e1200 | ¿Mi abuela gol de chilena? | d7dd2bb7-655d-45cc-9713-5ee95f600b15 |
+| 805 | e1201 | ¿El basurero gol de chilena? | 03fff550-373c-4447-af75-e40d06fcfe2a |
+| 806 | e1202 | ¿Mi cuñado gol de chilena? | 35bf5dd2-6d97-4f0b-9ce7-f603ca2abf00 |
+| 807 | e1203 | ¿La vecina gol de chilena? | 84a847e2-27b2-4b47-9197-e6d57a8286a7 |
+| 808 | e1204 | ¿Mi primo gol de chilena? | 6537f3a7-5c94-4190-b062-ae68811eeffd |
+| 809 | e1205 | ¿El mariachi gol de chilena? | 17d51e9e-06c1-47f0-97c2-d05c180ee36b |
 
 > Video de prueba vidIQ IA (aprobado, 104 créditos): "El penal del abuelo" → videos/vidiq_ai/abuelo_penal.mp4 · https://assets.vidiq.com/compositions/ee22fcc7-43b9-4d5e-a9d1-61d66ed34a23/k16r93afbsmk3oy26kp7nk48.mp4
