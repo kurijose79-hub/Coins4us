@@ -737,5 +737,11 @@ Meta: 120. Fábrica: `videos/motor/p1new.sh <ids>` (voz Piper es_MX, render 3D, 
 | 728 | e1124 | ¿Mi mamá gol de media cancha? | c005c743-9fa7-4703-a7d9-76ebe9106d2c |
 | 729 | e1125 | ¿El dentista gol de media cancha? | 01080a33-7c20-4a50-8856-359b68a6db65 |
 | 730 | e1126 | ¿Mi hermanito gol de media cancha? | 5a0fc0e4-fd8b-4f10-92dc-b43bb0957244 |
+| 731 | e1127 | ¿El raspadero gol de media cancha? | 60ccaf57-ab7b-4255-a655-82c80622ebac |
+| 732 | e1128 | ¿Mi abuela gol de media cancha? | 14a0194f-dd65-4578-a13a-2a4ce3789098 |
+| 733 | e1129 | ¿El basurero gol de media cancha? | 2355c76b-e495-4825-847c-41ef45287637 |
+| 734 | e1130 | ¿La vecina vs el más rápido? | 7c6f12ec-7db7-46f5-9fdd-3c4bf3ce25a4 |
+| 735 | e1131 | ¿Mi primo vs el más rápido? | d1111dd6-fb89-4373-9082-32c0bd2300cc |
+| 736 | e1132 | ¿El mariachi vs el más rápido? | fbee3ff7-cf46-44d6-90ac-a3e6940a06f6 |
 
 > Video de prueba vidIQ IA (aprobado, 104 créditos): "El penal del abuelo" → videos/vidiq_ai/abuelo_penal.mp4 · https://assets.vidiq.com/compositions/ee22fcc7-43b9-4d5e-a9d1-61d66ed34a23/k16r93afbsmk3oy26kp7nk48.mp4
