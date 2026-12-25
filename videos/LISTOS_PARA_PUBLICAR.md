@@ -858,5 +858,14 @@ Meta: 120. Fábrica: `videos/motor/p1new.sh <ids>` (voz Piper es_MX, render 3D, 
 | 849 | e1245 | ¿El raspadero gol olímpico? | 50f829d1-187e-492a-90ba-129a483adb31 |
 | 850 | e1246 | ¿Mi abuela gol olímpico? | 0dfd6bee-fc17-4bce-88a0-618a6571d145 |
 | 851 | e1247 | ¿El basurero gol olímpico? | a84f302c-f64f-46ec-b660-245d8584d8a7 |
+| 852 | e1248 | ¿Mi cuñado gol olímpico? | ed6a382b-e941-4364-895c-14068469db1d |
+| 853 | e1249 | ¿La vecina gol olímpico? | 1a5c7107-3d37-4fd4-8b23-ff69898488b6 |
+| 854 | e1250 | ¿El mariachi ataja a un pro? | 2853971c-b558-4fc7-b872-ed56f828e41f |
+| 855 | e1251 | ¿Mi mamá ataja a un pro? | 9f31e6fd-ea74-483d-bc61-3e939f86aff8 |
+| 856 | e1252 | ¿El dentista ataja a un pro? | f71ccbcf-0db4-49bb-b9ed-08c6865d8636 |
+| 857 | e1253 | ¿Mi hermanito ataja a un pro? | c49ced09-3565-4bde-8d78-3f3587751cff |
+| 858 | e1254 | ¿El raspadero ataja a un pro? | cf5a6d8e-4bba-4621-be1c-0afb6389dd49 |
+| 859 | e1255 | ¿Mi abuela ataja a un pro? | 622f5c08-c33e-4bc3-9091-075cd297ebec |
+| 860 | e1256 | ¿El basurero ataja a un pro? | fb71e9db-978f-49d3-be93-701956ab2717 |
 
 > Video de prueba vidIQ IA (aprobado, 104 créditos): "El penal del abuelo" → videos/vidiq_ai/abuelo_penal.mp4 · https://assets.vidiq.com/compositions/ee22fcc7-43b9-4d5e-a9d1-61d66ed34a23/k16r93afbsmk3oy26kp7nk48.mp4
