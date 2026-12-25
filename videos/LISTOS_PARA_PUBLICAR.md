@@ -816,5 +816,14 @@ Meta: 120. Fábrica: `videos/motor/p1new.sh <ids>` (voz Piper es_MX, render 3D, 
 | 807 | e1203 | ¿La vecina gol de chilena? | 84a847e2-27b2-4b47-9197-e6d57a8286a7 |
 | 808 | e1204 | ¿Mi primo gol de chilena? | 6537f3a7-5c94-4190-b062-ae68811eeffd |
 | 809 | e1205 | ¿El mariachi gol de chilena? | 17d51e9e-06c1-47f0-97c2-d05c180ee36b |
+| 810 | e1206 | ¿Mi mamá gol de chilena? | 4eaef13d-5e34-4ab9-ba0e-6cfa2135b7c0 |
+| 811 | e1207 | ¿El dentista gol de chilena? | 2ecbc6ed-9122-4af2-85a7-db5608ac39ae |
+| 812 | e1208 | ¿Mi hermanito gol de chilena? | 12ca890e-3848-46f5-9504-18f56271a0e2 |
+| 813 | e1209 | ¿El raspadero gol de chilena? | f7069b0d-7a88-4f86-9d05-33e141cd6bf8 |
+| 814 | e1210 | ¿El basurero 11 caños? | 5f219a25-dc2c-478a-b5a6-26000015e6ca |
+| 815 | e1211 | ¿Mi cuñado 11 caños? | 8c73e22c-4b00-4f35-8a63-dd62d108f354 |
+| 816 | e1212 | ¿La vecina 11 caños? | 8af0754e-b9c9-42d9-be16-e94eafe52176 |
+| 817 | e1213 | ¿Mi primo 11 caños? | f820beb0-1072-4a35-8dbb-5c391e23c8f4 |
+| 818 | e1214 | ¿El mariachi 11 caños? | e33535a6-ca49-45dc-83a0-63dac38a9d07 |
 
 > Video de prueba vidIQ IA (aprobado, 104 créditos): "El penal del abuelo" → videos/vidiq_ai/abuelo_penal.mp4 · https://assets.vidiq.com/compositions/ee22fcc7-43b9-4d5e-a9d1-61d66ed34a23/k16r93afbsmk3oy26kp7nk48.mp4
