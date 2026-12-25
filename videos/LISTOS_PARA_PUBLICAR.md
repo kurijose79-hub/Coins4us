@@ -743,5 +743,11 @@ Meta: 120. Fábrica: `videos/motor/p1new.sh <ids>` (voz Piper es_MX, render 3D, 
 | 734 | e1130 | ¿La vecina vs el más rápido? | 7c6f12ec-7db7-46f5-9fdd-3c4bf3ce25a4 |
 | 735 | e1131 | ¿Mi primo vs el más rápido? | d1111dd6-fb89-4373-9082-32c0bd2300cc |
 | 736 | e1132 | ¿El mariachi vs el más rápido? | fbee3ff7-cf46-44d6-90ac-a3e6940a06f6 |
+| 737 | e1133 | ¿Mi mamá vs el más rápido? | 056d802e-a7d0-44a1-b018-de2d12d5a47d |
+| 738 | e1134 | ¿El dentista vs el más rápido? | fc67619f-af0f-4563-9088-e264944b2fa6 |
+| 739 | e1135 | ¿Mi hermanito vs el más rápido? | 5d3d12e9-81be-478b-9501-d6ae03cc9e00 |
+| 740 | e1136 | ¿El raspadero vs el más rápido? | b140fdee-eb08-4fae-aaa7-cf636fb8c95b |
+| 741 | e1137 | ¿Mi abuela vs el más rápido? | c419f64c-de07-4507-b0c9-747b372b617e |
+| 742 | e1138 | ¿El basurero vs el más rápido? | 8a4d497f-2625-4496-9f83-5c825c777888 |
 
 > Video de prueba vidIQ IA (aprobado, 104 créditos): "El penal del abuelo" → videos/vidiq_ai/abuelo_penal.mp4 · https://assets.vidiq.com/compositions/ee22fcc7-43b9-4d5e-a9d1-61d66ed34a23/k16r93afbsmk3oy26kp7nk48.mp4
