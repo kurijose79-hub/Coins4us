@@ -771,5 +771,11 @@ Meta: 120. Fábrica: `videos/motor/p1new.sh <ids>` (voz Piper es_MX, render 3D, 
 | 762 | e1158 | ¿La vecina pase de 60 yardas? | 26b5f947-ab17-4ace-8dc0-eff7a89c91ed |
 | 763 | e1159 | ¿Mi primo pase de 60 yardas? | 9deb7d74-d1b6-483a-9fdf-cc9b75466aae |
 | 764 | e1160 | ¿Mi mamá vs liniero de 150 kg? | 25989a6e-0386-450d-9ea8-8a3266bc21f9 |
+| 765 | e1161 | ¿El dentista vs liniero de 150 kg? | 585f2d55-603b-43ec-abf9-a83d9058cd6b |
+| 766 | e1162 | ¿Mi hermanito vs liniero de 150 kg? | c8776b63-d796-4791-bbb7-01cc807e5979 |
+| 767 | e1163 | ¿El raspadero vs liniero de 150 kg? | 6e484ff3-5996-4d34-a524-c6984163e68b |
+| 768 | e1164 | ¿Mi abuela vs liniero de 150 kg? | 02faa605-922e-4613-ad72-6f40492027fb |
+| 769 | e1165 | ¿El basurero vs liniero de 150 kg? | 58513ebf-af24-41fa-bc35-a20b67c0eb98 |
+| 770 | e1166 | ¿Mi cuñado vs liniero de 150 kg? | ae4877f9-9cf6-4010-8ec7-b293e938e576 |
 
 > Video de prueba vidIQ IA (aprobado, 104 créditos): "El penal del abuelo" → videos/vidiq_ai/abuelo_penal.mp4 · https://assets.vidiq.com/compositions/ee22fcc7-43b9-4d5e-a9d1-61d66ed34a23/k16r93afbsmk3oy26kp7nk48.mp4
