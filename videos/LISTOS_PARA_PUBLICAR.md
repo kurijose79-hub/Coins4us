@@ -792,5 +792,14 @@ Meta: 120. Fábrica: `videos/motor/p1new.sh <ids>` (voz Piper es_MX, render 3D, 
 | 783 | e1179 | ¿Mi mamá tiro libre al ángulo? | be4f310e-5441-4469-8743-97ec17131866 |
 | 784 | e1180 | ¿Mi hermanito 90 minutos sin parar? | ad800278-664d-4bf8-94f1-5eacf5b496f3 |
 | 785 | e1181 | ¿El raspadero 90 minutos sin parar? | 602d732b-993a-41b4-b835-3900b17a3af4 |
+| 786 | e1182 | ¿Mi abuela 90 minutos sin parar? | 58dfb615-c9c1-4ca9-8b2b-21afa8a67162 |
+| 787 | e1183 | ¿El basurero 90 minutos sin parar? | 0e9e8661-03b3-4952-accb-9209c8987e49 |
+| 788 | e1184 | ¿Mi cuñado 90 minutos sin parar? | 9e32a8d2-f564-4aff-9e81-4aabb43439d6 |
+| 789 | e1185 | ¿La vecina 90 minutos sin parar? | 309c315d-c5b7-4674-8a61-b0761b6491b3 |
+| 790 | e1186 | ¿Mi primo 90 minutos sin parar? | 775f6d47-ea66-4882-99bb-ad3e096a4847 |
+| 791 | e1187 | ¿El mariachi 90 minutos sin parar? | 120ab7e0-6573-4249-a980-95146baa8be4 |
+| 792 | e1188 | ¿Mi mamá 90 minutos sin parar? | b18fff1c-51ff-45c3-aa83-1cbc20304bd9 |
+| 793 | e1189 | ¿El dentista 90 minutos sin parar? | 4ad70211-3269-40f9-9a0f-db682e88df56 |
+| 794 | e1190 | ¿El raspadero vs niño de 10 años? | 02db7be2-d541-4c34-8aaf-82fbe21b678d |
 
 > Video de prueba vidIQ IA (aprobado, 104 créditos): "El penal del abuelo" → videos/vidiq_ai/abuelo_penal.mp4 · https://assets.vidiq.com/compositions/ee22fcc7-43b9-4d5e-a9d1-61d66ed34a23/k16r93afbsmk3oy26kp7nk48.mp4
