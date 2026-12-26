@@ -948,5 +948,14 @@ Meta: 120. Fábrica: `videos/motor/p1new.sh <ids>` (voz Piper es_MX, render 3D, 
 | 939 | e1335 | ¿Mi hermanito touchdown sin que lo toquen? | b23b28bf-82ca-4f71-9968-5d18a851df04 |
 | 940 | e1336 | ¿El raspadero touchdown sin que lo toquen? | 3065dd79-0d6f-4690-899c-01ce9b8b1f32 |
 | 941 | e1337 | ¿Mi abuela touchdown sin que lo toquen? | 9853a313-3d32-4ede-af07-9ccb9ad7c56c |
+| 942 | e1338 | ¿El basurero touchdown sin que lo toquen? | c2f48002-9b97-4a3f-a8cd-075e1d53b1ae |
+| 943 | e1339 | ¿Mi cuñado touchdown sin que lo toquen? | d3a7c95c-17d6-441a-9779-94b7b0915b65 |
+| 944 | e1340 | ¿Mi tío vs portero pro? | 02364bd2-ea5d-4037-80ca-599f4bedf350 |
+| 945 | e1341 | ¿La maestra vs portero pro? | d0255c12-fbd8-45b5-8bbe-1b27cde5b0be |
+| 946 | e1342 | ¿Mi abuelo vs portero pro? | f75658c2-72e9-43b0-a853-ac82ecc6fb9c |
+| 947 | e1343 | ¿El cartero vs portero pro? | 1d6fb3ec-a805-4962-81ed-167b56b31213 |
+| 948 | e1344 | ¿Mi hermana vs portero pro? | c795aa0a-a748-4dbb-9ce0-6a5d43d3248f |
+| 949 | e1345 | ¿El tamalero vs portero pro? | 9d0b0d38-d469-47f7-aeea-0ddd3d78eafe |
+| 950 | e1346 | ¿Mi papá vs portero pro? | da162f5b-044e-4091-8c7d-fd02a118fb74 |
 
 > Video de prueba vidIQ IA (aprobado, 104 créditos): "El penal del abuelo" → videos/vidiq_ai/abuelo_penal.mp4 · https://assets.vidiq.com/compositions/ee22fcc7-43b9-4d5e-a9d1-61d66ed34a23/k16r93afbsmk3oy26kp7nk48.mp4
