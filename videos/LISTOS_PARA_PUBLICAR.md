@@ -909,5 +909,14 @@ Meta: 120. Fábrica: `videos/motor/p1new.sh <ids>` (voz Piper es_MX, render 3D, 
 | 900 | e1296 | ¿El mariachi le roba el balón a un pro? | 5077c38c-70d5-4078-adb1-d93e51cf5046 |
 | 901 | e1297 | ¿Mi mamá le roba el balón a un pro? | b4fd2387-4847-4a0b-9378-489bc32d2391 |
 | 902 | e1298 | ¿El dentista le roba el balón a un pro? | d3187cf9-4721-4652-97d7-834154f29671 |
+| 903 | e1299 | ¿Mi hermanito le roba el balón a un pro? | 566c3888-f981-459c-9ed2-032c0e5b13c4 |
+| 904 | e1300 | ¿Mi abuela juega sin zapatos? | b87bcebf-ae7d-4095-9b7b-aa30af339c0c |
+| 905 | e1301 | ¿El basurero juega sin zapatos? | f6bbc0c3-654e-4d27-806d-05f28a7a157f |
+| 906 | e1302 | ¿Mi cuñado juega sin zapatos? | 81c2c419-39a5-4858-88e9-b4b6ef8a83fa |
+| 907 | e1303 | ¿La vecina juega sin zapatos? | 92dc6eb5-4d1d-4b0b-89f1-873e29e95b73 |
+| 908 | e1304 | ¿Mi primo juega sin zapatos? | 10637bf4-71e3-4c96-a434-cbd6f9700b1f |
+| 909 | e1305 | ¿El mariachi juega sin zapatos? | efb78a02-7ac2-43ab-ab09-6b49c5b251de |
+| 910 | e1306 | ¿Mi mamá juega sin zapatos? | a66df31c-c736-421f-a4f7-eefdb4b5a461 |
+| 911 | e1307 | ¿El dentista juega sin zapatos? | d7e636d8-b3d0-4cd8-9e3f-c41e93f5fbd5 |
 
 > Video de prueba vidIQ IA (aprobado, 104 créditos): "El penal del abuelo" → videos/vidiq_ai/abuelo_penal.mp4 · https://assets.vidiq.com/compositions/ee22fcc7-43b9-4d5e-a9d1-61d66ed34a23/k16r93afbsmk3oy26kp7nk48.mp4
