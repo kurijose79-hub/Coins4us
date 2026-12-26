@@ -975,5 +975,11 @@ Meta: 120. Fábrica: `videos/motor/p1new.sh <ids>` (voz Piper es_MX, render 3D, 
 | 966 | e1362 | ¿Mi hermana gol de media cancha? | 98099eda-a53b-42e2-84cd-5e478879021f |
 | 967 | e1363 | ¿El tamalero gol de media cancha? | 2e81a734-c8c4-49b2-8d86-0d174302bd80 |
 | 968 | e1364 | ¿Mi papá gol de media cancha? | 559ae9c8-07a1-4abf-937b-a3751275305c |
+| 969 | e1365 | ¿La enfermera gol de media cancha? | 724f28e9-3ad8-4e21-a201-71734a45b4f8 |
+| 970 | e1366 | ¿Mi sobrino gol de media cancha? | 5499748f-5e56-48c7-82ac-22d83d3ca2d3 |
+| 971 | e1367 | ¿El policía gol de media cancha? | a70a9c80-7b11-463a-b88c-9a6b6ab492f3 |
+| 972 | e1368 | ¿Mi tío gol de media cancha? | 69f93e10-09a3-4b99-9666-c45d0edbe8af |
+| 973 | e1369 | ¿La maestra gol de media cancha? | 08a8acee-86de-4282-93df-0b72e000602f |
+| 974 | e1370 | ¿El cartero vs el más rápido? | e942bbda-efea-4da8-be4d-a33290517d1c |
 
 > Video de prueba vidIQ IA (aprobado, 104 créditos): "El penal del abuelo" → videos/vidiq_ai/abuelo_penal.mp4 · https://assets.vidiq.com/compositions/ee22fcc7-43b9-4d5e-a9d1-61d66ed34a23/k16r93afbsmk3oy26kp7nk48.mp4
