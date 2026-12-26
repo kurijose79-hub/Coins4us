@@ -942,5 +942,11 @@ Meta: 120. Fábrica: `videos/motor/p1new.sh <ids>` (voz Piper es_MX, render 3D, 
 | 933 | e1329 | ¿El basurero gana sin tocar el balón? | 94aad928-1487-4dd3-b308-98cfbe190989 |
 | 934 | e1330 | ¿La vecina touchdown sin que lo toquen? | 8dba79f6-26e9-4e20-b76d-d358cc3db1b0 |
 | 935 | e1331 | ¿Mi primo touchdown sin que lo toquen? | 09d0e55b-7471-418d-8f46-eac4ca7c011c |
+| 936 | e1332 | ¿El mariachi touchdown sin que lo toquen? | c86836c2-d044-4cc5-9b52-d995a62eec25 |
+| 937 | e1333 | ¿Mi mamá touchdown sin que lo toquen? | fb07dbb7-ecab-4009-9957-540a110b5db7 |
+| 938 | e1334 | ¿El dentista touchdown sin que lo toquen? | a5bdf9a2-ace5-469b-9e60-18d955923fd9 |
+| 939 | e1335 | ¿Mi hermanito touchdown sin que lo toquen? | b23b28bf-82ca-4f71-9968-5d18a851df04 |
+| 940 | e1336 | ¿El raspadero touchdown sin que lo toquen? | 3065dd79-0d6f-4690-899c-01ce9b8b1f32 |
+| 941 | e1337 | ¿Mi abuela touchdown sin que lo toquen? | 9853a313-3d32-4ede-af07-9ccb9ad7c56c |
 
 > Video de prueba vidIQ IA (aprobado, 104 créditos): "El penal del abuelo" → videos/vidiq_ai/abuelo_penal.mp4 · https://assets.vidiq.com/compositions/ee22fcc7-43b9-4d5e-a9d1-61d66ed34a23/k16r93afbsmk3oy26kp7nk48.mp4
