@@ -903,5 +903,11 @@ Meta: 120. Fábrica: `videos/motor/p1new.sh <ids>` (voz Piper es_MX, render 3D, 
 | 894 | e1290 | ¿El raspadero le roba el balón a un pro? | 0575d0fb-78dc-4f1d-8661-8915aa97ecee |
 | 895 | e1291 | ¿Mi abuela le roba el balón a un pro? | ed2533c1-9ed1-4e3a-bd36-000f525cb76b |
 | 896 | e1292 | ¿El basurero le roba el balón a un pro? | 4eb3ca39-4093-446f-b779-6ab155a8bb85 |
+| 897 | e1293 | ¿Mi cuñado le roba el balón a un pro? | 1003540a-0ab3-4cba-b71e-7f60f00a3755 |
+| 898 | e1294 | ¿La vecina le roba el balón a un pro? | d28f011c-0a3c-445e-8624-e7ffcd8db981 |
+| 899 | e1295 | ¿Mi primo le roba el balón a un pro? | 913e3642-16eb-4b92-82ba-04cf4aa6977c |
+| 900 | e1296 | ¿El mariachi le roba el balón a un pro? | 5077c38c-70d5-4078-adb1-d93e51cf5046 |
+| 901 | e1297 | ¿Mi mamá le roba el balón a un pro? | b4fd2387-4847-4a0b-9378-489bc32d2391 |
+| 902 | e1298 | ¿El dentista le roba el balón a un pro? | d3187cf9-4721-4652-97d7-834154f29671 |
 
 > Video de prueba vidIQ IA (aprobado, 104 créditos): "El penal del abuelo" → videos/vidiq_ai/abuelo_penal.mp4 · https://assets.vidiq.com/compositions/ee22fcc7-43b9-4d5e-a9d1-61d66ed34a23/k16r93afbsmk3oy26kp7nk48.mp4
