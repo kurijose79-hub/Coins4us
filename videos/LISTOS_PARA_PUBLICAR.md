@@ -1002,5 +1002,11 @@ Meta: 120. Fábrica: `videos/motor/p1new.sh <ids>` (voz Piper es_MX, render 3D, 
 | 993 | e1389 | ¿El cartero 10 penales seguidos? | 04ea0a4e-4c88-45cd-8de5-59c094d86107 |
 | 994 | e1390 | ¿El tamalero pase de 60 yardas? | ba380a13-86d5-48a6-b17f-7780764d5c29 |
 | 995 | e1391 | ¿Mi papá pase de 60 yardas? | 718ea381-6f71-470d-bdda-8bab9aac34a5 |
+| 996 | e1392 | ¿La enfermera pase de 60 yardas? | 3e054e3e-7e42-4d4a-a426-948424a5986b |
+| 997 | e1393 | ¿Mi sobrino pase de 60 yardas? | 9cc8281e-dae3-4580-bf43-7f1114a0212c |
+| 998 | e1394 | ¿El policía pase de 60 yardas? | d1d48c7d-321e-4878-ab22-a60d267db281 |
+| 999 | e1395 | ¿Mi tío pase de 60 yardas? | 1a114403-8348-4d82-9e54-a4c00b1be5bb |
+| 1000 | e1396 | ¿La maestra pase de 60 yardas? | 7ea683b1-89c1-462f-a384-2ee39ee5a269 |
+| 1001 | e1397 | ¿Mi abuelo pase de 60 yardas? | d9d872be-35a0-40ab-a85c-e2ba80ec2c82 |
 
 > Video de prueba vidIQ IA (aprobado, 104 créditos): "El penal del abuelo" → videos/vidiq_ai/abuelo_penal.mp4 · https://assets.vidiq.com/compositions/ee22fcc7-43b9-4d5e-a9d1-61d66ed34a23/k16r93afbsmk3oy26kp7nk48.mp4
