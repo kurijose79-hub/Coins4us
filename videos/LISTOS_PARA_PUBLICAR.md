@@ -879,5 +879,11 @@ Meta: 120. Fábrica: `videos/motor/p1new.sh <ids>` (voz Piper es_MX, render 3D, 
 | 870 | e1266 | ¿Mi cuñado 40 yardas vs receptor? | 7d4626ca-3d11-4064-8272-4657300c47c7 |
 | 871 | e1267 | ¿La vecina 40 yardas vs receptor? | 17b10824-a978-4221-8298-0d36d6166b06 |
 | 872 | e1268 | ¿Mi primo 40 yardas vs receptor? | 1c60330b-561a-4266-a666-050f606ce3c4 |
+| 873 | e1269 | ¿El mariachi 40 yardas vs receptor? | 639a18fc-d65e-4396-b396-50f0e571b467 |
+| 874 | e1270 | ¿El dentista atrapada a una mano? | 5be7e305-5bd0-444e-9e0f-b43d2878458b |
+| 875 | e1271 | ¿Mi hermanito atrapada a una mano? | 918519c8-6305-4150-aec6-95072679eb0d |
+| 876 | e1272 | ¿El raspadero atrapada a una mano? | 60a24013-b9f0-4bcd-8c8d-5544e7abaa6e |
+| 877 | e1273 | ¿Mi abuela atrapada a una mano? | 1099ea99-c298-4a93-a826-3808e95324f4 |
+| 878 | e1274 | ¿El basurero atrapada a una mano? | 287ee08e-f678-45bd-8129-4d012cf70cd2 |
 
 > Video de prueba vidIQ IA (aprobado, 104 créditos): "El penal del abuelo" → videos/vidiq_ai/abuelo_penal.mp4 · https://assets.vidiq.com/compositions/ee22fcc7-43b9-4d5e-a9d1-61d66ed34a23/k16r93afbsmk3oy26kp7nk48.mp4
