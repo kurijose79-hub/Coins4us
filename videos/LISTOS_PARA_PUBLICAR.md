@@ -885,5 +885,11 @@ Meta: 120. Fábrica: `videos/motor/p1new.sh <ids>` (voz Piper es_MX, render 3D, 
 | 876 | e1272 | ¿El raspadero atrapada a una mano? | 60a24013-b9f0-4bcd-8c8d-5544e7abaa6e |
 | 877 | e1273 | ¿Mi abuela atrapada a una mano? | 1099ea99-c298-4a93-a826-3808e95324f4 |
 | 878 | e1274 | ¿El basurero atrapada a una mano? | 287ee08e-f678-45bd-8129-4d012cf70cd2 |
+| 879 | e1275 | ¿Mi cuñado atrapada a una mano? | 2d8deb64-1c0f-4160-b5a6-1e151c74d01c |
+| 880 | e1276 | ¿La vecina atrapada a una mano? | fe5817fc-b772-4660-82ee-c88e561e697a |
+| 881 | e1277 | ¿Mi primo atrapada a una mano? | 0853962d-6a56-4826-93cc-7c3d729ecd75 |
+| 882 | e1278 | ¿El mariachi atrapada a una mano? | c1a70a71-4c9a-4821-9f93-baaeb89d629e |
+| 883 | e1279 | ¿Mi mamá atrapada a una mano? | e80cd4db-98bd-499c-95d7-c0c78b83b793 |
+| 884 | e1280 | ¿Mi hermanito gol con ojos vendados? | 49ca8f6e-3b96-4810-aac3-903876d26ba9 |
 
 > Video de prueba vidIQ IA (aprobado, 104 créditos): "El penal del abuelo" → videos/vidiq_ai/abuelo_penal.mp4 · https://assets.vidiq.com/compositions/ee22fcc7-43b9-4d5e-a9d1-61d66ed34a23/k16r93afbsmk3oy26kp7nk48.mp4
