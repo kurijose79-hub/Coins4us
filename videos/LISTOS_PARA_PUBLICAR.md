@@ -963,5 +963,11 @@ Meta: 120. Fábrica: `videos/motor/p1new.sh <ids>` (voz Piper es_MX, render 3D, 
 | 954 | e1350 | ¿La maestra 50 dominadas? | 746ea8b7-38da-470d-aba5-9fd5909ef07f |
 | 955 | e1351 | ¿Mi abuelo 50 dominadas? | 0a3c4d21-6bb4-4312-b8dd-61d771229dd8 |
 | 956 | e1352 | ¿El cartero 50 dominadas? | 5eb6106d-c81e-4990-941c-adc213a11347 |
+| 957 | e1353 | ¿Mi hermana 50 dominadas? | d87393bf-9b39-4264-b91e-14f6437dcef2 |
+| 958 | e1354 | ¿El tamalero 50 dominadas? | 9b0df2b5-7380-4691-a28b-553e3c50b2f4 |
+| 959 | e1355 | ¿Mi papá 50 dominadas? | ad5c28a0-a954-4621-a610-5a942b24ed88 |
+| 960 | e1356 | ¿La enfermera 50 dominadas? | 89551253-a385-4fbc-92cf-06d965e96f78 |
+| 961 | e1357 | ¿Mi sobrino 50 dominadas? | eb7298e3-b693-41fe-95c5-e6369a20f00c |
+| 962 | e1358 | ¿El policía 50 dominadas? | cea76e88-9e71-4ccb-a46a-51c03f2d75a1 |
 
 > Video de prueba vidIQ IA (aprobado, 104 créditos): "El penal del abuelo" → videos/vidiq_ai/abuelo_penal.mp4 · https://assets.vidiq.com/compositions/ee22fcc7-43b9-4d5e-a9d1-61d66ed34a23/k16r93afbsmk3oy26kp7nk48.mp4
