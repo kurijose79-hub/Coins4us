@@ -933,5 +933,14 @@ Meta: 120. Fábrica: `videos/motor/p1new.sh <ids>` (voz Piper es_MX, render 3D, 
 | 924 | e1320 | ¿Mi cuñado gana sin tocar el balón? | ab43a5fd-6c81-42e2-9bbf-b3304bf4f976 |
 | 925 | e1321 | ¿La vecina gana sin tocar el balón? | 398b49ef-9487-4358-957e-34e185862ec7 |
 | 926 | e1322 | ¿Mi primo gana sin tocar el balón? | c2a75cad-6751-4de0-88e6-c30028e096f2 |
+| 927 | e1323 | ¿El mariachi gana sin tocar el balón? | b4b5a47c-6ef2-45f1-a306-2ce644b1fd04 |
+| 928 | e1324 | ¿Mi mamá gana sin tocar el balón? | 1e16601d-d625-475f-8920-a4e05891f31f |
+| 929 | e1325 | ¿El dentista gana sin tocar el balón? | b1b78a2b-3a62-40bd-a808-78afb4fb128e |
+| 930 | e1326 | ¿Mi hermanito gana sin tocar el balón? | cc5565d9-310f-4a68-a514-f80d344b612f |
+| 931 | e1327 | ¿El raspadero gana sin tocar el balón? | 290b2795-7fb7-43d9-8b72-c190b1a52467 |
+| 932 | e1328 | ¿Mi abuela gana sin tocar el balón? | 2c0ae4d4-7bb4-40f7-8533-916c288b9607 |
+| 933 | e1329 | ¿El basurero gana sin tocar el balón? | 94aad928-1487-4dd3-b308-98cfbe190989 |
+| 934 | e1330 | ¿La vecina touchdown sin que lo toquen? | 8dba79f6-26e9-4e20-b76d-d358cc3db1b0 |
+| 935 | e1331 | ¿Mi primo touchdown sin que lo toquen? | 09d0e55b-7471-418d-8f46-eac4ca7c011c |
 
 > Video de prueba vidIQ IA (aprobado, 104 créditos): "El penal del abuelo" → videos/vidiq_ai/abuelo_penal.mp4 · https://assets.vidiq.com/compositions/ee22fcc7-43b9-4d5e-a9d1-61d66ed34a23/k16r93afbsmk3oy26kp7nk48.mp4
