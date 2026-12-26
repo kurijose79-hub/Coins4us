@@ -891,5 +891,11 @@ Meta: 120. Fábrica: `videos/motor/p1new.sh <ids>` (voz Piper es_MX, render 3D, 
 | 882 | e1278 | ¿El mariachi atrapada a una mano? | c1a70a71-4c9a-4821-9f93-baaeb89d629e |
 | 883 | e1279 | ¿Mi mamá atrapada a una mano? | e80cd4db-98bd-499c-95d7-c0c78b83b793 |
 | 884 | e1280 | ¿Mi hermanito gol con ojos vendados? | 49ca8f6e-3b96-4810-aac3-903876d26ba9 |
+| 885 | e1281 | ¿El raspadero gol con ojos vendados? | e3f96eb8-f52b-4a0a-8610-62c04ca17c71 |
+| 886 | e1282 | ¿Mi abuela gol con ojos vendados? | 592a95c0-d36f-4cbc-9026-8a3be570c853 |
+| 887 | e1283 | ¿El basurero gol con ojos vendados? | 48f73ae2-db1d-40e6-b489-144183bd5e66 |
+| 888 | e1284 | ¿Mi cuñado gol con ojos vendados? | 5f47285f-0e81-4416-8faf-b668298d1b3e |
+| 889 | e1285 | ¿La vecina gol con ojos vendados? | ecee4df8-ce25-4d11-8c4c-141dfd5a0d7c |
+| 890 | e1286 | ¿Mi primo gol con ojos vendados? | 9f61ad09-ae46-4bea-aa0c-74d527da4a0f |
 
 > Video de prueba vidIQ IA (aprobado, 104 créditos): "El penal del abuelo" → videos/vidiq_ai/abuelo_penal.mp4 · https://assets.vidiq.com/compositions/ee22fcc7-43b9-4d5e-a9d1-61d66ed34a23/k16r93afbsmk3oy26kp7nk48.mp4
