@@ -996,5 +996,11 @@ Meta: 120. Fábrica: `videos/motor/p1new.sh <ids>` (voz Piper es_MX, render 3D, 
 | 987 | e1383 | ¿La enfermera 10 penales seguidos? | fe915edc-bb72-4fe2-a6a1-9c248e4af122 |
 | 988 | e1384 | ¿Mi sobrino 10 penales seguidos? | e6d170cb-5d33-4ae5-80d7-84a6d1904fd8 |
 | 989 | e1385 | ¿El policía 10 penales seguidos? | fe0b5e08-1c7c-4e17-8e5d-e200a522e719 |
+| 990 | e1386 | ¿Mi tío 10 penales seguidos? | 759549e1-73de-4388-8633-7cbc40ffd712 |
+| 991 | e1387 | ¿La maestra 10 penales seguidos? | 0950c44e-ef23-48a6-9137-df6376678026 |
+| 992 | e1388 | ¿Mi abuelo 10 penales seguidos? | fabe5cf0-9884-42fc-acea-8dc921b27e57 |
+| 993 | e1389 | ¿El cartero 10 penales seguidos? | 04ea0a4e-4c88-45cd-8de5-59c094d86107 |
+| 994 | e1390 | ¿El tamalero pase de 60 yardas? | ba380a13-86d5-48a6-b17f-7780764d5c29 |
+| 995 | e1391 | ¿Mi papá pase de 60 yardas? | 718ea381-6f71-470d-bdda-8bab9aac34a5 |
 
 > Video de prueba vidIQ IA (aprobado, 104 créditos): "El penal del abuelo" → videos/vidiq_ai/abuelo_penal.mp4 · https://assets.vidiq.com/compositions/ee22fcc7-43b9-4d5e-a9d1-61d66ed34a23/k16r93afbsmk3oy26kp7nk48.mp4
