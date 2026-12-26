@@ -1008,5 +1008,11 @@ Meta: 120. Fábrica: `videos/motor/p1new.sh <ids>` (voz Piper es_MX, render 3D, 
 | 999 | e1395 | ¿Mi tío pase de 60 yardas? | 1a114403-8348-4d82-9e54-a4c00b1be5bb |
 | 1000 | e1396 | ¿La maestra pase de 60 yardas? | 7ea683b1-89c1-462f-a384-2ee39ee5a269 |
 | 1001 | e1397 | ¿Mi abuelo pase de 60 yardas? | d9d872be-35a0-40ab-a85c-e2ba80ec2c82 |
+| 1002 | e1398 | ¿El cartero pase de 60 yardas? | 1a30e855-886e-4fb9-99c1-fe3123f68226 |
+| 1003 | e1399 | ¿Mi hermana pase de 60 yardas? | e9b0a69d-0c6c-43f0-9bdb-2f251e1498eb |
+| 1004 | e1400 | ¿Mi papá vs liniero de 150 kg? | 2be0a22e-952b-44a5-aff8-24c6ea51b77e |
+| 1005 | e1401 | ¿La enfermera vs liniero de 150 kg? | 0c52e2ba-c7ba-4941-a65d-bf12e9d8b0f8 |
+| 1006 | e1402 | ¿Mi sobrino vs liniero de 150 kg? | 66dfa2e5-bf2c-4874-a4a6-f01de038d63e |
+| 1007 | e1403 | ¿El policía vs liniero de 150 kg? | 9001750c-ba75-4355-bbfd-a42eac7555c6 |
 
 > Video de prueba vidIQ IA (aprobado, 104 créditos): "El penal del abuelo" → videos/vidiq_ai/abuelo_penal.mp4 · https://assets.vidiq.com/compositions/ee22fcc7-43b9-4d5e-a9d1-61d66ed34a23/k16r93afbsmk3oy26kp7nk48.mp4
