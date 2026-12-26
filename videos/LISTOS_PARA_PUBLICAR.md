@@ -1014,5 +1014,11 @@ Meta: 120. Fábrica: `videos/motor/p1new.sh <ids>` (voz Piper es_MX, render 3D, 
 | 1005 | e1401 | ¿La enfermera vs liniero de 150 kg? | 0c52e2ba-c7ba-4941-a65d-bf12e9d8b0f8 |
 | 1006 | e1402 | ¿Mi sobrino vs liniero de 150 kg? | 66dfa2e5-bf2c-4874-a4a6-f01de038d63e |
 | 1007 | e1403 | ¿El policía vs liniero de 150 kg? | 9001750c-ba75-4355-bbfd-a42eac7555c6 |
+| 1008 | e1404 | ¿Mi tío vs liniero de 150 kg? | df0da506-ab48-406e-9126-e040468d19fd |
+| 1009 | e1405 | ¿La maestra vs liniero de 150 kg? | e207ddf6-6799-42ca-8cb4-7dcc7124a825 |
+| 1010 | e1406 | ¿Mi abuelo vs liniero de 150 kg? | 2787d3b9-a045-4e10-96ee-66a166789577 |
+| 1011 | e1407 | ¿El cartero vs liniero de 150 kg? | dd4a01ff-c139-4103-827e-313bf2ca97a1 |
+| 1012 | e1408 | ¿Mi hermana vs liniero de 150 kg? | fd7b3740-41aa-4525-9dec-bb07f11bf290 |
+| 1013 | e1409 | ¿El tamalero vs liniero de 150 kg? | 2f7fa0b7-5496-4137-bf9a-d6970e5390e6 |
 
 > Video de prueba vidIQ IA (aprobado, 104 créditos): "El penal del abuelo" → videos/vidiq_ai/abuelo_penal.mp4 · https://assets.vidiq.com/compositions/ee22fcc7-43b9-4d5e-a9d1-61d66ed34a23/k16r93afbsmk3oy26kp7nk48.mp4
