@@ -924,5 +924,14 @@ Meta: 120. Fábrica: `videos/motor/p1new.sh <ids>` (voz Piper es_MX, render 3D, 
 | 915 | e1311 | ¿Mi cuñado calla a un estadio? | 5a5fb671-7f50-4306-b0b3-a03c3d344d39 |
 | 916 | e1312 | ¿La vecina calla a un estadio? | 31dee5bf-0913-4ed0-85d0-cbb94184ee9a |
 | 917 | e1313 | ¿Mi primo calla a un estadio? | f3a29e21-1bcb-4cb6-b625-96baf3367ef4 |
+| 918 | e1314 | ¿El mariachi calla a un estadio? | ff58a1fe-dd6d-4777-906d-8b67ec72d309 |
+| 919 | e1315 | ¿Mi mamá calla a un estadio? | ea062502-237a-43bc-9407-25e2f60c5b48 |
+| 920 | e1316 | ¿El dentista calla a un estadio? | 062cd27e-4a19-4b2b-b8ea-32350b0921e9 |
+| 921 | e1317 | ¿Mi hermanito calla a un estadio? | 2962b312-3abc-40c2-be4e-eb156fa51d2c |
+| 922 | e1318 | ¿El raspadero calla a un estadio? | 229e07cf-4db9-458a-a26b-a2fb942193e0 |
+| 923 | e1319 | ¿Mi abuela calla a un estadio? | 162ffb30-d333-4e27-8056-1751fcf23691 |
+| 924 | e1320 | ¿Mi cuñado gana sin tocar el balón? | ab43a5fd-6c81-42e2-9bbf-b3304bf4f976 |
+| 925 | e1321 | ¿La vecina gana sin tocar el balón? | 398b49ef-9487-4358-957e-34e185862ec7 |
+| 926 | e1322 | ¿Mi primo gana sin tocar el balón? | c2a75cad-6751-4de0-88e6-c30028e096f2 |
 
 > Video de prueba vidIQ IA (aprobado, 104 créditos): "El penal del abuelo" → videos/vidiq_ai/abuelo_penal.mp4 · https://assets.vidiq.com/compositions/ee22fcc7-43b9-4d5e-a9d1-61d66ed34a23/k16r93afbsmk3oy26kp7nk48.mp4
