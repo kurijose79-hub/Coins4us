@@ -969,5 +969,11 @@ Meta: 120. Fábrica: `videos/motor/p1new.sh <ids>` (voz Piper es_MX, render 3D, 
 | 960 | e1356 | ¿La enfermera 50 dominadas? | 89551253-a385-4fbc-92cf-06d965e96f78 |
 | 961 | e1357 | ¿Mi sobrino 50 dominadas? | eb7298e3-b693-41fe-95c5-e6369a20f00c |
 | 962 | e1358 | ¿El policía 50 dominadas? | cea76e88-9e71-4ccb-a46a-51c03f2d75a1 |
+| 963 | e1359 | ¿Mi tío 50 dominadas? | d53a926c-588c-4a3b-9e29-60278b616ced |
+| 964 | e1360 | ¿Mi abuelo gol de media cancha? | ee5cded1-f58a-42f1-8c5b-b40fc7236a92 |
+| 965 | e1361 | ¿El cartero gol de media cancha? | 507f469d-7ab2-47ce-93c2-1fb66e2101e2 |
+| 966 | e1362 | ¿Mi hermana gol de media cancha? | 98099eda-a53b-42e2-84cd-5e478879021f |
+| 967 | e1363 | ¿El tamalero gol de media cancha? | 2e81a734-c8c4-49b2-8d86-0d174302bd80 |
+| 968 | e1364 | ¿Mi papá gol de media cancha? | 559ae9c8-07a1-4abf-937b-a3751275305c |
 
 > Video de prueba vidIQ IA (aprobado, 104 créditos): "El penal del abuelo" → videos/vidiq_ai/abuelo_penal.mp4 · https://assets.vidiq.com/compositions/ee22fcc7-43b9-4d5e-a9d1-61d66ed34a23/k16r93afbsmk3oy26kp7nk48.mp4
