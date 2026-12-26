@@ -897,5 +897,11 @@ Meta: 120. Fábrica: `videos/motor/p1new.sh <ids>` (voz Piper es_MX, render 3D, 
 | 888 | e1284 | ¿Mi cuñado gol con ojos vendados? | 5f47285f-0e81-4416-8faf-b668298d1b3e |
 | 889 | e1285 | ¿La vecina gol con ojos vendados? | ecee4df8-ce25-4d11-8c4c-141dfd5a0d7c |
 | 890 | e1286 | ¿Mi primo gol con ojos vendados? | 9f61ad09-ae46-4bea-aa0c-74d527da4a0f |
+| 891 | e1287 | ¿El mariachi gol con ojos vendados? | c5bc97d9-cd20-4145-a234-e6dd964f3632 |
+| 892 | e1288 | ¿Mi mamá gol con ojos vendados? | 9f651da3-f83c-4218-a202-345280aa6d9c |
+| 893 | e1289 | ¿El dentista gol con ojos vendados? | 1ff0a6f3-738a-4c4f-bf77-66996036e6ba |
+| 894 | e1290 | ¿El raspadero le roba el balón a un pro? | 0575d0fb-78dc-4f1d-8661-8915aa97ecee |
+| 895 | e1291 | ¿Mi abuela le roba el balón a un pro? | ed2533c1-9ed1-4e3a-bd36-000f525cb76b |
+| 896 | e1292 | ¿El basurero le roba el balón a un pro? | 4eb3ca39-4093-446f-b779-6ab155a8bb85 |
 
 > Video de prueba vidIQ IA (aprobado, 104 créditos): "El penal del abuelo" → videos/vidiq_ai/abuelo_penal.mp4 · https://assets.vidiq.com/compositions/ee22fcc7-43b9-4d5e-a9d1-61d66ed34a23/k16r93afbsmk3oy26kp7nk48.mp4
