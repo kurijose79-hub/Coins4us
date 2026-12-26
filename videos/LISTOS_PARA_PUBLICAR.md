@@ -873,5 +873,11 @@ Meta: 120. Fábrica: `videos/motor/p1new.sh <ids>` (voz Piper es_MX, render 3D, 
 | 864 | e1260 | ¿Mi mamá 40 yardas vs receptor? | f07fe748-12d2-4379-b858-6f332ec3e53b |
 | 865 | e1261 | ¿El dentista 40 yardas vs receptor? | 8fbd126a-a75e-4aea-8524-7417a2cba482 |
 | 866 | e1262 | ¿Mi hermanito 40 yardas vs receptor? | a5c1ad95-dd2f-4bd7-a5b1-e80d80e67c92 |
+| 867 | e1263 | ¿El raspadero 40 yardas vs receptor? | 69c47cba-8a85-46fa-a465-4747f9a7a88b |
+| 868 | e1264 | ¿Mi abuela 40 yardas vs receptor? | 01be32ef-1c00-4709-a458-231776b4da18 |
+| 869 | e1265 | ¿El basurero 40 yardas vs receptor? | 1500db78-36e5-48e5-928b-db623879ead5 |
+| 870 | e1266 | ¿Mi cuñado 40 yardas vs receptor? | 7d4626ca-3d11-4064-8272-4657300c47c7 |
+| 871 | e1267 | ¿La vecina 40 yardas vs receptor? | 17b10824-a978-4221-8298-0d36d6166b06 |
+| 872 | e1268 | ¿Mi primo 40 yardas vs receptor? | 1c60330b-561a-4266-a666-050f606ce3c4 |
 
 > Video de prueba vidIQ IA (aprobado, 104 créditos): "El penal del abuelo" → videos/vidiq_ai/abuelo_penal.mp4 · https://assets.vidiq.com/compositions/ee22fcc7-43b9-4d5e-a9d1-61d66ed34a23/k16r93afbsmk3oy26kp7nk48.mp4
