@@ -957,5 +957,11 @@ Meta: 120. Fábrica: `videos/motor/p1new.sh <ids>` (voz Piper es_MX, render 3D, 
 | 948 | e1344 | ¿Mi hermana vs portero pro? | c795aa0a-a748-4dbb-9ce0-6a5d43d3248f |
 | 949 | e1345 | ¿El tamalero vs portero pro? | 9d0b0d38-d469-47f7-aeea-0ddd3d78eafe |
 | 950 | e1346 | ¿Mi papá vs portero pro? | da162f5b-044e-4091-8c7d-fd02a118fb74 |
+| 951 | e1347 | ¿La enfermera vs portero pro? | 77e87920-158d-44f5-b8b6-dae5c318143e |
+| 952 | e1348 | ¿Mi sobrino vs portero pro? | ffceac41-356e-4ca8-a5f5-448c3039a3aa |
+| 953 | e1349 | ¿El policía vs portero pro? | f0ae7385-2a73-44da-8daa-157c47ab504d |
+| 954 | e1350 | ¿La maestra 50 dominadas? | 746ea8b7-38da-470d-aba5-9fd5909ef07f |
+| 955 | e1351 | ¿Mi abuelo 50 dominadas? | 0a3c4d21-6bb4-4312-b8dd-61d771229dd8 |
+| 956 | e1352 | ¿El cartero 50 dominadas? | 5eb6106d-c81e-4990-941c-adc213a11347 |
 
 > Video de prueba vidIQ IA (aprobado, 104 créditos): "El penal del abuelo" → videos/vidiq_ai/abuelo_penal.mp4 · https://assets.vidiq.com/compositions/ee22fcc7-43b9-4d5e-a9d1-61d66ed34a23/k16r93afbsmk3oy26kp7nk48.mp4
