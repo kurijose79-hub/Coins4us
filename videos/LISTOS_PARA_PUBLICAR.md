@@ -1020,5 +1020,11 @@ Meta: 120. Fábrica: `videos/motor/p1new.sh <ids>` (voz Piper es_MX, render 3D, 
 | 1011 | e1407 | ¿El cartero vs liniero de 150 kg? | dd4a01ff-c139-4103-827e-313bf2ca97a1 |
 | 1012 | e1408 | ¿Mi hermana vs liniero de 150 kg? | fd7b3740-41aa-4525-9dec-bb07f11bf290 |
 | 1013 | e1409 | ¿El tamalero vs liniero de 150 kg? | 2f7fa0b7-5496-4137-bf9a-d6970e5390e6 |
+| 1014 | e1410 | ¿La enfermera tiro libre al ángulo? | 5eff42b5-fc2e-4819-a0d9-164da948182e |
+| 1015 | e1411 | ¿Mi sobrino tiro libre al ángulo? | f9708546-01a1-4c70-850d-021fd33eac83 |
+| 1016 | e1412 | ¿El policía tiro libre al ángulo? | d004fdda-b940-441e-855e-96d7156a7c89 |
+| 1017 | e1413 | ¿Mi tío tiro libre al ángulo? | 8aad3e50-696a-44ba-864c-aa5ec8dcc136 |
+| 1018 | e1414 | ¿La maestra tiro libre al ángulo? | 1fb690ac-9a00-4f5f-a2a5-074a55db6be2 |
+| 1019 | e1415 | ¿Mi abuelo tiro libre al ángulo? | e1864fa7-83aa-464e-9051-dd0ef14887d0 |
 
 > Video de prueba vidIQ IA (aprobado, 104 créditos): "El penal del abuelo" → videos/vidiq_ai/abuelo_penal.mp4 · https://assets.vidiq.com/compositions/ee22fcc7-43b9-4d5e-a9d1-61d66ed34a23/k16r93afbsmk3oy26kp7nk48.mp4
