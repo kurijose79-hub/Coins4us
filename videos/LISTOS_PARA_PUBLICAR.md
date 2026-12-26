@@ -918,5 +918,11 @@ Meta: 120. Fábrica: `videos/motor/p1new.sh <ids>` (voz Piper es_MX, render 3D, 
 | 909 | e1305 | ¿El mariachi juega sin zapatos? | efb78a02-7ac2-43ab-ab09-6b49c5b251de |
 | 910 | e1306 | ¿Mi mamá juega sin zapatos? | a66df31c-c736-421f-a4f7-eefdb4b5a461 |
 | 911 | e1307 | ¿El dentista juega sin zapatos? | d7e636d8-b3d0-4cd8-9e3f-c41e93f5fbd5 |
+| 912 | e1308 | ¿Mi hermanito juega sin zapatos? | 4b903d17-4706-4203-b58f-7330914ab2fd |
+| 913 | e1309 | ¿El raspadero juega sin zapatos? | 42f12ce0-8df7-4416-b7d1-b2c07a4f9946 |
+| 914 | e1310 | ¿El basurero calla a un estadio? | d554a26f-ac43-430d-acd3-84a5b0ebacbd |
+| 915 | e1311 | ¿Mi cuñado calla a un estadio? | 5a5fb671-7f50-4306-b0b3-a03c3d344d39 |
+| 916 | e1312 | ¿La vecina calla a un estadio? | 31dee5bf-0913-4ed0-85d0-cbb94184ee9a |
+| 917 | e1313 | ¿Mi primo calla a un estadio? | f3a29e21-1bcb-4cb6-b625-96baf3367ef4 |
 
 > Video de prueba vidIQ IA (aprobado, 104 créditos): "El penal del abuelo" → videos/vidiq_ai/abuelo_penal.mp4 · https://assets.vidiq.com/compositions/ee22fcc7-43b9-4d5e-a9d1-61d66ed34a23/k16r93afbsmk3oy26kp7nk48.mp4
