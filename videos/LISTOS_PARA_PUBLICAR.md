@@ -1104,5 +1104,11 @@ Meta: 120. Fábrica: `videos/motor/p1new.sh <ids>` (voz Piper es_MX, render 3D, 
 | 1095 | e1491 | ¿Mi papá ataja a un pro? | b676825f-1131-4595-9a42-8f1a42f90b75 |
 | 1096 | e1492 | ¿La enfermera ataja a un pro? | 8454a7c3-3aab-4dd3-8618-dc95087f2c2b |
 | 1097 | e1493 | ¿Mi sobrino ataja a un pro? | 463a98ab-dd7e-4302-bc83-8e72db140168 |
+| 1098 | e1494 | ¿El policía ataja a un pro? | ae9764a2-cd6b-4362-9409-27ce5f36fca2 |
+| 1099 | e1495 | ¿Mi tío ataja a un pro? | 745b9e05-5155-4a89-837a-19a4e8b8b031 |
+| 1100 | e1496 | ¿La maestra ataja a un pro? | 3e6c2401-178d-4b7b-90a7-4cfe0fc08f2e |
+| 1101 | e1497 | ¿Mi abuelo ataja a un pro? | 28cd726f-3070-4a2f-95c5-41d5affd7174 |
+| 1102 | e1498 | ¿El cartero ataja a un pro? | c2cb36de-f94c-4a0d-93a8-b938a14f61bd |
+| 1103 | e1499 | ¿Mi hermana ataja a un pro? | b06e5c16-e2f0-4c20-a372-612dce1190a6 |
 
 > Video de prueba vidIQ IA (aprobado, 104 créditos): "El penal del abuelo" → videos/vidiq_ai/abuelo_penal.mp4 · https://assets.vidiq.com/compositions/ee22fcc7-43b9-4d5e-a9d1-61d66ed34a23/k16r93afbsmk3oy26kp7nk48.mp4
