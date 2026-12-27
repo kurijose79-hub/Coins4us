@@ -1038,5 +1038,11 @@ Meta: 120. Fábrica: `videos/motor/p1new.sh <ids>` (voz Piper es_MX, render 3D, 
 | 1029 | e1425 | ¿El cartero 90 minutos sin parar? | 5c8e30be-6f6a-41eb-bfbe-62706a17ab8e |
 | 1030 | e1426 | ¿Mi hermana 90 minutos sin parar? | 747abd55-f7aa-43ca-9c41-afbfd8439ca9 |
 | 1031 | e1427 | ¿El tamalero 90 minutos sin parar? | 69f6f596-a6d1-43e7-ba62-3e5aaabd0924 |
+| 1032 | e1428 | ¿Mi papá 90 minutos sin parar? | 7f534ff7-a883-46c8-abc4-3ca661797abd |
+| 1033 | e1429 | ¿La enfermera 90 minutos sin parar? | 20813672-7ae6-4799-918b-2cc8aec086ff |
+| 1034 | e1430 | ¿El policía vs niño de 10 años? | 10dee007-5554-4496-aa60-b49c37d9b479 |
+| 1035 | e1431 | ¿Mi tío vs niño de 10 años? | be81c55f-26bd-4cda-8a36-07d0446a4d18 |
+| 1036 | e1432 | ¿La maestra vs niño de 10 años? | c364b326-038b-421b-9df1-3e2035c8f196 |
+| 1037 | e1433 | ¿Mi abuelo vs niño de 10 años? | 1cea3ae3-30e9-44f0-8def-4c8c2d71e29b |
 
 > Video de prueba vidIQ IA (aprobado, 104 créditos): "El penal del abuelo" → videos/vidiq_ai/abuelo_penal.mp4 · https://assets.vidiq.com/compositions/ee22fcc7-43b9-4d5e-a9d1-61d66ed34a23/k16r93afbsmk3oy26kp7nk48.mp4
