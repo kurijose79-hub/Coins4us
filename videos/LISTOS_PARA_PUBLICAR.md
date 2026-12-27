@@ -1053,5 +1053,11 @@ Meta: 120. Fábrica: `videos/motor/p1new.sh <ids>` (voz Piper es_MX, render 3D, 
 | 1044 | e1440 | ¿Mi tío gol de chilena? | 87e4ce4e-c725-4d79-84b4-b6453049435d |
 | 1045 | e1441 | ¿La maestra gol de chilena? | eaad9837-2020-4a35-93bc-7cf68a088a05 |
 | 1046 | e1442 | ¿Mi abuelo gol de chilena? | 6ea5ad7d-3d46-4faa-8a6d-14f620dd694b |
+| 1047 | e1443 | ¿El cartero gol de chilena? | 5eca64f5-17c6-4fa5-83db-dd567bf8431f |
+| 1048 | e1444 | ¿Mi hermana gol de chilena? | 73874c20-2c7c-4437-8a9f-fc1ab8a007ac |
+| 1049 | e1445 | ¿El tamalero gol de chilena? | c2045541-a551-4a29-8592-fe7481cd77a5 |
+| 1050 | e1446 | ¿Mi papá gol de chilena? | 88610523-9185-49aa-b1e6-58641cddba22 |
+| 1051 | e1447 | ¿La enfermera gol de chilena? | b0593386-bec9-4b46-b105-ab6754bfa68c |
+| 1052 | e1448 | ¿Mi sobrino gol de chilena? | a8d1a14e-ea10-48e5-a4e8-5eda3e2a2480 |
 
 > Video de prueba vidIQ IA (aprobado, 104 créditos): "El penal del abuelo" → videos/vidiq_ai/abuelo_penal.mp4 · https://assets.vidiq.com/compositions/ee22fcc7-43b9-4d5e-a9d1-61d66ed34a23/k16r93afbsmk3oy26kp7nk48.mp4
