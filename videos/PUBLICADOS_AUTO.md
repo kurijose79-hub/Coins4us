@@ -39,3 +39,12 @@ e312 15:00Z · e313 18:00Z · e990 Club P6 21:00Z · e314 22:30Z · e315 27dic 0
 | e350 chofer vs el más rápido | 22:30Z | 6c96fa0d-8bf5-48eb-af2d-106c1e0c1d6e | ab72453a-f8f39131 | 5bea8c49-a172-4147-9460-f13372fddc96 | 112e65a8-f5ee-4e87-ac42-ae172911a52c | borrador, falta publicar |
 | e360 maestro 10 penales | 29dic 00:00Z | a1bd0176-ef4f-431e-b0c1-8935178a3817 | 8f1ddf5b-f84d47a1 | e4bf6f2d-d009-4d4e-b8b2-8ea20a4224e2 | 0cbd0c4c-2e9f-4875-8a62-9e28a7956048 | borrador, falta publicar |
 Nota: Augusta (e993) aún no hecho; el 28 lleva e320 a las 21:00Z. Siguientes de la cola: e370 e380 e390 e400 e500…
+
+## Nueva estrategia (27 dic): 1 video al día a las 21:00Z (3 pm CDMX)
+- 28 dic: solo e320 (los borradores e330/e340/e350/e360 se dejan sin publicar a propósito)
+- 29 dic 21:00Z: e991 Estadio vacío PARTE 5 · post 740ceec3 · programado
+- 30 dic 21:00Z: IA hermanita (upload 356d5b3c) · post 4336fe18 · programado
+- 31 dic 21:00Z: IA abuela 1vs1 (upload f6cce476) · post d74a0950 · programado
+- 1 ene 21:00Z: IA perro portero (upload 8a6d250e) · post a6af7290 · programado
+- 2 ene 21:00Z: IA gemelos final (upload 708a30fa) · post 845c386b · programado
+- 3 ene 21:00Z: IA taquero tiro libre (upload c7a45c77) · post d8817f2f · programado
