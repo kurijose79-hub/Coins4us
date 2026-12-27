@@ -8,6 +8,8 @@ import type { GameState } from './store'
  *  - Si no hay ninguno: solo en este navegador.
  */
 export type CloudStatus =
+  | { kind: 'checking' }
+  | { kind: 'login-required'; googleReady: boolean }
   | { kind: 'local'; googleAvailable?: boolean }
   | { kind: 'claude'; synced: boolean }
   | { kind: 'google'; email: string; name: string; avatar?: string; synced: boolean }
@@ -111,8 +113,9 @@ async function googleEnabled(url: string, key: string) {
 }
 
 async function startSupabase(url: string, key: string, o: Opts) {
+  // Fuera de claude.ai la app exige iniciar sesión con Google.
   if (!(await googleEnabled(url, key))) {
-    o.onStatus({ kind: 'local' })
+    o.onStatus({ kind: 'login-required', googleReady: false })
     return { save: () => {} }
   }
   const { createClient } = await import('@supabase/supabase-js')
@@ -122,14 +125,14 @@ async function startSupabase(url: string, key: string, o: Opts) {
   }
   const signOut = async () => {
     await sb.auth.signOut()
-    o.onStatus({ kind: 'local', googleAvailable: true })
+    o.onStatus({ kind: 'login-required', googleReady: true })
   }
   let userId: string | null = null
 
   const connect = async (session: { user: { id: string; email?: string; user_metadata?: Record<string, string> } } | null) => {
     if (!session) {
       userId = null
-      o.onStatus({ kind: 'local', googleAvailable: true })
+      o.onStatus({ kind: 'login-required', googleReady: true })
       return
     }
     userId = session.user.id

@@ -187,7 +187,10 @@ const GameCtx = createContext<Ctx | null>(null)
 
 export function GameProvider({ children }: { children: ReactNode }) {
   const [s, setS] = useState<GameState>(() => checkStreak(regen(load())))
-  const [cloud, setCloud] = useState<CloudStatus>({ kind: 'local' })
+  // Hospedada fuera de claude.ai con Supabase: se espera a revisar la sesión antes de mostrar la app.
+  const [cloud, setCloud] = useState<CloudStatus>(() =>
+    !(window as unknown as { claude?: unknown }).claude && import.meta.env.VITE_SUPABASE_URL ? { kind: 'checking' } : { kind: 'local' },
+  )
   const cloudRef = useRef<{ save: (s: GameState) => void } | null>(null)
   const [auth, setAuth] = useState<{ signIn?: () => void; signOut?: () => void }>({})
   const firstSave = useRef(true)

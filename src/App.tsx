@@ -12,6 +12,7 @@ import { Coini } from './components/Coini'
 import { LearnPath } from './components/LearnPath'
 import { LessonPlayer } from './components/LessonPlayer'
 import { Onboarding } from './components/Onboarding'
+import { LoginGate } from './components/LoginGate'
 import { ProfileView } from './components/ProfileView'
 import { SimulatorView } from './components/SimulatorView'
 import { VideosView } from './components/VideosView'
@@ -37,7 +38,7 @@ export default function App() {
 }
 
 function Shell() {
-  const { s, xpToday } = useGame()
+  const { s, xpToday, cloud } = useGame()
   const [tab, setTab] = useState<Tab>(() => (location.hash.slice(1) as Tab) || 'learn')
   const [playing, setPlaying] = useState<Session | null>(null)
   const [game, setGame] = useState<GameDef | null>(null)
@@ -50,6 +51,7 @@ function Shell() {
     window.scrollTo(0, 0)
   }, [tab])
 
+  if (cloud.kind === 'checking' || cloud.kind === 'login-required') return <LoginGate />
   if (!s.onboarded) return <Onboarding />
 
   const cls = `${s.bigText ? 'big-text' : ''} ${s.easyFont ? 'easy-font' : ''}`
