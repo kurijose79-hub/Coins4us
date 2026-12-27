@@ -1047,5 +1047,11 @@ Meta: 120. Fábrica: `videos/motor/p1new.sh <ids>` (voz Piper es_MX, render 3D, 
 | 1038 | e1434 | ¿El cartero vs niño de 10 años? | c62fd69e-bf84-401c-8c9d-e62996cda7fc |
 | 1039 | e1435 | ¿Mi hermana vs niño de 10 años? | e558210d-e1ce-4545-a0c5-016667d19a43 |
 | 1040 | e1436 | ¿El tamalero vs niño de 10 años? | ccfc7554-54da-4cf8-8500-82163fa6a44a |
+| 1041 | e1437 | ¿Mi papá vs niño de 10 años? | 4f7f7e45-d00b-4cc6-9ce6-8d6ff6799840 |
+| 1042 | e1438 | ¿La enfermera vs niño de 10 años? | ae683d25-48eb-4e6a-9e2f-d94c1c28e130 |
+| 1043 | e1439 | ¿Mi sobrino vs niño de 10 años? | f15ec7b4-8257-4244-8352-90246f0acf84 |
+| 1044 | e1440 | ¿Mi tío gol de chilena? | 87e4ce4e-c725-4d79-84b4-b6453049435d |
+| 1045 | e1441 | ¿La maestra gol de chilena? | eaad9837-2020-4a35-93bc-7cf68a088a05 |
+| 1046 | e1442 | ¿Mi abuelo gol de chilena? | 6ea5ad7d-3d46-4faa-8a6d-14f620dd694b |
 
 > Video de prueba vidIQ IA (aprobado, 104 créditos): "El penal del abuelo" → videos/vidiq_ai/abuelo_penal.mp4 · https://assets.vidiq.com/compositions/ee22fcc7-43b9-4d5e-a9d1-61d66ed34a23/k16r93afbsmk3oy26kp7nk48.mp4
