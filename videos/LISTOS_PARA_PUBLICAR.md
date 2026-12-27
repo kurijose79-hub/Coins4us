@@ -1083,5 +1083,8 @@ Meta: 120. Fábrica: `videos/motor/p1new.sh <ids>` (voz Piper es_MX, render 3D, 
 | 1074 | e1470 | ¿El cartero vs su nieto? | 34e98a18-3dc4-4fdc-a8f8-9a1c45243e1f |
 | 1075 | e1471 | ¿Mi hermana vs su nieto? | f449f64e-0eed-4881-814b-951335d8b2ef |
 | 1076 | e1472 | ¿El tamalero vs su nieto? | 1c3dacf2-5c2e-4040-b27d-bca82e3a8b49 |
+| 1077 | e1473 | ¿Mi papá vs su nieto? | 48ab9348-d9c0-4145-9a33-c30b8ba6c323 |
+| 1078 | e1474 | ¿La enfermera vs su nieto? | d6c001f7-3ca5-4fa8-8961-cfb81d45834f |
+| 1079 | e1475 | ¿Mi sobrino vs su nieto? | b4a7283a-8596-4609-8d69-9d66be7db2ed |
 
 > Video de prueba vidIQ IA (aprobado, 104 créditos): "El penal del abuelo" → videos/vidiq_ai/abuelo_penal.mp4 · https://assets.vidiq.com/compositions/ee22fcc7-43b9-4d5e-a9d1-61d66ed34a23/k16r93afbsmk3oy26kp7nk48.mp4
