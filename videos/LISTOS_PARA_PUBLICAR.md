@@ -1110,5 +1110,11 @@ Meta: 120. Fábrica: `videos/motor/p1new.sh <ids>` (voz Piper es_MX, render 3D, 
 | 1101 | e1497 | ¿Mi abuelo ataja a un pro? | 28cd726f-3070-4a2f-95c5-41d5affd7174 |
 | 1102 | e1498 | ¿El cartero ataja a un pro? | c2cb36de-f94c-4a0d-93a8-b938a14f61bd |
 | 1103 | e1499 | ¿Mi hermana ataja a un pro? | b06e5c16-e2f0-4c20-a372-612dce1190a6 |
+| 1104 | e1500 | ¿Mi papá 40 yardas vs receptor? | 55a7b178-e72f-4557-9b91-8e513b3a7076 |
+| 1105 | e1501 | ¿La enfermera 40 yardas vs receptor? | 2235296b-2a01-4e88-aa02-19c877020eb1 |
+| 1106 | e1502 | ¿Mi sobrino 40 yardas vs receptor? | 070b86de-7499-416e-8ad6-bb4de4795f70 |
+| 1107 | e1503 | ¿El policía 40 yardas vs receptor? | c7776730-19a0-42d8-9f63-0b14c39c8513 |
+| 1108 | e1504 | ¿Mi tío 40 yardas vs receptor? | c3f90809-633c-4578-889d-03d96a7e47f1 |
+| 1109 | e1505 | ¿La maestra 40 yardas vs receptor? | 766e716f-5de0-4494-8348-a2c8a76a79b1 |
 
 > Video de prueba vidIQ IA (aprobado, 104 créditos): "El penal del abuelo" → videos/vidiq_ai/abuelo_penal.mp4 · https://assets.vidiq.com/compositions/ee22fcc7-43b9-4d5e-a9d1-61d66ed34a23/k16r93afbsmk3oy26kp7nk48.mp4
