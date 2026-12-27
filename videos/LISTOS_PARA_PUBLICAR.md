@@ -1077,5 +1077,11 @@ Meta: 120. Fábrica: `videos/motor/p1new.sh <ids>` (voz Piper es_MX, render 3D, 
 | 1068 | e1464 | ¿Mi papá patada de 50 yardas? | 5a07a89f-17d7-4b42-a0a8-07ce6f7cf42c |
 | 1069 | e1465 | ¿La enfermera patada de 50 yardas? | 0b11ed38-406b-4a69-8c49-c91def7f6572 |
 | 1070 | e1466 | ¿Mi sobrino patada de 50 yardas? | a8285bab-2e0e-4b5c-b6c9-055d718a213c |
+| 1071 | e1467 | ¿El policía patada de 50 yardas? | 87c87cb2-d845-4f0a-904e-1baefedc7377 |
+| 1072 | e1468 | ¿Mi tío patada de 50 yardas? | f9d6d4b3-c30f-4464-a89b-12774768c2db |
+| 1073 | e1469 | ¿La maestra patada de 50 yardas? | 28b3e2b5-f1ce-46e4-9f05-100951ddd3f2 |
+| 1074 | e1470 | ¿El cartero vs su nieto? | 34e98a18-3dc4-4fdc-a8f8-9a1c45243e1f |
+| 1075 | e1471 | ¿Mi hermana vs su nieto? | f449f64e-0eed-4881-814b-951335d8b2ef |
+| 1076 | e1472 | ¿El tamalero vs su nieto? | 1c3dacf2-5c2e-4040-b27d-bca82e3a8b49 |
 
 > Video de prueba vidIQ IA (aprobado, 104 créditos): "El penal del abuelo" → videos/vidiq_ai/abuelo_penal.mp4 · https://assets.vidiq.com/compositions/ee22fcc7-43b9-4d5e-a9d1-61d66ed34a23/k16r93afbsmk3oy26kp7nk48.mp4
