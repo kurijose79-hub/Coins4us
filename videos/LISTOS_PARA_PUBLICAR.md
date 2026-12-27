@@ -1032,5 +1032,11 @@ Meta: 120. Fábrica: `videos/motor/p1new.sh <ids>` (voz Piper es_MX, render 3D, 
 | 1023 | e1419 | ¿Mi papá tiro libre al ángulo? | de386ee2-2db8-4abc-b841-3f2eb19be9d8 |
 | 1024 | e1420 | ¿Mi sobrino 90 minutos sin parar? | 86880fb9-9b3b-4a0b-a688-b8c5de2bf5c2 |
 | 1025 | e1421 | ¿El policía 90 minutos sin parar? | 98a80319-cdd4-4f9d-af35-783e4103c1f6 |
+| 1026 | e1422 | ¿Mi tío 90 minutos sin parar? | 2ea70c05-9563-476d-a4b4-a1d2a27d943d |
+| 1027 | e1423 | ¿La maestra 90 minutos sin parar? | e83c5f02-7f6a-41d5-a009-a035e2d137dc |
+| 1028 | e1424 | ¿Mi abuelo 90 minutos sin parar? | c6f82bb5-7477-436b-aa71-f8d405be5b27 |
+| 1029 | e1425 | ¿El cartero 90 minutos sin parar? | 5c8e30be-6f6a-41eb-bfbe-62706a17ab8e |
+| 1030 | e1426 | ¿Mi hermana 90 minutos sin parar? | 747abd55-f7aa-43ca-9c41-afbfd8439ca9 |
+| 1031 | e1427 | ¿El tamalero 90 minutos sin parar? | 69f6f596-a6d1-43e7-ba62-3e5aaabd0924 |
 
 > Video de prueba vidIQ IA (aprobado, 104 créditos): "El penal del abuelo" → videos/vidiq_ai/abuelo_penal.mp4 · https://assets.vidiq.com/compositions/ee22fcc7-43b9-4d5e-a9d1-61d66ed34a23/k16r93afbsmk3oy26kp7nk48.mp4
