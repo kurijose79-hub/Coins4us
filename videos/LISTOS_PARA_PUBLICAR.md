@@ -1116,5 +1116,7 @@ Meta: 120. Fábrica: `videos/motor/p1new.sh <ids>` (voz Piper es_MX, render 3D, 
 | 1107 | e1503 | ¿El policía 40 yardas vs receptor? | c7776730-19a0-42d8-9f63-0b14c39c8513 |
 | 1108 | e1504 | ¿Mi tío 40 yardas vs receptor? | c3f90809-633c-4578-889d-03d96a7e47f1 |
 | 1109 | e1505 | ¿La maestra 40 yardas vs receptor? | 766e716f-5de0-4494-8348-a2c8a76a79b1 |
+| 1110 | e1600 | Mi papá de 60 años quiere debutar en primera · Parte 1 | 26399b8b-7b76-4a30-8aff-83b97fe8d905 |
+| 1111 | e1602 | 11 de los comentarios vs un equipo pro · Parte 1 | efdf3b75-6a6c-4115-8882-486b5bc0bd3e |
 
 > Video de prueba vidIQ IA (aprobado, 104 créditos): "El penal del abuelo" → videos/vidiq_ai/abuelo_penal.mp4 · https://assets.vidiq.com/compositions/ee22fcc7-43b9-4d5e-a9d1-61d66ed34a23/k16r93afbsmk3oy26kp7nk48.mp4
