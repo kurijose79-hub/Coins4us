@@ -26,9 +26,10 @@ export function LoginGate() {
             <GoogleButton />
           </>
         ) : (
-          <p className="rounded-2xl border-2 border-amber-300 bg-amber-50 p-4 text-sm font-bold text-amber-800 dark:bg-amber-950 dark:text-amber-200">
-            El inicio de sesión con Google todavía no está activado. Vuelve a intentarlo en un rato.
-          </p>
+          <div className="rounded-2xl border-2 border-amber-300 bg-amber-50 p-4 text-sm font-bold text-amber-800 dark:bg-amber-950 dark:text-amber-200">
+            No pude conectar con el inicio de sesión de Google. Revisa tu internet y vuelve a intentarlo.
+            <button onClick={() => location.reload()} className="mt-3 block w-full rounded-xl bg-amber-400 px-4 py-2 font-extrabold text-amber-950">Reintentar</button>
+          </div>
         )}
         <p className="mt-6 text-xs text-slate-400"><a className="underline" href="/privacidad.html">Aviso de privacidad</a></p>
       </div>

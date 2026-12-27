@@ -214,16 +214,23 @@ export function GameProvider({ children }: { children: ReactNode }) {
 
   useEffect(() => {
     let cancelled = false
+    // Si la revisión de sesión se atora o falla, no dejar la pantalla en "Cargando…" para siempre.
+    const stuck = setTimeout(() => !cancelled && setCloud((c) => (c.kind === 'checking' ? { kind: 'login-required', googleReady: false } : c)), 15000)
     startCloud({
       getLocal: () => JSON.parse(localStorage.getItem(KEY) ?? 'null') as GameState | null,
       apply: (remote) => !cancelled && setS(checkStreak(regen(normalize(remote)))),
       onStatus: (st) => !cancelled && setCloud(st),
-    }).then((api) => {
-      cloudRef.current = api
-      setAuth({ signIn: api.signIn, signOut: api.signOut })
     })
+      .then((api) => {
+        cloudRef.current = api
+        setAuth({ signIn: api.signIn, signOut: api.signOut })
+      })
+      .catch(() => {
+        if (!cancelled) setCloud((c) => (c.kind === 'checking' ? { kind: 'login-required', googleReady: false } : c))
+      })
     return () => {
       cancelled = true
+      clearTimeout(stuck)
     }
   }, [])
 
