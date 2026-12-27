@@ -12,3 +12,4 @@ exec(open('p1lista.py').read()); exec(open('p1lista2.py').read()); exec(open('p1
 for k, v in IDEAS.items(): P1(k, *v)
 exec(open('serie6.py').read())
 exec(open('blueprints.py').read())
+exec(open('series_nuevas.py').read())

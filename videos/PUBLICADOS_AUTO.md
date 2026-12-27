@@ -48,3 +48,5 @@ Nota: Augusta (e993) aún no hecho; el 28 lleva e320 a las 21:00Z. Siguientes de
 - 1 ene 21:00Z: IA perro portero (upload 8a6d250e) · post a6af7290 · programado
 - 2 ene 21:00Z: IA gemelos final (upload 708a30fa) · post 845c386b · programado
 - 3 ene 21:00Z: IA taquero tiro libre (upload c7a45c77) · post d8817f2f · programado
+- 6 ene 21:00Z: e1600 Papá de 60 debuta P1 · borrador 3a96e935 (rev 8e6f5e17-c38e2f22) · falta publicar
+- 7 ene 21:00Z: e1602 11 de los comentarios vs pro P1 · borrador b0a096b5 (rev 29b8b0ed-fd1e10b1) · falta publicar

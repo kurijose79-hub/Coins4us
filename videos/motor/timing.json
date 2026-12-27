@@ -48213,5 +48213,59 @@
   ],
   "bpm": 128,
   "voice": "piper"
+ },
+ "e1600": {
+  "dur": 14.36,
+  "segs": [
+   {
+    "text": "Mi papá tiene sesenta años… y quiere debutar en primera división.",
+    "start": 0.23,
+    "end": 4.2
+   },
+   {
+    "text": "Cada like es un día de entrenamiento.",
+    "start": 4.53,
+    "end": 6.71
+   },
+   {
+    "text": "Hoy ni siquiera aguanta una vuelta a la cancha.",
+    "start": 7.04,
+    "end": 9.49
+   },
+   {
+    "text": "¿Lo logra o es imposible? Comenta y suscríbete para la parte dos.",
+    "start": 9.81,
+    "end": 14.04
+   }
+  ],
+  "bpm": 128,
+  "voice": "piper"
+ },
+ "e1602": {
+  "dur": 14.74,
+  "segs": [
+   {
+    "text": "Once de ustedes van a jugar contra un equipo profesional.",
+    "start": 0.23,
+    "end": 3.48
+   },
+   {
+    "text": "Comenta tu nombre y tu posición. Los primeros once juegan.",
+    "start": 3.81,
+    "end": 7.3
+   },
+   {
+    "text": "El rival no ha perdido en todo el año.",
+    "start": 7.62,
+    "end": 10.29
+   },
+   {
+    "text": "¿Quién gana? Comenta ya y suscríbete para la parte dos.",
+    "start": 10.61,
+    "end": 14.42
+   }
+  ],
+  "bpm": 128,
+  "voice": "piper"
  }
 }
