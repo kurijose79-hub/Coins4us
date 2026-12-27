@@ -1068,5 +1068,11 @@ Meta: 120. Fábrica: `videos/motor/p1new.sh <ids>` (voz Piper es_MX, render 3D, 
 | 1059 | e1455 | ¿Mi papá 11 caños? | 542ab73f-fce0-4be3-b350-b0e4974080a8 |
 | 1060 | e1456 | ¿La enfermera 11 caños? | 90cc27f1-a444-4d25-be77-fcb49c7cc516 |
 | 1061 | e1457 | ¿Mi sobrino 11 caños? | b06f3f1f-5c95-4faf-91ce-5fb8da3e01e7 |
+| 1062 | e1458 | ¿El policía 11 caños? | fa7bdcb6-3b8f-4cfd-8f6d-c75db40dfedb |
+| 1063 | e1459 | ¿Mi tío 11 caños? | 7dec19b6-94de-47c9-9794-1c82c2745854 |
+| 1064 | e1460 | ¿Mi abuelo patada de 50 yardas? | 44282fd5-8263-41ca-9687-cbbd23ff952b |
+| 1065 | e1461 | ¿El cartero patada de 50 yardas? | 457fb3af-9271-4a06-95f0-2e603f8bf173 |
+| 1066 | e1462 | ¿Mi hermana patada de 50 yardas? | 9885c8e7-16be-48ea-bb03-0d15c92893b6 |
+| 1067 | e1463 | ¿El tamalero patada de 50 yardas? | ebe7f8ce-4225-4224-acef-f55794dd94bd |
 
 > Video de prueba vidIQ IA (aprobado, 104 créditos): "El penal del abuelo" → videos/vidiq_ai/abuelo_penal.mp4 · https://assets.vidiq.com/compositions/ee22fcc7-43b9-4d5e-a9d1-61d66ed34a23/k16r93afbsmk3oy26kp7nk48.mp4
