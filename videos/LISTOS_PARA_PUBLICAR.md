@@ -1092,5 +1092,11 @@ Meta: 120. Fábrica: `videos/motor/p1new.sh <ids>` (voz Piper es_MX, render 3D, 
 | 1083 | e1479 | ¿Mi abuelo vs su nieto? | 5f7426be-e081-4dcd-9af0-2f6798d59743 |
 | 1084 | e1480 | ¿Mi hermana gol olímpico? | c68150c3-85f7-4071-9b8b-28a2310bfca7 |
 | 1085 | e1481 | ¿El tamalero gol olímpico? | 45ec4435-5ed9-4571-b31d-af60f8e6c404 |
+| 1086 | e1482 | ¿Mi papá gol olímpico? | c67db94e-964d-4c48-bcb7-bb6b3592c71f |
+| 1087 | e1483 | ¿La enfermera gol olímpico? | 68345918-e2bc-4da1-ad01-225ff5bdae85 |
+| 1088 | e1484 | ¿Mi sobrino gol olímpico? | 69468ce7-faab-4d87-81be-5f67e40d696c |
+| 1089 | e1485 | ¿El policía gol olímpico? | 5850ef5f-1fff-4e6a-bf8d-8bf37324d74f |
+| 1090 | e1486 | ¿Mi tío gol olímpico? | 22bdbedd-a334-40a1-830a-05d65bccc14d |
+| 1091 | e1487 | ¿La maestra gol olímpico? | 5c7579ae-2813-455e-bbad-f7ed79961595 |
 
 > Video de prueba vidIQ IA (aprobado, 104 créditos): "El penal del abuelo" → videos/vidiq_ai/abuelo_penal.mp4 · https://assets.vidiq.com/compositions/ee22fcc7-43b9-4d5e-a9d1-61d66ed34a23/k16r93afbsmk3oy26kp7nk48.mp4
