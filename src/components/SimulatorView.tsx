@@ -67,7 +67,7 @@ function Compound() {
   const share = interest[interest.length - 1] / total
 
   return (
-    <div className="grid gap-6 lg:grid-cols-[280px_1fr]">
+    <div className="grid grid-cols-1 gap-6 lg:grid-cols-[280px_minmax(0,1fr)]">
       <Card className="grid content-start gap-5">
         <Slider label="Inversión inicial" value={initial} set={setInitial} min={0} max={200000} step={1000} fmt={(n) => money(n)} />
         <Slider label="Aportación mensual" value={monthly} set={setMonthly} min={0} max={20000} step={100} fmt={(n) => money(n)} />
@@ -122,7 +122,7 @@ function Market() {
   const update = (fn: (x: SimState) => SimState) => set((p) => (p.sim ? { ...p, sim: fn(p.sim) } : p))
 
   return (
-    <div className="grid gap-6">
+    <div className="grid grid-cols-1 gap-6">
       <Card>
         <div className="flex flex-wrap items-end justify-between gap-3">
           <div>

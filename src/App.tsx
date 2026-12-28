@@ -39,19 +39,23 @@ export default function App() {
 
 function Shell() {
   const { s, xpToday, cloud } = useGame()
-  const [tab, setTab] = useState<Tab>(() => (location.hash.slice(1) as Tab) || 'learn')
+  const [tab, setTab] = useState<Tab>(() => TABS.find((t) => t.id === location.hash.slice(1))?.id ?? 'learn')
   const [playing, setPlaying] = useState<Session | null>(null)
   const [game, setGame] = useState<GameDef | null>(null)
   const [noReview, setNoReview] = useState(false)
   const [bookToOpen, setBookToOpen] = useState<string | null>(null)
   const clearBook = useCallback(() => setBookToOpen(null), [])
 
+  const gated = cloud.kind === 'checking' || cloud.kind === 'login-required'
+
   useEffect(() => {
+    // Al volver de Google el # trae la sesión: no tocarlo hasta que Supabase la haya leído.
+    if (gated) return
     history.replaceState(null, '', `#${tab}`)
     window.scrollTo(0, 0)
-  }, [tab])
+  }, [tab, gated])
 
-  if (cloud.kind === 'checking' || cloud.kind === 'login-required') return <LoginGate />
+  if (gated) return <LoginGate />
   if (!s.onboarded) return <Onboarding />
 
   const cls = `${s.bigText ? 'big-text' : ''} ${s.easyFont ? 'easy-font' : ''}`
