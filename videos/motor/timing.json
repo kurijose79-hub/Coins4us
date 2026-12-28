@@ -48267,5 +48267,47 @@
   ],
   "bpm": 128,
   "voice": "piper"
+ },
+ "a06": {
+  "dur": 25.53,
+  "segs": [
+   {
+    "text": "Los cinco hoyos más temidos de Augusta. El número uno parece fácil.",
+    "start": 0.23,
+    "end": 4.24
+   },
+   {
+    "text": "Cinco: el dieciocho. Cuesta arriba y todos mirando.",
+    "start": 4.56,
+    "end": 7.97
+   },
+   {
+    "text": "Cuatro: el diez. Una bajada brutal.",
+    "start": 8.3,
+    "end": 10.85
+   },
+   {
+    "text": "Tres: el trece. Un arroyo frente al green.",
+    "start": 11.18,
+    "end": 14.02
+   },
+   {
+    "text": "Dos: el once. Agua y viento en contra.",
+    "start": 14.34,
+    "end": 16.92
+   },
+   {
+    "text": "Uno: el doce. Solo ciento cincuenta y cinco yardas… y el arroyo se lo traga todo.",
+    "start": 17.24,
+    "end": 22.54
+   },
+   {
+    "text": "¿Cuál jugarías tú? Comenta el número.",
+    "start": 22.86,
+    "end": 25.2
+   }
+  ],
+  "bpm": 128,
+  "voice": "piper"
  }
 }

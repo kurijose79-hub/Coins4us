@@ -256,4 +256,12 @@ window.CONFIGS = Object.assign(window.CONFIGS || {}, {
     { type: 'aScore', upto: 18, from: 17, label: '¡ROMPIÓ 90!', value: '87', confetti: true },
     { type: 'aNote' },
     { type: 'aNext', label: '¿QUIÉN MANDÓ LA CARTA?', value: 'TEMPORADA 2', btn: 'COMENTA ↓' }] },
+  a06: { tag: 'LAS PESADILLAS DE AUGUSTA', shots: [
+    { type: 'aBeto', water: true, pose: 'wow', label: 'LAS PESADILLAS DE AUGUSTA', value: 'TOP 5', col: '#f5d020', stamp: '#1 TE VA A SORPRENDER', scol: RED, sy: 760 },
+    { type: 'aTee', crowd: true, out: 'good', hole: 18, stamp: '#5', scol: AG },
+    { type: 'aTee', out: 'top', hole: 10, stamp: '#4', scol: AG },
+    { type: 'aTee', water: true, out: 'water', hole: 13, stamp: '#3', scol: '#3c8fc4' },
+    { type: 'aBeto', water: true, wind: true, pose: 'wow', hole: 11, label: '#2', value: 'HOYO 11', col: '#5fb4e6' },
+    { type: 'aTee', water: true, out: 'water', hole: 12, stamp: '#1 · ¡SPLASH!', scol: RED },
+    { type: 'aNext', label: '¿CUÁL JUGARÍAS TÚ?', value: 'COMENTA EL #', btn: 'COMENTA ↓' }] },
 });
