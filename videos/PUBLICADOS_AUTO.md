@@ -51,3 +51,4 @@ Nota: Augusta (e993) aún no hecho; el 28 lleva e320 a las 21:00Z. Siguientes de
 - 6 ene 21:00Z: e1600 Papá de 60 debuta P1 · borrador 3a96e935 (rev 8e6f5e17-c38e2f22) · falta publicar
 - 7 ene 21:00Z: e1602 11 de los comentarios vs pro P1 · borrador b0a096b5 (rev 29b8b0ed-fd1e10b1) · falta publicar
 | 4 ene | a06 Las pesadillas de Augusta (top 5, 25 s; upload 54872aff) | draft 0605bef2-8821-4408-8076-8e4ed691d729, rev 3e710d51-a98ec356 | falta publicar |
+| 10 ene | a07 Bajar de 100 golpes · Parte 1 (17 s; upload 4f69a8df) | draft 1c47beba-60be-4f77-b6d3-38ac36d29000, rev 1a07fad0-43453493 | falta publicar |

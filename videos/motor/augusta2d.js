@@ -264,4 +264,10 @@ window.CONFIGS = Object.assign(window.CONFIGS || {}, {
     { type: 'aBeto', water: true, wind: true, pose: 'wow', hole: 11, label: '#2', value: 'HOYO 11', col: '#5fb4e6' },
     { type: 'aTee', water: true, out: 'water', hole: 12, stamp: '#1 · ¡SPLASH!', scol: RED },
     { type: 'aNext', label: '¿CUÁL JUGARÍAS TÚ?', value: 'COMENTA EL #', btn: 'COMENTA ↓' }] },
+  a07: { tag: 'SERIE ⛳ BAJAR DE 100 · PARTE 1', shots: [
+    { type: 'aBeto', bg: 'club', pose: 'sad', label: 'RETO: 30 DÍAS', value: 'MENOS DE 100', col: GOLD, stamp: 'O VENDO MIS PALOS', scol: RED, sy: 1060 },
+    { type: 'aBeto', bg: 'club', pose: 'sad', label: 'HOY HICE', value: '112 GOLPES', col: RED },
+    { type: 'aTee', bg: 'club', out: 'top', stamp: 'HIERRO 7', scol: RED },
+    { type: 'aBeto', bg: 'club', bag: true, x: 420, pose: 'point', title: 'TÚ ELIGES', items: ['DRIVER', 'HIERRO 7', 'PUTTER'], cols: [INK, RED, AG] },
+    { type: 'aNext', label: '¿LO LOGRO?', value: 'COMENTA EL PALO', btn: 'COMENTA ↓' }] },
 });
