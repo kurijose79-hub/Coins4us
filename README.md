@@ -8,25 +8,29 @@ el progreso se guarda en el navegador.
 
 ## Qué trae
 
-- **Prueba de nivel al inicio**: puedes empezar desde cero o contestar unas
-  preguntas rápidas (con botón “No lo sé”) para arrancar en tu nivel. Las
+- **Prueba de nivel al inicio**: puedes empezar desde cero o contestar de
+  8 a 32 preguntas, de muy fáciles a muy difíciles (con botón “No lo sé”), para
+  arrancar en tu nivel. Se puede repetir desde Perfil. Las
   unidades anteriores se marcan ⏩ y quedan abiertas para repasar.
 - **Aprende a tu manera**: eliges si aprendes leyendo, escuchando (Coini te lee
   todo en voz alta), viendo (videos sugeridos por tema) o jugando. También hay
   letra grande y letra para dislexia (Lexend).
-- **Camino de 14 unidades y 42 lecciones**, en 3 secciones:
-  1. Fundamentos: ¿Qué es el dinero? · El dinero y tú · Bancos y pagos ·
-     Interés compuesto · Economía para la vida real (inflación, tasas, PIB).
-  2. Inversor: Deudas · Renta fija (CETES) · Bolsa · ETFs · Riesgo y psicología.
-  3. Experto: Gana más dinero · Seguros e impuestos · Cripto y estafas · Retiro.
+- **8 unidades, 40 secciones y 320 niveles**: Fundamentos · Ahorro, crédito y
+  deudas · Economía · Renta fija y protección · La bolsa · Fondos y portafolio ·
+  Ingresos y negocio · Nivel experto. Cada sección trae 5 lecciones, un nivel de
+  cálculo, un repaso mixto y un jefe. El contenido vive en `src/data/curso/`
+  (formato explicado en `parse.ts`) y el orden, en `PLAN` de `src/data/course.ts`.
+- **Estrellas y dorado**: 1 estrella por terminar, 2 con 70% y 3 con 90% al
+  primer intento. El nivel se vuelve dorado 👑 con un reto contra reloj o un
+  minijuego.
 - **5 tipos de ejercicio**: opción múltiple, verdadero/falso, completar,
   relacionar pares y ordenar. Los errores regresan al final y se guardan para
   la **práctica de repaso** (que además te regala una vida).
-- **Prueba para saltar** cualquier unidad, como en Duolingo.
+- **Prueba para saltar** cualquier sección, como en Duolingo.
 - **Diversión y XP extra**: 5 minijuegos (Relámpago, Clasifica, Atrapa
   monedas, Memorama, Cálculo veloz), misiones diarias, cofre diario, cofres al
-  terminar cada unidad, **XP doble** por 15 minutos, combos, rachas, vidas,
-  gemas, tienda y 17 logros.
+  terminar cada sección, **XP doble** por 15 minutos, combos, rachas, vidas,
+  gemas, tienda y 21 logros.
 - **Coini, tutor con IA** (dentro de claude.ai): “explícamelo más fácil”,
   “dame un ejemplo real” y un chat para preguntar lo que sea.
 - **Videos, libros y laboratorio** (calculadora de interés compuesto y bolsa

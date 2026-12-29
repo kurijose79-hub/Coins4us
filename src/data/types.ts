@@ -17,6 +17,8 @@ export interface Lesson {
   emoji: string
   cards: TeachCard[]
   exercises: Exercise[]
+  /** Niveles armados solos: cálculo, repaso mixto o jefe de sección. */
+  type?: 'numbers' | 'mix' | 'boss'
 }
 
 export interface Unit {

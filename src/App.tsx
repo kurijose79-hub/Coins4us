@@ -2,13 +2,14 @@ import { useCallback, useEffect, useState } from 'react'
 import { ALL_LESSONS } from './data/course'
 import { TIPS } from './data/tips'
 import { GameProvider, MAX_HEARTS, nextHeartIn, useGame } from './lib/store'
-import { lessonSession, reviewSession, testSession } from './lib/sessions'
-import { GameRunner, GamesView, type GameDef } from './components/Games'
+import { goldSession, lessonSession, reviewSession, testSession } from './lib/sessions'
+import { GAMES, GameRunner, GamesView, type GameDef } from './components/Games'
 import { BoostBadge, QuestsCard } from './components/Quests'
 import { TutorChat } from './components/Tutor'
 import type { Session } from './components/LessonPlayer'
 import { BooksView } from './components/BooksView'
 import { Coini } from './components/Coini'
+import { GoldModal } from './components/GoldModal'
 import { LearnPath } from './components/LearnPath'
 import { LessonPlayer } from './components/LessonPlayer'
 import { Onboarding } from './components/Onboarding'
@@ -38,10 +39,12 @@ export default function App() {
 }
 
 function Shell() {
-  const { s, xpToday, cloud } = useGame()
+  const { s, xpToday, cloud, winGold } = useGame()
   const [tab, setTab] = useState<Tab>(() => TABS.find((t) => t.id === location.hash.slice(1))?.id ?? 'learn')
   const [playing, setPlaying] = useState<Session | null>(null)
   const [game, setGame] = useState<GameDef | null>(null)
+  /** Nivel que se quiere volver dorado: primero se elige cómo; con `game` ya está en el minijuego. */
+  const [gold, setGold] = useState<{ lessonId: string; game: boolean } | null>(null)
   const [noReview, setNoReview] = useState(false)
   const [bookToOpen, setBookToOpen] = useState<string | null>(null)
   const clearBook = useCallback(() => setBookToOpen(null), [])
@@ -59,7 +62,16 @@ function Shell() {
   if (!s.onboarded) return <Onboarding />
 
   const cls = `${s.bigText ? 'big-text' : ''} ${s.easyFont ? 'easy-font' : ''}`
-  if (playing) return <div className={cls}><LessonPlayer session={playing} onExit={() => setPlaying(null)} /></div>
+  const goldLesson = gold && ALL_LESSONS.find((l) => l.id === gold.lessonId)
+  const goldGame = goldLesson && GAMES[ALL_LESSONS.indexOf(goldLesson) % GAMES.length]
+  if (playing) {
+    const id = playing.kind === 'lesson' ? playing.lessonId : undefined
+    const askGold = id && !s.lessons[id]?.gold ? () => { setPlaying(null); setGold({ lessonId: id, game: false }) } : undefined
+    return <div className={cls}><LessonPlayer session={playing} onExit={() => setPlaying(null)} onGold={askGold} /></div>
+  }
+  if (gold?.game && goldLesson && goldGame) {
+    return <div className={cls}><GameRunner game={goldGame} gold={{ title: goldLesson.title, onWin: () => winGold(goldLesson.id) }} onExit={() => setGold(null)} /></div>
+  }
   if (game) return <div className={cls}><GameRunner game={game} onExit={() => setGame(null)} /></div>
 
   const practice = () => {
@@ -118,7 +130,8 @@ function Shell() {
                   <LearnPath
                     onStart={(l, u) => setPlaying(lessonSession(l, u))}
                     onOpenBook={(id) => { setBookToOpen(id); setTab('books') }}
-                    onTest={(ui) => setPlaying(testSession(ui))}
+                    onTest={(ui) => setPlaying(testSession(ui, s))}
+                    onGold={(l) => setGold({ lessonId: l.id, game: false })}
                     onGame={setGame}
                   />
                 </>
@@ -162,6 +175,16 @@ function Shell() {
       </div>
 
       {tab === 'learn' && <TutorChat />}
+
+      {goldLesson && goldGame && (
+        <GoldModal
+          lesson={goldLesson}
+          game={goldGame}
+          onChallenge={() => { setPlaying(goldSession(goldLesson, goldLesson.unit)); setGold(null) }}
+          onGame={() => setGold({ lessonId: goldLesson.id, game: true })}
+          onClose={() => setGold(null)}
+        />
+      )}
 
       {/* Bottom bar (mobile) */}
       <nav className="fixed inset-x-0 bottom-0 z-30 grid grid-cols-6 border-t-2 border-slate-100 bg-white pb-[env(safe-area-inset-bottom)] md:hidden dark:border-slate-800 dark:bg-slate-900">

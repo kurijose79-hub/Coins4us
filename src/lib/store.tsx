@@ -4,6 +4,8 @@ import { startCloud, type CloudStatus } from './cloud'
 
 export const MAX_HEARTS = 5
 const HEART_REGEN_MS = 20 * 60 * 1000
+export const GOLD_XP = 20
+export const GOLD_GEMS = 15
 export const BOOST_MS = 15 * 60 * 1000
 const KEY = 'coins4us:v1'
 
@@ -40,7 +42,9 @@ export interface GameState {
   bestStreak: number
   lastDay: string | null
   xpByDay: Record<string, number>
-  lessons: Record<string, { stars: number; plays: number; placed?: boolean }>
+  lessons: Record<string, { stars: number; plays: number; placed?: boolean; gold?: boolean }>
+  /** Versión del curso con la que se guardó el progreso (2 = 320 niveles). */
+  courseV: number
   books: string[]
   videos: string[]
   myVideos: SavedVideo[]
@@ -62,6 +66,8 @@ export const today = () => new Date().toLocaleDateString('en-CA')
 const yesterday = () => new Date(Date.now() - 86400000).toLocaleDateString('en-CA')
 const emptyDay = (): DayStats => ({ day: today(), lessons: 0, games: 0, perfect: 0, combo: 0, reviews: 0, books: 0 })
 
+const COURSE_V = 2
+
 const initial: GameState = {
   name: '',
   onboarded: false,
@@ -81,6 +87,7 @@ const initial: GameState = {
   lastDay: null,
   xpByDay: {},
   lessons: {},
+  courseV: COURSE_V,
   books: [],
   videos: [],
   myVideos: [],
@@ -98,8 +105,20 @@ const initial: GameState = {
   updatedAt: 0,
 }
 
+/** Lecciones que existían antes de la versión 2: u0l1…u9l3, ub, ue, ug y up. */
+const OLD_LESSON = /^u[0-9begp]l[1-3]$/
+
 export function normalize(raw: Partial<GameState>): GameState {
-  return { ...initial, ...raw }
+  const s: GameState = { ...initial, ...raw }
+  if (raw.courseV === COURSE_V) return s
+  // El curso creció: si ya te habías saltado una sección completa, sus niveles nuevos también cuentan como saltados.
+  const lessons = { ...s.lessons }
+  for (const u of UNITS) {
+    const old = u.lessons.filter((l) => OLD_LESSON.test(l.id))
+    if (!old.length || !old.every((l) => lessons[l.id]?.placed)) continue
+    for (const l of u.lessons) lessons[l.id] ??= { stars: 0, plays: 0, placed: true }
+  }
+  return { ...s, lessons, courseV: COURSE_V }
 }
 
 function load(): GameState {
@@ -174,6 +193,8 @@ interface Ctx {
   finishLesson: (r: LessonResult) => void
   finishReview: (xp: number, fixed: string[], missed: string[], combo: number) => void
   finishGame: (game: string, score: number, xp: number) => void
+  /** Vuelve dorado un nivel ya terminado. */
+  winGold: (lessonId: string) => void
   placeAt: (unitIndex: number) => void
   isUnlocked: (lessonId: string) => boolean
   xpToday: number
@@ -257,7 +278,7 @@ export function GameProvider({ children }: { children: ReactNode }) {
             mistakes,
             gems: next.gems + (prev && !prev.placed ? 2 : 10) + (r.perfect ? 5 : 0),
             perfectLessons: next.perfectLessons + (r.perfect ? 1 : 0),
-            lessons: { ...next.lessons, [r.id]: { stars: Math.max(r.stars, prev?.stars ?? 0), plays: (prev?.plays ?? 0) + 1 } },
+            lessons: { ...next.lessons, [r.id]: { stars: Math.max(r.stars, prev?.stars ?? 0), plays: (prev?.plays ?? 0) + 1, ...(prev?.gold ? { gold: true } : {}) } },
           }
         }),
       finishReview: (xp, fixed, missed, combo) =>
@@ -272,6 +293,12 @@ export function GameProvider({ children }: { children: ReactNode }) {
           let next = gain(p, xp)
           next = bump(next, { games: 1 })
           return { ...next, gamesPlayed: next.gamesPlayed + 1, gameBest: { ...next.gameBest, [game]: Math.max(score, next.gameBest[game] ?? 0) } }
+        }),
+      winGold: (id) =>
+        set((p) => {
+          const prev = p.lessons[id]
+          if (!prev || prev.placed || prev.gold) return p
+          return { ...gain(p, GOLD_XP), gems: p.gems + GOLD_GEMS, lessons: { ...p.lessons, [id]: { ...prev, gold: true } } }
         }),
       placeAt: (unitIndex) =>
         set((p) => {

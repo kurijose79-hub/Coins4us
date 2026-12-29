@@ -1,5 +1,5 @@
 import { useState } from 'react'
-import { UNITS } from '../data/course'
+import { WORLDS } from '../data/course'
 import { useGame } from '../lib/store'
 import { youtubeId, ytSearch } from '../lib/format'
 import { sfx } from '../lib/sfx'
@@ -110,11 +110,11 @@ export function VideosView() {
         <h2 className="mb-1 text-xl font-black text-slate-800 dark:text-white">🔎 Explora por tema</h2>
         <p className="mb-3 text-sm text-slate-500">Abre YouTube con la búsqueda lista. Copia el link del video que te guste y agrégalo arriba.</p>
         <div className="grid gap-3 sm:grid-cols-2">
-          {UNITS.map((u) => (
-            <div key={u.id} className="rounded-2xl border-2 border-b-4 p-4" style={{ borderColor: u.color }}>
-              <p className="mb-2 font-black" style={{ color: u.shadow }}>{u.title}</p>
+          {WORLDS.map((u) => (
+            <div key={u.index} className="rounded-2xl border-2 border-b-4 p-4" style={{ borderColor: u.color }}>
+              <p className="mb-2 font-black" style={{ color: u.shadow }}>{u.emoji} {u.title}</p>
               <div className="flex flex-wrap gap-2">
-                {u.videoQueries.map((q) => (
+                {u.units.flatMap((x) => x.videoQueries).map((q) => (
                   <a key={q} href={ytSearch(q)} target="_blank" rel="noreferrer" className="rounded-full bg-slate-100 px-3 py-1 text-sm font-semibold text-slate-700 hover:bg-red-100 hover:text-red-700 dark:bg-slate-800 dark:text-slate-200">
                     ▶ {q}
                   </a>

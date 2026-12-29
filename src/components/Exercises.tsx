@@ -143,17 +143,18 @@ function Match({ ex, setSel }: { ex: Extract<Exercise, { kind: 'match' }>; setSe
   const right = useMemo(() => shuffle(ex.pairs.map((_, i) => i)), [ex])
   const [pickL, setPickL] = useState<number | null>(null)
   const [pickR, setPickR] = useState<number | null>(null)
-  const [done, setDone] = useState<number[]>([])
+  // Dos parejas pueden compartir la misma respuesta (p. ej. dos "Defensiva"): cada lado lleva su cuenta.
+  const [done, setDone] = useState<{ l: number[]; r: number[] }>({ l: [], r: [] })
   const [bad, setBad] = useState<[number, number] | null>(null)
   const [mistakes, setMistakes] = useState(0)
 
   const attempt = (l: number | null, r: number | null) => {
     if (l === null || r === null) return
-    if (l === r) {
+    if (ex.pairs[l][1] === ex.pairs[r][1]) {
       sfx.correct()
-      const nd = [...done, l]
+      const nd = { l: [...done.l, l], r: [...done.r, r] }
       setDone(nd)
-      setSel({ matched: nd.length, mistakes })
+      setSel({ matched: nd.l.length, mistakes })
     } else {
       sfx.wrong()
       setMistakes((m) => m + 1)
@@ -165,7 +166,7 @@ function Match({ ex, setSel }: { ex: Extract<Exercise, { kind: 'match' }>; setSe
   }
 
   const cls = (side: 'l' | 'r', i: number) => {
-    if (done.includes(i)) return 'border-green-300 bg-green-50 text-green-600 opacity-60 dark:bg-green-950'
+    if (done[side].includes(i)) return 'border-green-300 bg-green-50 text-green-600 opacity-60 dark:bg-green-950'
     if (bad && (side === 'l' ? bad[0] : bad[1]) === i) return 'shake border-rose-400 bg-rose-50 text-rose-600 dark:bg-rose-950'
     if ((side === 'l' ? pickL : pickR) === i) return 'border-sky-400 bg-sky-50 text-sky-700 dark:bg-sky-950 dark:text-sky-300'
     return 'border-slate-200 bg-white text-slate-700 dark:border-slate-700 dark:bg-slate-800 dark:text-slate-100'
@@ -177,14 +178,14 @@ function Match({ ex, setSel }: { ex: Extract<Exercise, { kind: 'match' }>; setSe
       <div className="grid grid-cols-2 gap-3">
         <div className="grid gap-3">
           {left.map((i) => (
-            <button key={i} disabled={done.includes(i)} onClick={() => { sfx.tap(); setPickL(i); attempt(i, pickR) }} className={`press min-h-16 rounded-2xl border-2 border-b-4 p-3 font-bold ${cls('l', i)}`}>
+            <button key={i} disabled={done.l.includes(i)} onClick={() => { sfx.tap(); setPickL(i); attempt(i, pickR) }} className={`press min-h-16 rounded-2xl border-2 border-b-4 p-3 font-bold ${cls('l', i)}`}>
               {ex.pairs[i][0]}
             </button>
           ))}
         </div>
         <div className="grid gap-3">
           {right.map((i) => (
-            <button key={i} disabled={done.includes(i)} onClick={() => { sfx.tap(); setPickR(i); attempt(pickL, i) }} className={`press min-h-16 rounded-2xl border-2 border-b-4 p-3 font-bold ${cls('r', i)}`}>
+            <button key={i} disabled={done.r.includes(i)} onClick={() => { sfx.tap(); setPickR(i); attempt(pickL, i) }} className={`press min-h-16 rounded-2xl border-2 border-b-4 p-3 font-bold ${cls('r', i)}`}>
               {ex.pairs[i][1]}
             </button>
           ))}

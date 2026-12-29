@@ -1,13 +1,11 @@
-import { useMemo, useState } from 'react'
-import { UNITS } from '../data/course'
-import { grade } from './Exercises'
-import { placementQuestions } from '../lib/sessions'
-import { shuffle } from '../lib/format'
+import { useState } from 'react'
+import { UNITS, WORLDS } from '../data/course'
 import { useGame, type LearnStyle } from '../lib/store'
 import { sfx } from '../lib/sfx'
 import { speak } from '../lib/speak'
 import { Coini } from './Coini'
 import { GoogleButton } from './Account'
+import { Placement } from './Placement'
 import { Bar, Btn } from './ui'
 
 const GOALS = [
@@ -123,17 +121,17 @@ export function Onboarding() {
               </button>
               <button onClick={() => setStep(5)} className="press rounded-3xl border-2 border-b-4 border-slate-200 bg-white p-4 text-left dark:border-slate-700 dark:bg-slate-800">
                 <p className="text-lg font-black text-slate-800 dark:text-white">🧭 Ya sé algo: encuentra mi nivel</p>
-                <p className="text-sm text-slate-500">Unas preguntas rápidas para saber dónde empezar</p>
+                <p className="text-sm text-slate-500">De 8 a 32 preguntas, de muy fáciles a muy difíciles</p>
               </button>
             </div>
           </>
         )}
-        {step === 5 && <Placement onDone={(u) => { setStartUnit(u); setStep(6) }} />}
+        {step === 5 && <Placement onDone={(section) => { setStartUnit(section); setStep(6) }} />}
         {step === 6 && (
           <>
             <Coini size={120} mood="wow" className="mx-auto" />
             <h2 className="my-4 text-2xl font-black text-slate-800 dark:text-white">
-              {startUnit === 0 ? '¡Empezamos desde el principio!' : `¡Muy bien! Empiezas en la unidad ${startUnit + 1}`}
+              {startUnit === 0 ? '¡Empezamos desde el principio!' : `¡Muy bien! Empiezas en la unidad ${WORLDS.findIndex((w) => w.from === startUnit) + 1}`}
             </h2>
             <div className="mb-6 rounded-3xl border-b-4 p-4 text-left text-white" style={{ background: UNITS[startUnit].color, borderColor: UNITS[startUnit].shadow }}>
               <p className="text-xs font-extrabold uppercase opacity-80">Tu punto de partida</p>
@@ -154,48 +152,6 @@ export function Onboarding() {
             {s.xp > 0 && <p className="mt-3 text-xs text-slate-400">Conservas tus {s.xp} XP.</p>}
           </>
         )}
-      </div>
-    </div>
-  )
-}
-
-function Placement({ onDone }: { onDone: (unit: number) => void }) {
-  const qs = useMemo(() => placementQuestions(), [])
-  const [i, setI] = useState(0)
-  const [misses, setMisses] = useState<number[]>([])
-  const [flash, setFlash] = useState<null | boolean>(null)
-  const q = qs[i]
-  const order = useMemo(() => shuffle(q.ex.kind === 'choice' ? q.ex.options.map((_, k) => k) : []), [q])
-
-  const answer = (sel: number | boolean | null) => {
-    const ok = sel !== null && grade(q.ex, sel)
-    if (ok) sfx.correct()
-    else sfx.wrong()
-    setFlash(ok)
-    const m = ok ? misses : [...misses, q.unit]
-    setTimeout(() => {
-      setFlash(null)
-      setMisses(m)
-      if (m.length >= 2 || i + 1 >= qs.length) onDone(m.length ? m[0] : qs.length - 1)
-      else setI(i + 1)
-    }, 450)
-  }
-
-  const prompt = q.ex.kind === 'choice' || q.ex.kind === 'truefalse' ? q.ex.prompt : ''
-  return (
-    <div className="text-left">
-      <p className="mb-1 text-center text-sm font-extrabold uppercase text-purple-500">Prueba de nivel · pregunta {i + 1}</p>
-      <p className="mb-4 text-center text-xs text-slate-400">Si no sabes, toca “No lo sé”: está perfecto.</p>
-      <h2 className={`mb-5 rounded-3xl border-2 p-4 text-xl font-black ${flash === true ? 'border-green-400' : flash === false ? 'shake border-rose-400' : 'border-slate-200 dark:border-slate-700'} text-slate-800 dark:text-white`}>{prompt}</h2>
-      <div className="grid gap-2">
-        {q.ex.kind === 'choice' && order.map((k) => <Choice key={k} active={false} onClick={() => answer(k)}>{q.ex.kind === 'choice' ? q.ex.options[k] : ''}</Choice>)}
-        {q.ex.kind === 'truefalse' && (
-          <>
-            <Choice active={false} onClick={() => answer(true)}>✅ Verdadero</Choice>
-            <Choice active={false} onClick={() => answer(false)}>❌ Falso</Choice>
-          </>
-        )}
-        <button onClick={() => answer(null)} className="mt-2 rounded-2xl p-3 font-bold text-slate-400 hover:bg-slate-100 dark:hover:bg-slate-800">🤷 No lo sé</button>
       </div>
     </div>
   )

@@ -7,6 +7,7 @@ import { Coini } from './Coini'
 import { Bar, Btn, Card } from './ui'
 import { AccountCard } from './Account'
 import { STYLES } from './Onboarding'
+import { Placement } from './Placement'
 
 function lastDays(n: number) {
   return Array.from({ length: n }, (_, i) => {
@@ -16,10 +17,11 @@ function lastDays(n: number) {
 }
 
 export function ProfileView() {
-  const { s, set, reset } = useGame()
+  const { s, set, reset, placeAt } = useGame()
   const [confirm, setConfirm] = useState(false)
   const lvl = levelFor(s.xp)
-  const done = Object.keys(s.lessons).length
+  const played = Object.values(s.lessons).filter((l) => !l.placed)
+  const [retest, setRetest] = useState(false)
   const days = lastDays(7)
   const maxXp = Math.max(s.dailyGoal, ...days.map((d) => s.xpByDay[d.key] ?? 0))
 
@@ -45,11 +47,13 @@ export function ProfileView() {
 
       <AccountCard />
 
-      <section className="grid grid-cols-2 gap-3 sm:grid-cols-4">
+      <section className="grid grid-cols-2 gap-3 sm:grid-cols-3">
         {[
           ['🔥', s.streak, 'Racha actual'],
           ['⚡', s.xp, 'XP total'],
-          ['📘', `${done}/${ALL_LESSONS.length}`, 'Lecciones'],
+          ['📘', `${played.length}/${ALL_LESSONS.length}`, 'Niveles'],
+          ['⭐', played.reduce((n, l) => n + l.stars, 0), 'Estrellas'],
+          ['👑', played.filter((l) => l.gold).length, 'Dorados'],
           ['🏅', s.bestStreak, 'Mejor racha'],
         ].map(([e, v, l]) => (
           <Card key={l as string} className="p-4!">
@@ -58,6 +62,21 @@ export function ProfileView() {
           </Card>
         ))}
       </section>
+
+      <Card>
+        <h2 className="mb-1 font-black text-slate-800 dark:text-white">🧭 Prueba de nivel</h2>
+        <p className="mb-4 text-sm text-slate-500">De 8 a 32 preguntas, de muy fáciles a muy difíciles. Si sabes más, saltas unidades. Nunca pierdes lo que ya ganaste.</p>
+        <Btn variant="blue" className="w-full" onClick={() => setRetest(true)}>Encontrar mi nivel</Btn>
+      </Card>
+
+      {retest && (
+        <div className="fixed inset-0 z-40 overflow-y-auto bg-white p-5 dark:bg-slate-900">
+          <div className="mx-auto max-w-md">
+            <button aria-label="Salir" onClick={() => setRetest(false)} className="mb-2 text-3xl font-bold text-slate-400">×</button>
+            <Placement onDone={(section) => { placeAt(section); setRetest(false) }} />
+          </div>
+        </div>
+      )}
 
       <Card>
         <h2 className="mb-1 font-black text-slate-800 dark:text-white">XP por día · últimos 7 días</h2>

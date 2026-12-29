@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useRef, useState } from 'react'
 import type { Exercise, TeachCard } from '../data/types'
-import { useGame, xpMult } from '../lib/store'
+import { GOLD_GEMS, GOLD_XP, useGame, xpMult } from '../lib/store'
 import { sfx } from '../lib/sfx'
 import { speak, stopSpeaking } from '../lib/speak'
 import { ytSearch } from '../lib/format'
@@ -13,7 +13,7 @@ import { ExplainButtons } from './Tutor'
 export interface Item { ex: Exercise; key: string }
 
 export interface Session {
-  kind: 'lesson' | 'review' | 'test'
+  kind: 'lesson' | 'review' | 'test' | 'gold'
   title: string
   color: string
   cards: TeachCard[]
@@ -21,6 +21,8 @@ export interface Session {
   lessonId?: string
   unitIndex?: number
   maxMistakes?: number
+  /** Límite de tiempo en segundos (reto dorado). */
+  seconds?: number
 }
 
 type Step = { type: 'card'; i: number } | { type: 'ex'; i: number; retry?: boolean }
@@ -30,9 +32,12 @@ const COMFORT = ['¡Casi! Así se aprende 💪', 'Tranquilo, lo repasamos al fin
 
 export const exText = (ex: Exercise) => (ex.kind === 'fill' ? `${ex.before} … ${ex.after}` : ex.prompt)
 
-export function LessonPlayer({ session, onExit }: { session: Session; onExit: () => void }) {
-  const { s, set, loseHeart, finishLesson, finishReview, placeAt } = useGame()
-  const isTest = session.kind === 'test'
+export function LessonPlayer({ session, onExit, onGold }: { session: Session; onExit: () => void; onGold?: () => void }) {
+  const { s, set, loseHeart, finishLesson, finishReview, placeAt, winGold } = useGame()
+  const isGold = session.kind === 'gold'
+  /** Prueba o reto: no gasta vidas, pero solo permite unos cuantos errores. */
+  const isTest = session.kind === 'test' || isGold
+  const [left, setLeft] = useState(session.seconds ?? 0)
   const initialSteps = useMemo<Step[]>(
     () => [...session.cards.map((_, i) => ({ type: 'card' as const, i })), ...session.items.map((_, i) => ({ type: 'ex' as const, i }))],
     [session],
@@ -72,9 +77,11 @@ export function LessonPlayer({ session, onExit }: { session: Session; onExit: ()
     else if (ex) speak(exText(ex))
   }, [pos, listen, card, ex, finished])
 
-  const baseXp = session.kind === 'review' ? 10 + session.items.length : isTest ? 25 : 10 + session.items.length * 2
-  const xpEarned = (baseXp + (mistakes === 0 ? 5 : 0) + Math.min(5, Math.floor(bestCombo / 3))) * mult
-  const stars = mistakes === 0 ? 3 : mistakes <= 2 ? 2 : 1
+  const baseXp = session.kind === 'review' ? 10 + session.items.length : isGold ? GOLD_XP : isTest ? 25 : 10 + session.items.length * 2
+  const xpEarned = (baseXp + (isGold ? 0 : (mistakes === 0 ? 5 : 0) + Math.min(5, Math.floor(bestCombo / 3)))) * mult
+  // Puntuación: respuestas correctas al primer intento. 90% o más = 3 estrellas, 70% = 2, menos = 1.
+  const firstTry = 1 - new Set(missed).size / Math.max(1, session.items.length)
+  const stars = firstTry >= 0.9 ? 3 : firstTry >= 0.7 ? 2 : 1
 
   const finish = (outcome: 'pass' | 'fail') => {
     setElapsed(Math.round((Date.now() - startedAt) / 1000))
@@ -87,12 +94,28 @@ export function LessonPlayer({ session, onExit }: { session: Session; onExit: ()
     const base = xpEarned / mult
     if (session.kind === 'lesson' && session.lessonId) finishLesson({ id: session.lessonId, stars, xp: base, perfect: mistakes === 0, combo: bestCombo, missed, fixed })
     else if (session.kind === 'review') finishReview(base, fixed, missed, bestCombo)
+    else if (isGold && session.lessonId) winGold(session.lessonId)
     else if (isTest && session.unitIndex !== undefined) {
       placeAt(session.unitIndex + 1)
       set((p) => ({ ...p, gems: p.gems + 20 }))
       finishReview(base, [], [], bestCombo)
     }
   }
+
+  const timeUp = useRef(() => {})
+  useEffect(() => {
+    timeUp.current = () => { if (!finished) finish('fail') }
+  })
+  useEffect(() => {
+    if (!session.seconds || finished) return
+    const end = startedAt + session.seconds * 1000
+    const t = setInterval(() => {
+      const l = Math.ceil((end - Date.now()) / 1000)
+      setLeft(Math.max(0, l))
+      if (l <= 0) timeUp.current()
+    }, 500)
+    return () => clearInterval(t)
+  }, [session.seconds, startedAt, finished])
 
   const next = () => {
     setSel(null)
@@ -141,14 +164,13 @@ export function LessonPlayer({ session, onExit }: { session: Session; onExit: ()
 
   if (finished) {
     const secs = elapsed
-    const answered = session.items.length
-    const accuracy = Math.round((answered / (answered + mistakes)) * 100)
+    const accuracy = Math.round(firstTry * 100)
     if (finished === 'fail') {
       return (
         <div className="fixed inset-0 z-40 flex flex-col items-center justify-center gap-5 bg-white p-6 text-center dark:bg-slate-900">
           <Coini size={130} mood="sad" />
           <h1 className="text-3xl font-black text-slate-800 dark:text-white">¡Casi lo logras!</h1>
-          <p className="max-w-sm text-slate-500">Esta prueba permite máximo {session.maxMistakes ?? 2} errores. No pasa nada: aprender las lecciones de esta unidad te dejará listo. 💪</p>
+          <p className="max-w-sm text-slate-500">{session.seconds && left <= 0 ? 'Se acabó el tiempo.' : `${isGold ? 'Este reto' : 'Esta prueba'} permite máximo ${session.maxMistakes} ${session.maxMistakes === 1 ? 'error' : 'errores'}.`} {isGold ? 'Puedes intentarlo las veces que quieras. 💪' : 'No pasa nada: aprender las lecciones de esta sección te dejará listo. 💪'}</p>
           <Btn className="w-full max-w-sm" onClick={onExit}>Volver al camino</Btn>
         </div>
       )
@@ -158,7 +180,7 @@ export function LessonPlayer({ session, onExit }: { session: Session; onExit: ()
         <Confetti />
         <Coini size={140} mood="wow" className="bounce" />
         <h1 className="text-3xl font-black text-amber-500">
-          {isTest ? '¡Unidad desbloqueada! 🔓' : session.kind === 'review' ? '¡Repaso completado! +1 ❤️' : '¡Lección completada!'}
+          {isGold ? '¡Nivel dorado! 👑' : isTest ? '¡Sección completada! 🔓' : session.kind === 'review' ? '¡Repaso completado! +1 ❤️' : '¡Lección completada!'}
         </h1>
         {session.kind === 'lesson' && (
           <div className="flex gap-1 text-5xl">
@@ -174,8 +196,13 @@ export function LessonPlayer({ session, onExit }: { session: Session; onExit: ()
         </div>
         {bestCombo >= 5 && <p className="font-bold text-orange-500">🔥 Mejor combo: {bestCombo} seguidas</p>}
         {mistakes === 0 && session.kind === 'lesson' && <p className="font-bold text-purple-500">💎 ¡Lección perfecta! +5 gemas extra</p>}
-        {isTest && <p className="font-bold text-sky-500">💎 +20 gemas por saltar con estilo</p>}
-        <Btn className="w-full max-w-md" onClick={onExit}>Continuar</Btn>
+        {session.kind === 'lesson' && stars < 3 && <p className="text-sm font-bold text-slate-500">{stars === 2 ? 'Con 90% de precisión ganas 3 estrellas.' : 'Con 70% ganas 2 estrellas y con 90%, 3.'}</p>}
+        {isGold && <p className="font-bold text-sky-500">💎 +{GOLD_GEMS} gemas</p>}
+        {isTest && !isGold && <p className="font-bold text-sky-500">💎 +20 gemas por saltar con estilo</p>}
+        <div className="grid w-full max-w-md gap-3">
+          {onGold && <Btn variant="gold" onClick={onGold}>👑 Volverlo dorado</Btn>}
+          <Btn onClick={onExit}>Continuar</Btn>
+        </div>
       </div>
     )
   }
@@ -185,6 +212,7 @@ export function LessonPlayer({ session, onExit }: { session: Session; onExit: ()
       <header className="mx-auto flex w-full max-w-3xl items-center gap-4 px-4 pt-5">
         <button aria-label="Salir" onClick={() => setConfirmExit(true)} className="text-3xl font-bold text-slate-400 hover:text-slate-600">×</button>
         <Bar value={pos / total} color={session.color} className="flex-1" />
+        {session.seconds && <span className={`font-extrabold ${left <= 20 ? 'text-rose-500' : 'text-slate-500'}`}>⏱️ {Math.floor(left / 60)}:{String(left % 60).padStart(2, '0')}</span>}
         {isTest ? (
           <span className="font-extrabold text-orange-500" title="Errores permitidos">🎯 {Math.max(0, (session.maxMistakes ?? 2) - mistakes)}</span>
         ) : (

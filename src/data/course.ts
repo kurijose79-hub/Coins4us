@@ -1,4 +1,15 @@
-import type { Unit } from './types'
+import type { Lesson, Unit } from './types'
+import { parseCourse } from './curso/parse'
+import { numberExercises, type GenId } from './numbers'
+import { seeded, shuffleWith } from '../lib/rng'
+import { EXTRA_U1, NEW_U1 } from './curso/u1'
+import { EXTRA_U2, NEW_U2 } from './curso/u2'
+import { EXTRA_U3, NEW_U3 } from './curso/u3'
+import { EXTRA_U4, NEW_U4 } from './curso/u4'
+import { EXTRA_U5, NEW_U5 } from './curso/u5'
+import { EXTRA_U6, NEW_U6 } from './curso/u6'
+import { EXTRA_U7, NEW_U7 } from './curso/u7'
+import { EXTRA_U8, NEW_U8 } from './curso/u8'
 import { U_BANKS, U_EARN, U_ECON, U_MONEY, U_PROTECT } from './unitsExtra'
 
 const BASE: Unit[] = [
@@ -511,12 +522,67 @@ const BASE: Unit[] = [
 
 const [u1, u2, u3, u4, u5, u6, u7, u8, u9] = BASE
 
-export const UNITS: Unit[] = [U_MONEY, u1, U_BANKS, u2, U_ECON, u3, u4, u5, u6, u7, U_EARN, U_PROTECT, u8, u9]
+const ORIGINAL: Unit[] = [U_MONEY, u1, U_BANKS, u2, u3, U_ECON, u4, U_PROTECT, u5, u6, u7, U_EARN, u8, u9]
+const { units: NEW_UNITS, extra: EXTRA } = parseCourse(EXTRA_U1, NEW_U1, EXTRA_U2, NEW_U2, EXTRA_U3, NEW_U3, EXTRA_U4, NEW_U4, EXTRA_U5, NEW_U5, EXTRA_U6, NEW_U6, EXTRA_U7, NEW_U7, EXTRA_U8, NEW_U8)
 
-export const SECTIONS = [
-  { from: 0, title: 'Sección 1 · Fundamentos', desc: 'Dinero, bancos, ahorro y economía básica', emoji: '🌱' },
-  { from: 5, title: 'Sección 2 · Inversor', desc: 'Deudas, renta fija, bolsa, ETFs y psicología', emoji: '📈' },
-  { from: 10, title: 'Sección 3 · Experto', desc: 'Ingresos, protección, cripto y tu plan de vida', emoji: '🏆' },
+/** Secciones de cada unidad, en orden, con los tipos de cálculo de su nivel "Números". */
+const PLAN: { title: string; desc: string; emoji: string; color: string; shadow: string; sections: [string, GenId[]][] }[] = [
+  { title: 'Fundamentos', desc: 'Dinero, bancos, compras y hábitos', emoji: '🌱', color: '#22c55e', shadow: '#15803d', sections: [
+    ['u0', ['porcentaje', 'unidad', 'ganancia']], ['u1', ['hormiga', 'fondo', 'porcentaje']], ['ub', ['iva', 'interes', 'anual']], ['sc', ['descuento', 'unidad', 'iva']], ['sm', ['meta', 'plazo', 'ahorro']]] },
+  { title: 'Ahorro, crédito y deudas', desc: 'Haz crecer tu ahorro y domina el crédito', emoji: '💳', color: '#ef4444', shadow: '#b91c1c', sections: [
+    ['u2', ['regla72', 'compuesto', 'rendimiento']], ['u3', ['interes', 'costoCredito', 'uso']], ['sk', ['uso', 'costoCredito', 'capacidad']], ['sh', ['capacidad', 'porcentaje', 'meta']], ['sa', ['compuesto', 'tasaReal', 'fondo']]] },
+  { title: 'Economía', desc: 'Precios, tasas, dólar y crisis', emoji: '🌎', color: '#0891b2', shadow: '#155e75', sections: [
+    ['ue', ['inflacion', 'tasaReal', 'porcentaje']], ['sd', ['ganancia', 'unidad', 'descuento']], ['sb', ['puntosBase', 'tasaReal', 'inflacion']], ['sx', ['cambio', 'porcentaje', 'iva']], ['sg', ['recuperar', 'inflacion', 'cambio']]] },
+  { title: 'Renta fija y protección', desc: 'CETES, bonos, seguros e impuestos', emoji: '🛡️', color: '#7c3aed', shadow: '#5b21b6', sections: [
+    ['u4', ['tasaReal', 'compuesto', 'cupon']], ['sr', ['duracion', 'cupon', 'puntosBase']], ['up', ['deducible', 'iva', 'porcentaje']], ['ss', ['deducible', 'anual', 'fondo']], ['st', ['neto', 'iva', 'porcentaje']]] },
+  { title: 'La bolsa', desc: 'Acciones, empresas y cuánto valen', emoji: '📈', color: '#ea580c', shadow: '#9a3412', sections: [
+    ['u5', ['dividendo', 'pu', 'rendimiento']], ['so', ['comision', 'rendimiento', 'cambio']], ['se', ['margen', 'rendimiento', 'pu']], ['sv', ['pu', 'seguridad', 'margen']], ['sf', ['dividendo', 'pu', 'rendimiento']]] },
+  { title: 'Fondos y portafolio', desc: 'ETFs, mezcla, riesgo y psicología', emoji: '🧺', color: '#2563eb', shadow: '#1e40af', sections: [
+    ['u6', ['comision', 'dca', 'asignacion']], ['sq', ['dividendo', 'comision', 'asignacion']], ['sp', ['asignacion', 'caida', 'dca']], ['sj', ['recuperar', 'caida', 'rendimiento']], ['u7', ['dca', 'recuperar', 'caida']]] },
+  { title: 'Ingresos y negocio', desc: 'Gana más: empleo, ventas y propiedades', emoji: '🚀', color: '#db2777', shadow: '#9d174d', sections: [
+    ['ug', ['hora', 'anual', 'equilibrio']], ['sn', ['equilibrio', 'ganancia', 'fondo']], ['sw', ['ganancia', 'descuento', 'equilibrio']], ['sy', ['aguinaldo', 'neto', 'hora']], ['si', ['renta', 'porcentaje', 'capacidad']]] },
+  { title: 'Nivel experto', desc: 'Cripto, opciones, libertad y tu plan', emoji: '🏆', color: '#a16207', shadow: '#713f12', sections: [
+    ['u8', ['rendimiento', 'recuperar', 'porcentaje']], ['sz', ['apalancado', 'recuperar', 'rendimiento']], ['s8', ['seguridad', 'comision', 'regla72']], ['sl', ['libertad', 'ahorro', 'regla72']], ['u9', ['libertad', 'compuesto', 'asignacion']]] },
 ]
 
+/** Lecciones escritas de una sección (originales + nuevas). El examen final se queda al último. */
+function written(id: string): Unit {
+  const base = [...ORIGINAL, ...NEW_UNITS].find((u) => u.id === id)!
+  const lessons = [...base.lessons, ...(EXTRA[id] ?? [])]
+  const last = lessons.findIndex((l) => l.id === 'u9l3')
+  if (last >= 0) lessons.push(...lessons.splice(last, 1))
+  return { ...base, lessons }
+}
+
+/** Cada sección: 5 lecciones + Números + Repaso mixto + Jefe = 8 niveles. */
+function buildSections(): Unit[] {
+  const plan = PLAN.flatMap((w) => w.sections)
+  const base = plan.map(([id]) => written(id))
+  return base.map((u, i) => {
+    const pool = shuffleWith(u.lessons.flatMap((l) => l.exercises), seeded(`${u.id}:mezcla`))
+    const before = i ? shuffleWith(base[i - 1].lessons.flatMap((l) => l.exercises), seeded(`${u.id}:antes`)) : []
+    const bossNums = numberExercises(`${u.id}:jefe`, plan[i][1], 2)
+    const extra: Lesson[] = [
+      { id: `${u.id}n`, title: 'Números en acción', emoji: '🧮', type: 'numbers', cards: [], exercises: numberExercises(`${u.id}:numeros`, plan[i][1]) },
+      { id: `${u.id}r`, title: 'Repaso mixto', emoji: '🔀', type: 'mix', cards: [], exercises: pool.slice(0, 8) },
+      { id: `${u.id}j`, title: `Jefe: ${u.title}`, emoji: '🐲', type: 'boss', cards: [], exercises: [...pool.slice(8, 14 + (i ? 0 : 2)), ...before.slice(0, 2), ...bossNums] },
+    ]
+    return { ...u, lessons: [...u.lessons, ...extra] }
+  })
+}
+
+/** Las 40 secciones en orden. El progreso guardado usa los ids de sus lecciones: no cambiarlos. */
+export const UNITS: Unit[] = buildSections()
+
+export interface World { index: number; title: string; desc: string; emoji: string; color: string; shadow: string; from: number; units: Unit[] }
+
+/** Las 8 unidades que ve la persona; cada una agrupa 5 secciones de UNITS a partir de `from`. */
+export const WORLDS: World[] = PLAN.map((w, index) => {
+  const from = PLAN.slice(0, index).reduce((n, x) => n + x.sections.length, 0)
+  return { index, title: w.title, desc: w.desc, emoji: w.emoji, color: w.color, shadow: w.shadow, from, units: UNITS.slice(from, from + w.sections.length) }
+})
+
 export const ALL_LESSONS = UNITS.flatMap((u) => u.lessons.map((l) => ({ ...l, unit: u })))
+
+/** Solo lecciones escritas, sin los niveles que repiten ejercicios (para los minijuegos). */
+export const CORE_LESSONS = ALL_LESSONS.filter((l) => !l.type)

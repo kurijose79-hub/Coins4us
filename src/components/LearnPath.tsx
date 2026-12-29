@@ -1,25 +1,34 @@
 import { useState } from 'react'
-import { SECTIONS, UNITS } from '../data/course'
+import { ALL_LESSONS, WORLDS, type World } from '../data/course'
 import { bookById } from '../data/books'
 import type { Lesson, Unit } from '../data/types'
-import { BOOST_MS, useGame } from '../lib/store'
+import { BOOST_MS, useGame, type GameState } from '../lib/store'
 import { ytSearch } from '../lib/format'
 import { sfx } from '../lib/sfx'
 import { Coini } from './Coini'
 import { Confetti } from './Confetti'
 import { GAMES, type GameDef } from './Games'
-import { Btn, Modal } from './ui'
+import { Bar, Btn, Modal } from './ui'
 
+const GOLD = 'linear-gradient(135deg, #fde68a, #f59e0b 55%, #fbbf24)'
 const OFFSETS = [0, 52, 78, 52, 0, -52, -78, -52]
 
-export function LearnPath({ onStart, onOpenBook, onTest, onGame }: { onStart: (l: Lesson, u: Unit) => void; onOpenBook: (id: string) => void; onTest: (unitIndex: number) => void; onGame: (g: GameDef) => void }) {
+export function LearnPath({ onStart, onOpenBook, onTest, onGame, onGold }: { onStart: (l: Lesson, u: Unit) => void; onOpenBook: (id: string) => void; onTest: (unitIndex: number) => void; onGame: (g: GameDef) => void; onGold: (l: Lesson) => void }) {
   const { s, set, isUnlocked } = useGame()
   const [preview, setPreview] = useState<{ l: Lesson; u: Unit } | null>(null)
   const [guide, setGuide] = useState<Unit | null>(null)
   const [chest, setChest] = useState<null | { gems: number; boost: boolean }>(null)
 
-  const all = UNITS.flatMap((u) => u.lessons)
-  const currentId = all.find((l) => !s.lessons[l.id])?.id
+  const next = ALL_LESSONS.find((l) => !s.lessons[l.id])
+  const currentId = next?.id
+  const currentWorld = WORLDS.find((w) => w.units.some((u) => u.lessons.some((l) => l.id === currentId))) ?? WORLDS[WORLDS.length - 1]
+  const [picked, setPicked] = useState<number | null>(null)
+  const [showAll, setShowAll] = useState(false)
+  const world = picked === null ? currentWorld : WORLDS[picked]
+  const go = (i: number) => {
+    setPicked(i)
+    setShowAll(false)
+  }
 
   const openChest = (u: Unit, ui: number) => {
     sfx.win()
@@ -32,27 +41,21 @@ export function LearnPath({ onStart, onOpenBook, onTest, onGame }: { onStart: (l
   let n = 0
   return (
     <div className="mx-auto max-w-xl pb-10">
-      {UNITS.map((u, ui) => {
+      <WorldHeader world={world} current={world === currentWorld} onGo={go} onAll={() => setShowAll(true)} />
+      {next && world === currentWorld && (
+        <Btn className="mb-8 w-full" onClick={() => setPreview({ l: next, u: next.unit })}>▶ Seguir: {next.title}</Btn>
+      )}
+      {world.units.map((u, k) => {
+        const ui = world.from + k
         const done = u.lessons.filter((l) => s.lessons[l.id]).length
         const complete = u.lessons.every((l) => s.lessons[l.id] && !s.lessons[l.id].placed)
         const locked = !isUnlocked(u.lessons[0].id)
-        const section = SECTIONS.find((x) => x.from === ui)
         const game = GAMES[ui % GAMES.length]
         return (
           <section key={u.id} className="mb-12">
-            {section && (
-              <div className="mb-8 mt-2 flex items-center gap-3">
-                <div className="h-0.5 flex-1 bg-slate-200 dark:bg-slate-700" />
-                <div className="text-center">
-                  <p className="font-black text-slate-500">{section.emoji} {section.title}</p>
-                  <p className="text-xs text-slate-400">{section.desc}</p>
-                </div>
-                <div className="h-0.5 flex-1 bg-slate-200 dark:bg-slate-700" />
-              </div>
-            )}
             <div className="sticky top-14 z-10 mb-16 flex items-center justify-between gap-3 rounded-3xl border-b-4 p-5 text-white lg:top-0" style={{ background: locked ? '#94a3b8' : u.color, borderColor: locked ? '#64748b' : u.shadow }}>
               <div className="min-w-0">
-                <p className="text-xs font-extrabold uppercase tracking-widest opacity-80">Unidad {ui + 1} · {done}/{u.lessons.length}</p>
+                <p className="text-xs font-extrabold uppercase tracking-widest opacity-80">Sección {world.index + 1}.{k + 1} · {done}/{u.lessons.length}</p>
                 <h2 className="text-xl font-black leading-tight">{u.title}</h2>
                 <p className="text-sm opacity-90">{u.subtitle}</p>
               </div>
@@ -82,12 +85,12 @@ export function LearnPath({ onStart, onOpenBook, onTest, onGame }: { onStart: (l
                       onClick={() => unlocked && setPreview({ l, u })}
                       className={`node relative flex h-[72px] w-[78px] items-center justify-center rounded-[50%] text-3xl ${isCurrent ? 'ring-8' : ''}`}
                       style={{
-                        background: !unlocked ? '#e2e8f0' : placed ? '#cbd5e1' : res ? '#fbbf24' : u.color,
-                        boxShadow: `0 8px 0 ${!unlocked ? '#94a3b8' : placed ? '#94a3b8' : res ? '#d97706' : u.shadow}`,
+                        background: !unlocked ? '#e2e8f0' : placed ? '#cbd5e1' : res?.gold ? GOLD : u.color,
+                        boxShadow: `0 8px 0 ${!unlocked ? '#94a3b8' : placed ? '#94a3b8' : res?.gold ? '#b45309' : u.shadow}${res?.gold ? ', 0 0 18px 4px #fcd34d' : ''}`,
                         ['--tw-ring-color' as string]: `${u.color}33`,
                       }}
                     >
-                      <span className={unlocked ? '' : 'opacity-40 grayscale'}>{!unlocked ? '🔒' : placed ? '⏩' : res ? '⭐' : l.emoji}</span>
+                      <span className={unlocked ? '' : 'opacity-40 grayscale'}>{!unlocked ? '🔒' : placed ? '⏩' : res?.gold ? '👑' : res ? '✅' : l.emoji}</span>
                     </button>
                     {res && !placed && (
                       <div className="absolute -bottom-6 left-1/2 flex -translate-x-1/2 text-xs">
@@ -97,7 +100,7 @@ export function LearnPath({ onStart, onOpenBook, onTest, onGame }: { onStart: (l
                   </div>
                 )
               })}
-              {/* Bonus: juego o cofre al final de cada unidad */}
+              {/* Bonus: juego o cofre al final de cada sección */}
               <div className="relative" style={{ transform: `translateX(${OFFSETS[n++ % OFFSETS.length]}px)` }}>
                 {ui % 2 === 1 ? (
                   <button aria-label={`Juego bonus: ${game.title}`} onClick={() => onGame(game)} className="node flex h-[72px] w-[78px] items-center justify-center rounded-[50%] text-3xl" style={{ background: game.color, boxShadow: '0 8px 0 rgba(0,0,0,.25)' }} title={`Juego bonus: ${game.title}`}>
@@ -106,7 +109,7 @@ export function LearnPath({ onStart, onOpenBook, onTest, onGame }: { onStart: (l
                 ) : s.chests.includes(u.id) ? (
                   <div className="flex h-[72px] w-[78px] items-center justify-center text-4xl opacity-40" title="Cofre abierto">🎁</div>
                 ) : (
-                  <button aria-label="Cofre de la unidad" disabled={!complete} onClick={() => openChest(u, ui)} className={`flex h-[72px] w-[78px] items-center justify-center text-5xl ${complete ? 'bounce' : 'opacity-50 grayscale'}`} title={complete ? '¡Ábreme!' : 'Termina la unidad para abrir'}>
+                  <button aria-label="Cofre de la sección" disabled={!complete} onClick={() => openChest(u, ui)} className={`flex h-[72px] w-[78px] items-center justify-center text-5xl ${complete ? 'bounce' : 'opacity-50 grayscale'}`} title={complete ? '¡Ábreme!' : 'Termina la sección para abrir'}>
                     🎁
                   </button>
                 )}
@@ -120,10 +123,33 @@ export function LearnPath({ onStart, onOpenBook, onTest, onGame }: { onStart: (l
           </section>
         )
       })}
-      <div className="flex flex-col items-center gap-2 text-center">
-        <div className="text-6xl">🏆</div>
-        <p className="font-black text-slate-600 dark:text-slate-300">Meta final: Inversor graduado</p>
-      </div>
+      {world.index + 1 < WORLDS.length ? (
+        <Btn variant="white" className="w-full" onClick={() => { go(world.index + 1); window.scrollTo(0, 0) }}>Unidad {world.index + 2}: {WORLDS[world.index + 1].title} →</Btn>
+      ) : (
+        <div className="flex flex-col items-center gap-2 text-center">
+          <div className="text-6xl">🏆</div>
+          <p className="font-black text-slate-600 dark:text-slate-300">Meta final: Inversor graduado</p>
+        </div>
+      )}
+
+      {showAll && (
+        <Modal onClose={() => setShowAll(false)}>
+          <h3 className="mb-4 text-2xl font-black text-slate-800 dark:text-white">🗺️ Las {WORLDS.length} unidades</h3>
+          <div className="grid gap-3">
+            {WORLDS.map((w) => {
+              const p = progress(w, s.lessons)
+              return (
+                <button key={w.index} onClick={() => go(w.index)} className={`press rounded-3xl border-2 border-b-4 p-4 text-left dark:bg-slate-800 ${w === world ? 'bg-amber-50' : 'bg-white'}`} style={{ borderColor: w.color }}>
+                  <p className="font-black" style={{ color: w.color }}>{w.emoji} {w.index + 1}. {w.title}{w === currentWorld ? ' · vas aquí' : ''}</p>
+                  <p className="mb-2 text-sm text-slate-500">{w.desc}</p>
+                  <Bar value={p.done / p.total} color={w.color} />
+                  <p className="mt-1 text-xs font-bold text-slate-500">{p.done}/{p.total} niveles · ⭐ {p.stars}/{p.total * 3} · 👑 {p.gold}</p>
+                </button>
+              )
+            })}
+          </div>
+        </Modal>
+      )}
 
       {chest && (
         <Modal onClose={() => setChest(null)}>
@@ -144,12 +170,26 @@ export function LearnPath({ onStart, onOpenBook, onTest, onGame }: { onStart: (l
             <div className="mb-2 text-6xl">{preview.l.emoji}</div>
             <p className="text-xs font-extrabold uppercase tracking-widest" style={{ color: preview.u.color }}>{preview.u.title}</p>
             <h3 className="mb-2 text-2xl font-black text-slate-800 dark:text-white">{preview.l.title}</h3>
-            <p className="mb-6 text-slate-500">
-              {preview.l.cards.length} conceptos · {preview.l.exercises.length} ejercicios · hasta +{10 + preview.l.exercises.length * 2 + 10} XP
+            <p className="mb-4 text-slate-500">
+              {preview.l.cards.length > 0 && `${preview.l.cards.length} conceptos · `}{preview.l.exercises.length} ejercicios · hasta +{10 + preview.l.exercises.length * 2 + 10} XP
             </p>
+            <div className="mb-5 grid grid-cols-4 gap-2 text-xs font-bold text-slate-500">
+              {[['⭐', 'Termínalo', 1], ['⭐⭐', '70% bien', 2], ['⭐⭐⭐', '90% bien', 3], ['👑', 'Reto extra', 4]].map(([e, t, n]) => {
+                const r = s.lessons[preview.l.id]
+                const got = n === 4 ? !!r?.gold : (r?.stars ?? 0) >= (n as number)
+                return (
+                  <div key={t} className={`rounded-2xl border-2 px-1 py-2 ${got ? 'border-amber-300 bg-amber-50 text-amber-700 dark:bg-amber-950 dark:text-amber-300' : 'border-slate-200 dark:border-slate-700'}`}>
+                    <p className="mb-1 text-sm">{e}</p>{t}
+                  </div>
+                )
+              })}
+            </div>
             <Btn className="w-full" onClick={() => { onStart(preview.l, preview.u); setPreview(null) }}>
-              {s.lessons[preview.l.id]?.placed ? 'Repasar esta lección' : s.lessons[preview.l.id] ? 'Practicar de nuevo' : 'Comenzar'}
+              {s.lessons[preview.l.id]?.placed ? 'Jugar este nivel' : s.lessons[preview.l.id] ? 'Practicar de nuevo' : 'Comenzar'}
             </Btn>
+            {s.lessons[preview.l.id] && !s.lessons[preview.l.id].placed && !s.lessons[preview.l.id].gold && (
+              <Btn variant="gold" className="mt-3 w-full" onClick={() => { onGold(preview.l); setPreview(null) }}>👑 Volverlo dorado</Btn>
+            )}
           </div>
         </Modal>
       )}
@@ -160,8 +200,8 @@ export function LearnPath({ onStart, onOpenBook, onTest, onGame }: { onStart: (l
           <p className="mb-5 text-slate-500">{guide.subtitle}</p>
           <h4 className="mb-2 font-extrabold text-slate-700 dark:text-slate-200">Conceptos clave</h4>
           <ul className="mb-5 grid gap-2">
-            {guide.lessons.flatMap((l) => l.cards).map((c) => (
-              <li key={c.title} className="rounded-2xl bg-slate-50 p-3 text-sm dark:bg-slate-800">
+            {guide.lessons.flatMap((l) => l.cards).map((c, i) => (
+              <li key={i} className="rounded-2xl bg-slate-50 p-3 text-sm dark:bg-slate-800">
                 <b>{c.emoji} {c.title}.</b> <span className="text-slate-600 dark:text-slate-300">{c.body}</span>
               </li>
             ))}
@@ -188,6 +228,35 @@ export function LearnPath({ onStart, onOpenBook, onTest, onGame }: { onStart: (l
           </div>
         </Modal>
       )}
+    </div>
+  )
+}
+
+function progress(w: World, lessons: GameState['lessons']) {
+  const all = w.units.flatMap((u) => u.lessons)
+  const got = all.map((l) => lessons[l.id]).filter(Boolean)
+  return { total: all.length, done: got.length, stars: got.reduce((n, l) => n + l.stars, 0), gold: got.filter((l) => l.gold).length }
+}
+
+function WorldHeader({ world, current, onGo, onAll }: { world: World; current: boolean; onGo: (i: number) => void; onAll: () => void }) {
+  const { s } = useGame()
+  const p = progress(world, s.lessons)
+  const arrow = 'press flex h-11 w-11 shrink-0 items-center justify-center rounded-2xl border-2 border-b-4 border-slate-200 text-xl font-black text-slate-500 disabled:opacity-30 dark:border-slate-700'
+  return (
+    <div className="mb-6">
+      <div className="flex items-center gap-3">
+        <button aria-label="Unidad anterior" disabled={world.index === 0} onClick={() => onGo(world.index - 1)} className={arrow}>‹</button>
+        <div className="min-w-0 flex-1 text-center">
+          <p className="text-xs font-extrabold uppercase tracking-widest text-slate-500">Unidad {world.index + 1} de {WORLDS.length}{current ? ' · vas aquí' : ''}</p>
+          <h1 className="text-2xl font-black leading-tight" style={{ color: world.color }}>{world.emoji} {world.title}</h1>
+        </div>
+        <button aria-label="Unidad siguiente" disabled={world.index + 1 >= WORLDS.length} onClick={() => onGo(world.index + 1)} className={arrow}>›</button>
+      </div>
+      <Bar value={p.done / p.total} color={world.color} className="mt-3" />
+      <div className="mt-2 flex items-center justify-between text-sm font-bold text-slate-500">
+        <span>{p.done}/{p.total} niveles · ⭐ {p.stars} · 👑 {p.gold}</span>
+        <button onClick={onAll} className="font-extrabold text-sky-600 hover:underline">Ver todas</button>
+      </div>
     </div>
   )
 }

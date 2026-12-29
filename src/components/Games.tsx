@@ -1,8 +1,8 @@
 import { useEffect, useMemo, useRef, useState } from 'react'
-import { ALL_LESSONS } from '../data/course'
+import { CORE_LESSONS } from '../data/course'
 import { shuffle } from '../lib/format'
 import { sfx } from '../lib/sfx'
-import { useGame, xpMult } from '../lib/store'
+import { GOLD_GEMS, GOLD_XP, useGame, xpMult } from '../lib/store'
 import { Coini } from './Coini'
 import { Confetti } from './Confetti'
 import { Bar, Btn, Card } from './ui'
@@ -19,8 +19,12 @@ export const GAMES: GameDef[] = [
 
 const xpFor = (score: number) => Math.max(5, Math.min(30, score))
 
-export function GameRunner({ game, onExit }: { game: GameDef; onExit: () => void }) {
+/** Puntos para volver dorado un nivel. Con meta, fallar resta: no sirve tocar al azar. */
+export const GOLD_GOAL: Record<string, number> = { flash: 10, sort: 20, catch: 30, memory: 16, math: 24 }
+
+export function GameRunner({ game, gold, onExit }: { game: GameDef; gold?: { title: string; onWin: () => void }; onExit: () => void }) {
   const { s, finishGame } = useGame()
+  const goal = gold ? GOLD_GOAL[game.id] : 0
   const [phase, setPhase] = useState<'intro' | 'play' | 'end'>('intro')
   const [score, setScore] = useState(0)
   const [mult] = useState(() => xpMult(s))
@@ -29,9 +33,12 @@ export function GameRunner({ game, onExit }: { game: GameDef; onExit: () => void
   const end = (sc: number) => {
     setScore(sc)
     setPhase('end')
-    sfx.win()
+    if (gold && sc < goal) sfx.wrong()
+    else sfx.win()
     finishGame(game.id, sc, xpFor(sc))
+    if (gold && sc >= goal) gold.onWin()
   }
+  const won = gold && phase === 'end' && score >= goal
 
   return (
     <div className="fixed inset-0 z-40 flex flex-col bg-white dark:bg-slate-900">
@@ -46,6 +53,12 @@ export function GameRunner({ game, onExit }: { game: GameDef; onExit: () => void
             <div className="mb-3 text-8xl">{game.emoji}</div>
             <h1 className="mb-2 text-3xl font-black">{game.title}</h1>
             <p className="mb-6 text-slate-500">{game.how}</p>
+            {gold && (
+              <div className="mb-5 rounded-3xl border-2 border-amber-300 bg-amber-50 p-4 dark:border-amber-700 dark:bg-amber-950">
+                <p className="font-black text-amber-700 dark:text-amber-300">👑 Llega a {goal} puntos para volver dorado “{gold.title}”</p>
+                {game.id !== 'memory' && <p className="mt-1 text-sm text-amber-700 dark:text-amber-300">En este reto, fallar resta puntos.</p>}
+              </div>
+            )}
             {best > 0 && <p className="mb-4 font-bold text-amber-500">🏆 Tu récord: {best}</p>}
             {mult > 1 && <p className="mb-4 font-bold text-fuchsia-500">⚡ XP doble activo</p>}
             <Btn className="w-full" onClick={() => setPhase('play')}>¡Jugar!</Btn>
@@ -53,23 +66,24 @@ export function GameRunner({ game, onExit }: { game: GameDef; onExit: () => void
         )}
         {phase === 'play' && (
           <>
-            {game.id === 'flash' && <Flash onEnd={end} />}
-            {game.id === 'sort' && <Sort onEnd={end} />}
+            {game.id === 'flash' && <Flash onEnd={end} strict={!!gold} />}
+            {game.id === 'sort' && <Sort onEnd={end} strict={!!gold} />}
             {game.id === 'catch' && <Catch onEnd={end} />}
             {game.id === 'memory' && <Memory onEnd={end} />}
-            {game.id === 'math' && <QuickMath onEnd={end} />}
+            {game.id === 'math' && <QuickMath onEnd={end} strict={!!gold} />}
           </>
         )}
         {phase === 'end' && (
           <div className="pop text-center">
-            {score >= best && score > 0 && <Confetti />}
-            <Coini size={120} mood={score > 0 ? 'wow' : 'sad'} className="mx-auto" />
-            <h1 className="mt-3 text-3xl font-black">{score > best ? '¡Nuevo récord! 🏆' : '¡Buen juego!'}</h1>
+            {(gold ? won : score >= best && score > 0) && <Confetti />}
+            <Coini size={120} mood={(gold ? won : score > 0) ? 'wow' : 'sad'} className="mx-auto" />
+            <h1 className="mt-3 text-3xl font-black">{gold ? (won ? '¡Nivel dorado! 👑' : `Te faltaron ${goal - score} puntos`) : score > best ? '¡Nuevo récord! 🏆' : '¡Buen juego!'}</h1>
             <p className="my-2 text-5xl font-black" style={{ color: game.color }}>{score} pts</p>
-            <p className="mb-6 font-bold text-amber-500">+{xpFor(score) * mult} XP {mult > 1 && '(×2 ⚡)'}</p>
+            {won && <p className="font-bold text-sky-500">💎 +{GOLD_GEMS} gemas</p>}
+            <p className="mb-6 font-bold text-amber-500">+{(xpFor(score) + (won ? GOLD_XP : 0)) * mult} XP {mult > 1 && '(×2 ⚡)'}</p>
             <div className="grid gap-3">
-              <Btn onClick={() => { setScore(0); setPhase('play') }}>Jugar otra vez</Btn>
-              <Btn variant="white" onClick={onExit}>Salir</Btn>
+              {!won && <Btn onClick={() => { setScore(0); setPhase('play') }}>{gold ? 'Intentar de nuevo' : 'Jugar otra vez'}</Btn>}
+              <Btn variant={won ? 'green' : 'white'} onClick={onExit}>{won ? 'Continuar' : 'Salir'}</Btn>
             </div>
           </div>
         )}
@@ -102,8 +116,8 @@ function Timer({ left, total, color }: { left: number; total: number; color: str
 }
 
 /* ---------- Relámpago ---------- */
-function Flash({ onEnd }: { onEnd: (n: number) => void }) {
-  const pool = useMemo(() => shuffle(ALL_LESSONS.flatMap((l) => l.exercises).filter((e) => e.kind === 'truefalse')), [])
+function Flash({ onEnd, strict }: { onEnd: (n: number) => void; strict: boolean }) {
+  const pool = useMemo(() => shuffle(CORE_LESSONS.flatMap((l) => l.exercises).filter((e) => e.kind === 'truefalse')), [])
   const [i, setI] = useState(0)
   const [score, setScore] = useState(0)
   const [streak, setStreak] = useState(0)
@@ -116,7 +130,7 @@ function Flash({ onEnd }: { onEnd: (n: number) => void }) {
     if (ok) sfx.correct()
     else sfx.wrong()
     setFlash(ok)
-    setScore((x) => x + (ok ? (streak >= 4 ? 2 : 1) : 0))
+    setScore((x) => Math.max(0, x + (ok ? (streak >= 4 ? 2 : 1) : strict ? -2 : 0)))
     setStreak((x) => (ok ? x + 1 : 0))
     setTimeout(() => setFlash(null), 250)
     setI(i + 1)
@@ -142,8 +156,12 @@ const SORT_SETS: { a: string; b: string; ae: string; be: string; A: string[]; B:
   { a: 'Renta fija', b: 'Renta variable', ae: '📜', be: '🎢', A: ['CETES', 'Bonos del gobierno', 'Pagaré bancario', 'Bono corporativo'], B: ['Acciones', 'ETF de acciones', 'Fibras inmobiliarias', 'Criptomonedas'] },
 ]
 
-function Sort({ onEnd }: { onEnd: (n: number) => void }) {
-  const set = useMemo(() => SORT_SETS[Math.floor(Math.random() * SORT_SETS.length)], [])
+function Sort({ onEnd, strict }: { onEnd: (n: number) => void; strict: boolean }) {
+  // Con meta solo se usan los juegos de 12 tarjetas o más, para que siempre alcancen los puntos.
+  const set = useMemo(() => {
+    const sets = strict ? SORT_SETS.filter((x) => x.A.length + x.B.length >= 12) : SORT_SETS
+    return sets[Math.floor(Math.random() * sets.length)]
+  }, [strict])
   const deck = useMemo(() => shuffle([...set.A.map((t) => ({ t, side: 'a' })), ...set.B.map((t) => ({ t, side: 'b' }))]).slice(0, 12), [set])
   const [i, setI] = useState(0)
   const [score, setScore] = useState(0)
@@ -156,7 +174,7 @@ function Sort({ onEnd }: { onEnd: (n: number) => void }) {
     const ok = side === card.side
     if (ok) sfx.correct()
     else sfx.wrong()
-    const ns = score + (ok ? 2 : 0)
+    const ns = Math.max(0, score + (ok ? 2 : strict ? -2 : 0))
     scoreRef.current = ns
     setScore(ns)
     setFb(ok ? 'ok' : 'bad')
@@ -270,7 +288,7 @@ function Catch({ onEnd }: { onEnd: (n: number) => void }) {
 /* ---------- Memorama ---------- */
 function Memory({ onEnd }: { onEnd: (n: number) => void }) {
   const cards = useMemo(() => {
-    const pairs = shuffle(ALL_LESSONS.flatMap((l) => l.exercises).flatMap((e) => (e.kind === 'match' ? e.pairs : [])).filter((p) => p[0].length < 28 && p[1].length < 32))
+    const pairs = shuffle(CORE_LESSONS.flatMap((l) => l.exercises).flatMap((e) => (e.kind === 'match' ? e.pairs : [])).filter((p) => p[0].length < 28 && p[1].length < 32))
     const chosen: [string, string][] = []
     for (const p of pairs) if (chosen.length < 6 && !chosen.some((c) => c[0] === p[0] || c[1] === p[1])) chosen.push(p)
     return shuffle(chosen.flatMap((p, k) => [{ k, t: p[0], term: true }, { k, t: p[1], term: false }])).map((c, id) => ({ ...c, id }))
@@ -337,7 +355,7 @@ function makeQ(): { q: string; a: number; opts: number[]; fmt: (n: number) => st
   return { ...base, opts: shuffle([base.a, ...wrong]) }
 }
 
-function QuickMath({ onEnd }: { onEnd: (n: number) => void }) {
+function QuickMath({ onEnd, strict }: { onEnd: (n: number) => void; strict: boolean }) {
   const [q, setQ] = useState(makeQ)
   const [score, setScore] = useState(0)
   const [fb, setFb] = useState<null | boolean>(null)
@@ -348,7 +366,7 @@ function QuickMath({ onEnd }: { onEnd: (n: number) => void }) {
     const ok = v === q.a
     if (ok) sfx.correct()
     else sfx.wrong()
-    scoreRef.current += ok ? 3 : 0
+    scoreRef.current = Math.max(0, scoreRef.current + (ok ? 3 : strict ? -3 : 0))
     setScore(scoreRef.current)
     setFb(ok)
     setTimeout(() => {
