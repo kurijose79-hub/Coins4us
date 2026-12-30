@@ -96,4 +96,11 @@ window.CONFIGS = Object.assign(window.CONFIGS || {}, {
     { type: 'bStat', label: 'RACHA FINAL', value: '2,632' },
     { type: 'bStat', label: 'SIN FALTAR A UN PARTIDO', value: '16 AÑOS' },
     { type: 'bCta', opts: ['NUNCA LO ROMPERÁN', 'ALGÚN DÍA'] }] },
+  b11: { tag: '¿CÓMO LO HIZO? · FERNANDO VALENZUELA', event: 'TEMPORADA', year: '1981', teams: [TM.LAD, TM.RIV], shots: [
+    { type: 'bIntro', sub: 'FERNANDO VALENZUELA · DODGERS' },
+    { type: 'bStat', label: 'SU ARMA SECRETA', value: 'TIRABUZÓN', col: GOLD },
+    { type: 'bPitch', out: 'k', off: 1, score: [1, 0], inning: '7ª ENTRADA', outs: 2, count: 'CUENTA 1-2', stamp: '¡PONCHE!' },
+    { type: 'bStat', label: 'PRIMEROS 8 JUEGOS', value: '8-0', score: [8, 0], inning: '5 BLANQUEADAS' },
+    { type: 'bWin', w: 0, trophy: true, label: 'NOVATO DEL AÑO + CY YOUNG', value: 'MISMO AÑO' },
+    { type: 'bCta', opts: ['EL MEJOR MEXICANO', 'HAY OTRO MEJOR'] }] },
 });

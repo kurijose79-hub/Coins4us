@@ -48341,5 +48341,42 @@
   ],
   "bpm": 128,
   "voice": "piper"
+ },
+ "b11": {
+  "dur": 27.49,
+  "segs": [
+   {
+    "text": "¿Cómo un novato mexicano de veinte años dominó las Grandes Ligas?",
+    "start": 0.23,
+    "end": 4.08
+   },
+   {
+    "text": "Su secreto: el tirabuzón. Una bola que se quiebra al revés.",
+    "start": 4.41,
+    "end": 8.13
+   },
+   {
+    "text": "Lanzada por un zurdo, se le escapa al bateador derecho justo al final.",
+    "start": 8.45,
+    "end": 12.48
+   },
+   {
+    "text": "Así ganó sus primeros ocho juegos de mil novecientos ochenta y uno. Cinco fueron blanqueadas.",
+    "start": 12.81,
+    "end": 18.47
+   },
+   {
+    "text": "Ese año fue Novato del Año y Cy Young. Nadie más lo ha logrado.",
+    "start": 18.8,
+    "end": 23.09
+   },
+   {
+    "text": "¿Es el mejor pitcher mexicano de la historia? Vota en los comentarios.",
+    "start": 23.42,
+    "end": 27.17
+   }
+  ],
+  "bpm": 128,
+  "voice": "piper"
  }
 }
